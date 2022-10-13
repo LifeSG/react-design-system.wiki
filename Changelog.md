@@ -1,5 +1,3 @@
-# Changelog
-
 <!--
 
 Template. Keep at top
@@ -40,6 +38,6 @@ Template. Keep at top
 
 -   Release of the React design system in our Github repo
 
-    > **Note**: Not all components have been transferred due to layout changes in SGDS. See our [official Storybook](https://designsystem.life.gov.sg/react/index.html?path=/story/getting-started-installation--page) for details of collection
+> **Note**: Not all components have been transferred due to layout changes in SGDS. See our [official Storybook](https://designsystem.life.gov.sg/react/index.html?path=/story/getting-started-installation--page) for details of collection
 
 ---

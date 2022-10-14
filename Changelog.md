@@ -16,6 +16,14 @@ Template. Keep at top
 
 -->
 
+## v1.0.0-alpha.4
+
+### 🎉 New features
+
+-   Add `MediaWidths` to allow consumption of media breakpoint widths. Refer to our [Storybook docs](https://designsystem.life.gov.sg/react/index.html?path=/story/getting-started-media-query--page) on how to use it 
+
+---
+
 ## v1.0.0-alpha.3
 
 ### 🎉 New features

@@ -21,7 +21,7 @@ Template. Keep at top
 ### 🎉 New features
 
 -   Add `Layout`, `Navbar`, `Masthead`, `Footer` and `NotificationBanner` components. Refer to the [Storybook docs](https://designsystem.life.gov.sg/react/index.html?path=/story/getting-started-installation--page) for more information
-- Allow custom counter for `Form.Textarea` 
+- Allow specifying a custom counter for `Form.Textarea`
 - Introduce subtitle for `Form.Label`
 - Introduce readonly display state for `Form.InputGroup`
 

@@ -16,6 +16,15 @@ Template. Keep at top
 
 -->
 
+## v1.0.0-alpha.6
+
+### 🎉 New features
+
+-   Add `ErrorDisplay` component. This component now comes with an action button that you can specify. Refer to the [documentation](https://designsystem.life.gov.sg/react/index.html?path=/story/modules-errordisplay--with-action-button) for more info.
+- Add `ProgressIndicator` component
+
+---
+
 ## v1.0.0-alpha.5
 
 ### 🎉 New features

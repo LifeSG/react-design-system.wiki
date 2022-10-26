@@ -16,6 +16,15 @@ Template. Keep at top
 
 -->
 
+## v1.0.0-alpha.7
+
+### 🎉 New features
+
+- [WARNING] Update `Icon` collection. Some icons are no longer available. All icons are also now in svg format rather than font icons
+- Add `onChangeRaw` and `onBlurRaw` to `DateInput` and `Form.DateInput` to return the raw value of the input in an object format to enable usage for advanced validations
+
+---
+
 ## v1.0.0-alpha.6
 
 ### 🎉 New features

@@ -16,6 +16,21 @@ Template. Keep at top
 
 -->
 
+## v1.0.0-alpha.8
+
+### 🎉 New features
+
+- Add `aria-label` for `Form.Timepicker` and `Timepicker`
+- Amend the bottom margin for `Form` components from `1rem` to `2rem` to improve readability
+
+### 🐞 Bug fixes
+
+- Fix incorrect assignment of `testid` in `Form.InputGroup` and `InputGroup`
+- Fix incorrect styling in `Form.InputGroup` and `InputGroup` if no addons are specified
+- Fix stacking issue on `Modal`
+
+---
+
 ## v1.0.0-alpha.7
 
 ### 🎉 New features

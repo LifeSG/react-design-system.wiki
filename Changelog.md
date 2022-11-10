@@ -20,10 +20,11 @@ Template. Keep at top
 
 ### 🎉 New features
 
-- Amend `Input` subtitle styling and clean up existing styles
+- Amend `Input` subtitle styling
 
 ### 🐞 Bug fixes
 
+- Fix `Input` padding for `readonly` style
 - Fix `Modal` height calculation on iOS when the software keyboard is visible or dismissed
 
 ---

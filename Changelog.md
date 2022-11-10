@@ -24,7 +24,7 @@ Template. Keep at top
 
 ### 🐞 Bug fixes
 
-- Fix `Input` padding for `readonly` style
+- Fix `Input` incorrect padding for `readonly` style
 - Fix `Modal` height calculation on iOS when the software keyboard is visible or dismissed
 
 ---

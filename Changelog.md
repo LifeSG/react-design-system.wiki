@@ -16,6 +16,18 @@ Template. Keep at top
 
 -->
 
+## v1.0.0-alpha.9
+
+### 🎉 New features
+
+- Amend `Input` subtitle styling and clean up existing styles
+
+### 🐞 Bug fixes
+
+- Fix `Modal` height calculation on iOS when the software keyboard is visible or dismissed
+
+---
+
 ## v1.0.0-alpha.8
 
 ### 🎉 New features

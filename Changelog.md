@@ -16,6 +16,16 @@ Template. Keep at top
 
 -->
 
+## v1.0.0-alpha.11
+
+### 🎉 New features
+
+- Allow specifying different fade colors on the left and right for `Breadcrumb`
+- Add ids to `ProgressIndicator` steps
+- Add floating `SmartAppBanner`
+
+---
+
 ## v1.0.0-alpha.9
 
 ### 🎉 New features

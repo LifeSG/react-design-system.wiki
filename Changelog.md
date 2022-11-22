@@ -26,6 +26,14 @@ Template. Keep at top
 
 ---
 
+## v1.0.0-alpha.10
+
+### 🐞 Bug fixes
+
+- Fix `Masthead` type issue that affects `Navbar` as well
+
+---
+
 ## v1.0.0-alpha.9
 
 ### 🎉 New features

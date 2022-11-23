@@ -16,6 +16,15 @@ Template. Keep at top
 
 -->
 
+## v1.0.0-alpha.12
+
+### 🎉 New features
+
+- Add star rating to `SmartAppBanner`
+- Add `Card` for content with rounded corners and box shadow
+
+---
+
 ## v1.0.0-alpha.11
 
 ### 🎉 New features

@@ -15,6 +15,17 @@ Template. Keep at top
 ---
 
 -->
+## v1.0.0-alpha.13
+
+### 🎉 New features
+
+- Add `UnitNumberInput` for floor and unit input
+- Enhance `SmartAppBanner`
+  - [BREAKING] `onBannerPress` no longer calls `onBannerDismiss`
+  - Animate banner when shown with `isAnimated` prop
+  - Take in `ref` and additional props to customise the banner
+
+---
 
 ## v1.0.0-alpha.12
 

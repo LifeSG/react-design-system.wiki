@@ -15,6 +15,21 @@ Template. Keep at top
 ---
 
 -->
+## v1.0.0-alpha.14
+
+### 🎉 New features
+
+- Add readonly style for `DateInput`
+- `SmartBanner` enhancements
+   - [Breaking] Rename props (Refer to [documentation](https://designsystem.life.gov.sg/react/index.html?path=/docs/modules-smartappbanner--smart-app-banner) for more details)
+   - Amend animation speed
+
+### 🐞 Bug fixes
+
+- Fix keydown issues on mobile devices for `DateInput` and `UnitNumberInput`
+
+---
+
 ## v1.0.0-alpha.13
 
 ### 🎉 New features

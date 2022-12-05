@@ -21,7 +21,7 @@ Template. Keep at top
 
 - Add readonly style for `DateInput`
 - `SmartBanner` enhancements
-   - [Breaking] Rename props (Refer to [documentation](https://designsystem.life.gov.sg/react/index.html?path=/docs/modules-smartappbanner--smart-app-banner) for more details)
+   - [**BREAKING**] Rename props (Refer to [documentation](https://designsystem.life.gov.sg/react/index.html?path=/docs/modules-smartappbanner--smart-app-banner) for more details)
    - Amend animation speed
 
 ### 🐞 Bug fixes
@@ -36,7 +36,7 @@ Template. Keep at top
 
 - Add `UnitNumberInput` for floor and unit input
 - Enhance `SmartAppBanner`
-  - [BREAKING] `onBannerPress` no longer calls `onBannerDismiss`
+  - [**BREAKING**] `onBannerPress` no longer calls `onBannerDismiss`
   - Animate banner when shown with `isAnimated` prop
   - Take in `ref` and additional props to customise the banner
 

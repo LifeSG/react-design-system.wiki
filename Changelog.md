@@ -15,6 +15,18 @@ Template. Keep at top
 ---
 
 -->
+## v1.0.0-alpha.15
+
+### 🎉 New features
+
+- Return unpadded value from `onChange` and `onBlur` for the current field that's being edited in `UnitNumberInput`
+
+### 🐞 Bug fixes
+
+- Accommodate long text in `SmartAppBanner`
+
+---
+
 ## v1.0.0-alpha.14
 
 ### 🎉 New features

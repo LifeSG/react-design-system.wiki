@@ -15,6 +15,15 @@ Template. Keep at top
 ---
 
 -->
+
+## v1.0.0-alpha.16
+
+### 🐞 Bug fixes
+
+- Fix regression where `SmartAppBanner` would call `onDismiss` when tapping on the banner
+
+---
+
 ## v1.0.0-alpha.15
 
 ### 🎉 New features

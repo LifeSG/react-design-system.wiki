@@ -16,6 +16,22 @@ Template. Keep at top
 
 -->
 
+## v1.0.0-alpha.17
+
+### 🎉 New features
+
+- Update `Layout.Container` max widths for various viewports as part of alignment with SGDS
+- Update `Form.Select` to support custom rendering of the selected option display and dropdown list items
+- Implement `FeedbackRating` component to get user ratings
+
+### 🐞 Bug fixes
+
+- `UnitNumberInput`
+   - Fix unintended padding of single digit values
+   - Standardise the return values for onChange and onChangeRaw to be unpadded for single digit values
+
+---
+
 ## v1.0.0-alpha.16
 
 ### 🐞 Bug fixes

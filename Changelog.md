@@ -19,7 +19,7 @@ Template. Keep at top
 
 ### 🎉 New features
 
-- Add of aria tags for `FormWrapper` and `Checkbox` component for improved accessibility
+- Add aria tags to `FormWrapper` and `Checkbox` component for improved accessibility
 - Implement `readOnly` style to `Form.Select` and `InputSelect` (standalone component)
 - Add `id` value for `Footer` download app buttons
 

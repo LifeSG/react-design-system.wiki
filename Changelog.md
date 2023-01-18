@@ -15,6 +15,19 @@ Template. Keep at top
 ---
 
 -->
+## v1.0.0-alpha.18
+
+### 🎉 New features
+
+- Add of aria tags for `FormWrapper` and `Checkbox` component for improved accessibility
+- Implement `readOnly` style to `Form.Select` and `InputSelect` (standalone component)
+- Add `id` value for `Footer` download app buttons
+
+### 🐞 Bug fixes
+
+- Add missing export for `FeedbackRating` on the index level (does not affect sub-directory import)
+
+---
 
 ## v1.0.0-alpha.17
 

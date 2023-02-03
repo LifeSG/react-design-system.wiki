@@ -15,6 +15,18 @@ Template. Keep at top
 ---
 
 -->
+## v1.0.0-alpha.19 (Upcoming)
+
+### 🎉 New features
+
+- Migrated icons to use [LifeSG React Icons](https://www.npmjs.com/package/@lifesg/react-icons)
+> As such `Icon` component will be deprecated in the next release
+
+### 🐞 Bug fixes
+
+- Improvements to component typings
+---
+
 ## v1.0.0-alpha.18
 
 ### 🎉 New features

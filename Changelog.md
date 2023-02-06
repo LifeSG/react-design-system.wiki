@@ -21,6 +21,7 @@ Template. Keep at top
 
 - Migrated icons to use [LifeSG React Icons](https://www.npmjs.com/package/@lifesg/react-icons)
 > As such `Icon` component will be deprecated in the next release
+- Introduce the `PhoneNumberInput`
 
 ### 🐞 Bug fixes
 

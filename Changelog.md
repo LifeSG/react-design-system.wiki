@@ -15,7 +15,7 @@ Template. Keep at top
 ---
 
 -->
-## v1.0.0-alpha.19 (Upcoming)
+## v1.0.0-alpha.19
 
 ### 🎉 New features
 

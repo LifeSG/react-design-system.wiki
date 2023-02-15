@@ -22,6 +22,7 @@ Template. Keep at top
 - Introduce design tokens to the theme
 - Support box shadow theming for input elements through design tokens
 - Update illustrations for unsupported browser and 500 error in `ErrorDisplay`
+- [**BREAKING**] `Icon` component removed
 
 ### 🐞 Bug fixes
 

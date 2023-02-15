@@ -15,6 +15,20 @@ Template. Keep at top
 ---
 
 -->
+## v1.0.0-alpha.20
+
+### 🎉 New features
+
+- Introduce design tokens to the theme
+- Support box shadow theming for input elements through design tokens
+- Update illustrations for unsupported browser and 500 error in `ErrorDisplay`
+
+### 🐞 Bug fixes
+
+- Fix unnecessary attributes getting passed to input container
+
+---
+
 ## v1.0.0-alpha.19
 
 ### 🎉 New features

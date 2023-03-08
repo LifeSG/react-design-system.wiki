@@ -8,6 +8,10 @@ Template. Keep at top
 
 - Type here...
 
+### 🖌️ Style fixes
+
+- Type here...
+
 ### 🐞 Bug fixes
 
 - Type here...
@@ -15,6 +19,28 @@ Template. Keep at top
 ---
 
 -->
+
+## v1.0.0-alpha.21
+
+### 🎉 New features
+
+- Introduce `Calendar` component
+- Introduce `OtpInput` component
+- Introduce fixed country code feature for `PhoneNumberInput`
+- Introduce new loading animation
+
+### 🖌️ Style fixes
+
+- General style fixes to input components
+- Fix `ErrorDisplay` style on mobile
+
+### 🐞 Bug fixes
+
+- Fix keypress events (e.g. tab, copying, pasting) that were not permitted on the `PhoneNumberInput`
+- Fix `onBlur` events not being triggered in the `PhoneNumberInput`
+
+---
+
 ## v1.0.0-alpha.20
 
 ### 🎉 New features

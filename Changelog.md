@@ -24,10 +24,10 @@ Template. Keep at top
 
 ### 🎉 New features
 
-- Introduce `Calendar` component
-- Introduce `OtpInput` component
-- Introduce fixed country code feature for `PhoneNumberInput`
-- Introduce new loading animation
+- `Calendar` component
+- `OtpInput` component
+- Fixed country code feature for `PhoneNumberInput`
+- New loading animation
 
 ### 🖌️ Style fixes
 

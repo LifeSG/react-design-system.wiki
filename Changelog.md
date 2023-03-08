@@ -32,12 +32,12 @@ Template. Keep at top
 ### 🖌️ Style fixes
 
 - General style fixes to input components
-- Fix `ErrorDisplay` style on mobile
+- `ErrorDisplay` style on mobile
 
 ### 🐞 Bug fixes
 
-- Fix keypress events (e.g. tab, copying, pasting) that were not permitted on the `PhoneNumberInput`
-- Fix `onBlur` events not being triggered in the `PhoneNumberInput`
+- Keypress events (e.g. tab, copying, pasting) not permitted on the `PhoneNumberInput`
+- `onBlur` events not being triggered in the `PhoneNumberInput`
 
 ---
 

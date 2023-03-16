@@ -20,6 +20,22 @@ Template. Keep at top
 
 -->
 
+## v1.0.0-alpha.22
+
+### 🎉 New features
+
+- Various `OTPInput` enhancements
+  - Button props are now optional
+  - Better support for `value` prop
+  - **[BREAKING]** Return value as `string[]`
+
+### 🐞 Bug fixes
+
+- Missing root-level export for `OTPInput`
+- Checkbox in `Overlay` not reflecting its current checked state
+
+---
+
 ## v1.0.0-alpha.21
 
 ### 🎉 New features

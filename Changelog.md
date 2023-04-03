@@ -30,7 +30,6 @@ Template. Keep at top
 - `LoadingDotsSpinner` animation component along with ability to customise color
 - `Navbar` enhancements
    - Add sub menu
-   - Add search component
    - Add secondary logo support
 
 ### 🖌️ Style fixes

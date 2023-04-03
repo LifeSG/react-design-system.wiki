@@ -25,8 +25,13 @@ Template. Keep at top
 
 - `Toggle` component to replace `ToggleButton`
 - **[WARNING]** `ToggleButton` will be deprecated in the full release
+- `Filter` component
 - `Filter.Checkbox` widget to select multiple options from a list
 - `LoadingDotsSpinner` animation component along with ability to customise color
+- `Navbar` enhancements
+   - Add sub menu
+   - Add search component
+   - Add secondary logo support
 
 ### 🖌️ Style fixes
 

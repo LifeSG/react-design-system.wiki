@@ -19,6 +19,20 @@ Template. Keep at top
 ---
 
 -->
+## v1.0.0-alpha.23
+
+### 🎉 New features
+
+- `Toggle` component to replace `ToggleButton`
+- **[WARNING]** `ToggleButton` will be deprecated in the full release
+- `Filter.Checkbox` widget to select multiple options from a list
+- `LoadingDotsSpinner` animation component along with ability to customise color
+
+### 🖌️ Style fixes
+
+- Fixes to `Calendar` component
+
+---
 
 ## v1.0.0-alpha.22
 

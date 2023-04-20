@@ -29,7 +29,7 @@ Template. Keep at top
    -  Default title and description have been replaced with placeholder content. Do remember to update existing usages.
 - Implement `resourceScheme` to `Theme` to enable customisation of assets and resources on a theme level
 
-### 🖌️ Bug fixes
+### 🐞 Bug fixes
 
 - Add fallback image for `Navbar` brand and secondary brand in the event image asset is unreachable
 

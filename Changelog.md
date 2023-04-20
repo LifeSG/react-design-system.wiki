@@ -19,6 +19,22 @@ Template. Keep at top
 ---
 
 -->
+## v1.0.0-alpha.24
+
+### 🎉 New features
+
+- `Toast` component
+- `TimeSlotBar` component
+- **[BREAKING]** Update assets for `ErrorDisplay` and add new error types
+   -  Default title and description have been replaced with placeholder content. Do remember to update existing usages.
+- Implement `resourceScheme` to `Theme` to enable customisation of assets and resources on a theme level
+
+### 🖌️ Bug fixes
+
+- Add fallback image for `Navbar` brand and secondary brand in the event image asset is unreachable
+
+---
+
 ## v1.0.0-alpha.23
 
 ### 🎉 New features

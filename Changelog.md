@@ -19,6 +19,22 @@ Template. Keep at top
 ---
 
 -->
+
+## (Upcoming) v1.0.0
+
+We have released our first version! 🎉
+
+We have added new components and improved the existing ones!
+
+### Notable changes
+- Introduction of sub directory imports. Refer to our [docs](https://designsystem.life.gov.sg/react/index.html?path=/story/getting-started-installation--page) for more information. 
+- Design tokens to `Theme` to enable granular customisations to theme properties
+- Icons have been moved to [@lifesg/react-icons](https://www.npmjs.com/package/@lifesg/react-icons) to reduct the package size
+
+Refer to this [migration document](https://github.com/LifeSG/react-design-system/blob/master/MIGRATION.md) to understand more of the changes that are required when using the new Design System.
+
+---
+
 ## v1.0.0-alpha.24
 
 ### 🎉 New features

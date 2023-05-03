@@ -20,9 +20,9 @@ Template. Keep at top
 
 -->
 
-## (Upcoming) v1.0.0
+## v1.0.0
 
-We have released our first version! 🎉
+It's official! We have released our first version! 🎉
 
 We have added new components and improved the existing ones!
 

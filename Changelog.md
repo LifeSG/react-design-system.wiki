@@ -20,6 +20,15 @@ Template. Keep at top
 
 -->
 
+## v1.0.1
+
+### 🐞 Bug fixes
+
+- Fix `Calendar` not starting at the correct month if the `value` property is being specified
+- Fix "crypto is not defined" error when using `Toggle`
+
+---
+
 ## v1.0.0
 
 It's official! We have released our first version! 🎉

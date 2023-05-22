@@ -39,6 +39,8 @@ Template. Keep at top
 - Fix "crypto is not defined" error when using `Toggle` as earlier fix did not resolve issue completely
 - Fix checkbox indicator not appearing for selected items on `Form.MultiSelect` when using non-object arrays as the options
 
+---
+
 ## v1.0.1
 
 ### 🐞 Bug fixes

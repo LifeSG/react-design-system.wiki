@@ -20,6 +20,18 @@ Template. Keep at top
 
 -->
 
+## v1.1.0-canary.1
+
+### 🎉 New features
+
+- Add range selection for `DateInput` (**Important note**: This is an interim feature and the range selection will be broken out into `DateRangeInput` in v2)
+- Add ability to add custom call to action component for `Form.InputSelect` and it's standalone component
+- Add `TimeRangePicker`. (**Important note**: Some props are in review and subjected to revision in v2)
+- Add `RangeSelect`
+- Add `ImageButton`
+
+---
+
 ## v1.0.2
 
 ### 🐞 Bug fixes

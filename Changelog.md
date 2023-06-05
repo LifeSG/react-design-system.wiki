@@ -20,6 +20,16 @@ Template. Keep at top
 
 -->
 
+## v1.1.0
+
+v1 is now in maintenance mode. We are gearing up for a v2 release which will include enhancements to existing components and breaking api changes.
+
+### 🖌️ Style fixes
+
+- Set dynamic width on `ImageButton` and add out-of-the-box support for flex parents
+
+---
+
 ## v1.1.0-canary.1
 
 ### 🎉 New features

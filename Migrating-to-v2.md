@@ -1,6 +1,7 @@
 Along with the additions that come along with this update, here are some notable breakages or warnings you need to be aware of.
 
 ## Summary of changes
+- [Calendar](#calendar)
 - [Date inputs](#date-input)
 - [Timepicker](#timepicker)
 - [InputMultiSelect](#multiselect)
@@ -8,6 +9,12 @@ Along with the additions that come along with this update, here are some notable
 
 
 ## Changes
+
+<a id="calendar" />
+
+### Calendar
+
+- The `between` prop has been replaced with `minDate` and `maxDate` for more flexibility
 
 <a id="date-input" />
 

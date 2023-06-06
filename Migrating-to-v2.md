@@ -1,2 +1,47 @@
 # Migrating to v2
 
+Along with the additions that come along with this update, here are some notable breakages or warnings you need to be aware of.
+
+## Summary of changes
+- [Date inputs](#date-input)
+- [Timepicker](#timepicker)
+- [InputMultiSelect](#multiselect)
+- [InputRangeSelect](#rangeselect)
+
+
+## Changes
+
+<a id="date-input" />
+
+### DateInput
+
+- We have split the ranged selection in `DateInput` into a separate component called `DateRangeInput`. As such all props relating to ranged selections have been removed from `DateInput`. 
+- The `between` prop has also been replaced with `minDate` and `maxDate` for more flexibility
+
+<a id="timepicker" />
+
+### Timepicker
+
+- The 12hr formatted values will be in uppercase (i.e. am/pm will be AM/PM)
+
+<a id="multiselect" />
+
+### InputMultiSelect
+
+The import path has been amended to
+```
+import { InputMultiSelect } from "@lifesg/react-design-system/input-multi-select";
+```
+If you are importing from `Form`, there are no changes required.
+
+<a id="rangeselect" />
+
+### InputRangeSelect
+
+The import path has been amended to
+```
+import { InputRangeSelect } from "@lifesg/react-design-system/input-range-select";
+```
+If you are importing from `Form`, there are no changes required.
+
+

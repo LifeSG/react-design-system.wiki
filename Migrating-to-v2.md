@@ -1,5 +1,3 @@
-# Migrating to v2
-
 Along with the additions that come along with this update, here are some notable breakages or warnings you need to be aware of.
 
 ## Summary of changes

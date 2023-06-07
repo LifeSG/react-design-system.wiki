@@ -7,7 +7,6 @@ Along with the additions that come along with this update, here are some notable
 - [InputMultiSelect](#multiselect)
 - [InputRangeSelect](#rangeselect)
 
-
 ## Changes
 
 <a id="calendar" />
@@ -28,6 +27,7 @@ Along with the additions that come along with this update, here are some notable
 ### Timepicker
 
 - The 12hr formatted values will be in uppercase (i.e. am/pm will be AM/PM)
+- `TimeRangePicker` format now defaults to 24hr to remain consistent with `Timepicker`. You will need to set `format="12hr"` explicitly.
 
 <a id="multiselect" />
 

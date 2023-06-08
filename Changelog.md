@@ -20,6 +20,39 @@ Template. Keep at top
 
 -->
 
+## v2.0.0-canary.1
+
+Welcome to v2! Refer to this [migration guide](https://github.com/LifeSG/react-design-system/wiki/Migrating-to-v2) on the changes that are required when upgrading from v1.
+
+> **Note**: IconButton will also be reworked with a different design and new props in the near future
+
+### 🎉 New features
+
+- Add sub label to `Toggle`
+- Add `TimeSlotWeekView` to display timeslots for a week
+- Enhancements to `Calendar` and date pickers
+    - [BREAKING] Split ranged date input from `DateInput` to the new `DateRangeInput`
+    - [BREAKING] Replace `between` with `minDate` and `maxDate`
+    - Allow date inputs to be cleared by deleting the typed characters
+    - Introduce `styleType` prop to control the border for the standalone calendar
+    - Extend `onYearMonthDisplay` prop to date inputs
+    - Allow selection of disabled dates
+- [WARNING] Time pickers return `12hr` formatted values in uppercase i.e. am/pm is now AM/PM
+- [BREAKING] Updated import paths of `InputMultiSelect` and `InputRangeSelect`
+- Add stretch layout to `Navbar` and `Footer` (not confined to the max width settings)
+- Add `Pagination` to support paged navigation
+
+### 🖌️ Style fixes
+
+- Amend width of calendar dropdown to match the parent input for date pickers
+
+### 🐞 Bug fixes
+
+- Fix cancel and done button on `DateInput` interfering with a form’s submit button
+- Fix `className` property not assigned correctly to the wrapper for `InputSelect`, `InputMultiSelect` and `RangeSelect` 
+
+---
+
 ## v1.1.0
 
 v1 is now in maintenance mode. We are gearing up for a v2 release which will include enhancements to existing components and breaking api changes.

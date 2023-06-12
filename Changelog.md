@@ -20,6 +20,20 @@ Template. Keep at top
 
 -->
 
+## v2.0.0-canary.2 (Draft)
+
+### 🎉 New features
+
+- New RBS theme. View the colour palette [here](https://designsystem.life.gov.sg/react/index.html?path=/story/general-color-rbs-color--page)
+- Add `Table` design token
+- [BREAKING] `IconButton` styling has been reworked to match `Button`
+
+### 🐞 Bug fixes
+
+- Fix infinite rendering in calendar and date pickers in scenarios where onYearMonthDisplay modifies the value
+
+---
+
 ## v2.0.0-canary.1
 
 Welcome to v2! Refer to this [migration guide](https://github.com/LifeSG/react-design-system/wiki/Migrating-to-v2) on the changes that are required when upgrading from v1.

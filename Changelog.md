@@ -20,17 +20,18 @@ Template. Keep at top
 
 -->
 
-## v2.0.0-canary.2 (Draft)
+## v2.0.0-canary.2
 
 ### 🎉 New features
 
-- New RBS theme. View the colour palette [here](https://designsystem.life.gov.sg/react/index.html?path=/story/general-color-rbs-color--page)
-- Add `Table` design token
-- [BREAKING] `IconButton` styling has been reworked to match `Button`
+- Introduce RBS theme. You can view the colour palette [here](https://designsystem.life.gov.sg/react/index.html?path=/story/general-color-rbs-color--page)
+- Add `Table` design tokens to manage table cell styling
+- [BREAKING] `IconButton` styling has been reworked to match `Button` and props have been updated
 
 ### 🐞 Bug fixes
 
-- Fix infinite rendering in calendar and date pickers in scenarios where onYearMonthDisplay modifies the value
+- Fix infinite rendering in calendar and date pickers in scenarios where `onYearMonthDisplayChange` modifies the value
+- To be consistent with the calendar, `TimeSlotWeekView.onWeekDisplayChange` now fires on mount as well
 
 ---
 

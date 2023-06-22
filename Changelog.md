@@ -20,6 +20,12 @@ Template. Keep at top
 
 -->
 
+## v1.1.1 (Upcoming)
+
+### 🖌️ Style fixes
+
+- Update Accent dark colours for the Base color set
+
 ## v2.0.0-canary.2
 
 ### 🎉 New features

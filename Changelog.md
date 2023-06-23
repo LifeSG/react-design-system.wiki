@@ -20,7 +20,7 @@ Template. Keep at top
 
 -->
 
-## v1.1.1 (Upcoming)
+## v1.1.1
 
 ### 🖌️ Style fixes
 

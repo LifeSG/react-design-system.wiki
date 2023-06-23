@@ -20,11 +20,35 @@ Template. Keep at top
 
 -->
 
+## v2.0.0-canary.3
+
+### 🎉 New features
+
+- Introduce the `Drawer` component. [More details](https://designsystem.life.gov.sg/react/index.html?path=/docs/modules-drawer--drawer)
+
+### 🐞 Bug fixes
+
+- Fix typing issue in `Toast` props
+
+### 🖌️ Style fixes
+
+- Update Accent dark colors for the Base color set
+- Update Shadow accent color for RBS color set
+- Standardise input heights
+- Fix misaligned `InputGroup` children
+- Fix `OtpInput` display on small mobile viewports
+- Fix width styling on `DateInput` and `DateRangeInput`
+- Display mobile mode of `Filter` in tablet viewport
+
+---
+
 ## v1.1.1
 
 ### 🖌️ Style fixes
 
 - Update Accent dark colours for the Base color set
+
+---
 
 ## v2.0.0-canary.2
 

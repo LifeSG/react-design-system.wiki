@@ -78,6 +78,8 @@ Welcome to v2! Refer to this [migration guide](https://github.com/LifeSG/react-d
 - Enhancements to `Calendar` and date pickers
     - [BREAKING] Split ranged date input from `DateInput` to the new `DateRangeInput`
     - [BREAKING] Replace `between` with `minDate` and `maxDate`
+    - [BREAKING] `onChangeRaw` and `onBlurRaw` have been removed
+    - [BREAKING] `onBlur` no longer returns the date value. Use `onChange` to get value changes instead
     - Allow date inputs to be cleared by deleting the typed characters
     - Introduce `styleType` prop to control the border for the standalone calendar
     - Extend `onYearMonthDisplay` prop to date inputs

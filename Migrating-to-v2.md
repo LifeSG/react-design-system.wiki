@@ -21,6 +21,7 @@ Along with the additions that come along with this update, here are some notable
 
 - We have split the ranged selection in `DateInput` into a separate component called `DateRangeInput`. As such all props relating to ranged selections have been removed from `DateInput`. 
 - The `between` prop has also been replaced with `minDate` and `maxDate` for more flexibility
+- `onChange` is only invoked when a valid selection is made
 
 <a id="timepicker" />
 

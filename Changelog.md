@@ -20,6 +20,16 @@ Template. Keep at top
 
 -->
 
+## v1.1.2
+
+### 🐞 Bug fixes
+
+- Fix button types in all components
+   - This was done to fix a bug whereby clicking on the "Save" button in `DateInput` unintentionally submits a form
+   - Take the chance to amend all the internal button types to `button` to prevent similar instances from happening 
+
+---
+
 ## v2.0.0-canary.3
 
 ### 🎉 New features

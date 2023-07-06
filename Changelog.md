@@ -20,6 +20,20 @@ Template. Keep at top
 
 -->
 
+## v2.0.0-canary.4
+
+### 🎉 New features
+
+- `Sidenav` component
+- Add ability to collapse or expand all `Accordion` items on initial render
+
+### 🐞 Bug fixes
+
+- Fix SSR error where `document` or `window` is not defined
+- Fix button types in remaining components to prevent unintentional form submission
+
+---
+
 ## v1.1.2
 
 ### 🐞 Bug fixes

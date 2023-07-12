@@ -20,6 +20,25 @@ Template. Keep at top
 
 -->
 
+## Upcoming (v2.0.0-canary.5)
+
+### 🎉 New features
+
+- `FileUpload` component
+- `Pill` component
+- Add week selection for `DateInput` and `DateRangeInput`
+- Add `onDismiss` callback for `Toast`
+
+### 🐞 Bug fixes
+
+- Fix caret position for formatted input fields such as `PhoneNumberInput` and `UnitNumberInput`
+
+### 🖌️ Style fixes
+
+- Fixes for `Drawer` particularly the element focus order and cross button color
+
+---
+
 ## v2.0.0-canary.4
 
 ### 🎉 New features

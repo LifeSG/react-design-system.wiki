@@ -27,6 +27,7 @@ Template. Keep at top
 - `FileUpload` component
 - `Pill` component
 - Add week selection for `DateInput` and `DateRangeInput`
+- Add `onFocus` callback for `DateInput`, `DateRangeInput`, `TimeInput` and `TimeRangeInput`
 - Add `onDismiss` callback for `Toast`
 
 ### 🐞 Bug fixes
@@ -35,7 +36,9 @@ Template. Keep at top
 
 ### 🖌️ Style fixes
 
-- Fixes for `Drawer` particularly the element focus order and cross button color
+- Fix `Drawer` element focus order and cross button color
+- Fix `Calendar` styling and the calendar that appears in the date inputs
+- Fix `Filter` animation
 
 ---
 

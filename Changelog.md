@@ -42,6 +42,28 @@ Template. Keep at top
 
 ---
 
+## v2.0.0-canary.5
+
+### 🎉 New features
+
+- `FileUpload` component. [More details](https://designsystem.life.gov.sg/react/index.html?path=/docs/modules-fileupload--file-upload)
+- `Pill` component. [More details](https://designsystem.life.gov.sg/react/index.html?path=/docs/modules-pill--pill)
+- Add week selection for `DateInput` and `DateRangeInput`
+- Add `onFocus` callback for `DateInput`, `DateRangeInput`, `TimeInput` and `TimeRangeInput`
+- Add `onDismiss` callback for `Toast`
+
+### 🐞 Bug fixes
+
+- Fix caret position for formatted input fields such as `PhoneNumberInput` and `UnitNumberInput`
+
+### 🖌️ Style fixes
+
+- Fix `Drawer` element focus order and cross button color
+- Fix `Calendar` styling and the calendar that appears in the date inputs
+- Fix `Filter` animation
+
+---
+
 ## v2.0.0-canary.4
 
 ### 🎉 New features

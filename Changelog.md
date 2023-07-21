@@ -20,22 +20,6 @@ Template. Keep at top
 
 -->
 
-## version-number
-
-### 🎉 New features
-
-- Type here...
-
-### 🖌️ Style fixes
-
-- Type here...
-
-### 🐞 Bug fixes
-
-- Type here...
-
----
-
 ## v2.0.0-canary.6 (Draft)
 
 ### 🎉 New features

@@ -20,25 +20,41 @@ Template. Keep at top
 
 -->
 
-## v2.0.0-canary.5
+## version-number
 
 ### 🎉 New features
 
-- `FileUpload` component. [More details](https://designsystem.life.gov.sg/react/index.html?path=/docs/modules-fileupload--file-upload)
-- `Pill` component. [More details](https://designsystem.life.gov.sg/react/index.html?path=/docs/modules-pill--pill)
-- Add week selection for `DateInput` and `DateRangeInput`
-- Add `onFocus` callback for `DateInput`, `DateRangeInput`, `TimeInput` and `TimeRangeInput`
-- Add `onDismiss` callback for `Toast`
-
-### 🐞 Bug fixes
-
-- Fix caret position for formatted input fields such as `PhoneNumberInput` and `UnitNumberInput`
+- Type here...
 
 ### 🖌️ Style fixes
 
-- Fix `Drawer` element focus order and cross button color
-- Fix `Calendar` styling and the calendar that appears in the date inputs
-- Fix `Filter` animation
+- Type here...
+
+### 🐞 Bug fixes
+
+- Type here...
+
+---
+
+## v2.0.0-canary.6 (Draft)
+
+### 🎉 New features
+
+- `Tag` component. [More details](https://designsystem.life.gov.sg/react/index.html?path=/story/modules-tag--tag)
+- `PredictiveTextInput` component. [More details](https://designsystem.life.gov.sg/react/index.html?path=/story/form-predictivetextinput--predictive-text-input)
+- `Accordion.Item` enhancements
+  - Support for programmatic expand or collapse
+  - Allow overriding of initial display state per item
+
+### 🐞 Bug fixes
+
+- Fix edge case where `Overlay` background is scrollable
+- Fix `Popover` remaining positioned above when there is no space available at the top of the screen
+
+### 🖌️ Style fixes
+
+- Remove extra border from `Toggle` and `RadioButton` in Safari 13
+- Increase z-index of `Popover`
 
 ---
 

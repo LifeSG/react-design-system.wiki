@@ -20,6 +20,22 @@ Template. Keep at top
 
 -->
 
+## v2.0.0-canary.7
+
+### 🎉 New features
+
+- Allow `RangeSelect` selection to be cleared
+
+### 🐞 Bug fixes
+
+- Export `DesignToken` at the top level
+- Trigger `onChange` when input values are padded in `UnitNumberInput`
+- `PredictiveTextInput` fixes
+  - Handle undefined `selectedOption`
+  - Ensure input is cleared even when dropdown list is not shown
+
+---
+
 ## v2.0.0-canary.6
 
 ### 🎉 New features

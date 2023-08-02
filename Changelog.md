@@ -20,6 +20,23 @@ Template. Keep at top
 
 -->
 
+## v2.0.0-canary.8
+
+### 🎉 New features
+
+- Customise auto dismiss time for `Toast`
+- Display "All selected" if all options are selected for `MultiSelect`
+
+### 🖌️ Style fixes
+
+- Allow `Popover` to scroll on mobile view when content overflows
+
+### 🐞 Bug fixes
+
+- Update built-in search in `InputSelect`, `InputMultiSelect` and `InputGroup` to be case-insensitive for secondary label
+
+---
+
 ## v2.0.0-canary.7
 
 ### 🎉 New features

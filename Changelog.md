@@ -20,7 +20,7 @@ Template. Keep at top
 
 -->
 
-## v2.0.0 (wip)
+## v2.0.0
 
 We have officially released a new major version! 🎉
 

@@ -1,6 +1,7 @@
 Along with the additions that come along with this update, here are some notable breakages or warnings you need to be aware of.
 
 ## Summary of changes
+- [@lifesg/react-icons](#icons)
 - [Calendar](#calendar)
 - [Date inputs](#date-input)
 - [Timepicker](#timepicker)
@@ -8,6 +9,12 @@ Along with the additions that come along with this update, here are some notable
 - [InputRangeSelect](#rangeselect)
 
 ## Changes
+
+<a id="icons" />
+
+### @lifesg/react-icons
+
+- `@lifesg/react-icons` is now a peer dependency. If you rely on `--legacy-peer-deps` or are < npm 7, you will need to add `@lifesg/react-icons` to your project dependencies.
 
 <a id="calendar" />
 

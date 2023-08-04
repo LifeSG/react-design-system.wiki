@@ -57,4 +57,12 @@ import { InputRangeSelect } from "@lifesg/react-design-system/input-range-select
 ```
 If you are importing from `Form`, there are no changes required.
 
+<a id="IconButton" />
 
+### IconButton
+
+The component has been reworked to match the existing `Button`. The `focusHighlight` and `focusOutline` props are no longer available.
+
+### Popover
+
+The default z-index has been increased from `2` to `50`. Verify if the current usage in your page may unintentionally block other elements.

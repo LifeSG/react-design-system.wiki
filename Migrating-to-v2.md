@@ -7,6 +7,8 @@ Along with the additions that come along with this update, here are some notable
 - [Timepicker](#timepicker)
 - [InputMultiSelect](#multiselect)
 - [InputRangeSelect](#rangeselect)
+- [IconButton](#iconbutton)
+- [Popover](#popover)
 
 ## Changes
 
@@ -57,11 +59,13 @@ import { InputRangeSelect } from "@lifesg/react-design-system/input-range-select
 ```
 If you are importing from `Form`, there are no changes required.
 
-<a id="IconButton" />
+<a id="iconbutton" />
 
 ### IconButton
 
 The component has been reworked to match the existing `Button`. The `focusHighlight` and `focusOutline` props are no longer available.
+
+<a id="popover" />
 
 ### Popover
 

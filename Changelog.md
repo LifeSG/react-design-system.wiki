@@ -20,6 +20,16 @@ Template. Keep at top
 
 -->
 
+## v2.0.0 (wip)
+
+We have officially released a new major version! 🎉
+
+This comes with new components and enhancements to existing ones.
+
+Refer to this [migration document](https://github.com/LifeSG/react-design-system/wiki/Migrating-to-v2) for the changes that are required to upgrade from v1 to v2.
+
+---
+
 ## v2.0.0-canary.8
 
 ### 🎉 New features
@@ -71,7 +81,7 @@ Template. Keep at top
 ### 🖌️ Style fixes
 
 - Remove extra border from `Toggle` and `RadioButton` in Safari 13
-- Increase z-index of `Popover`
+- [WARNING] Increase z-index of `Popover`
 
 ---
 

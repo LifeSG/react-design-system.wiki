@@ -9,6 +9,7 @@ Along with the additions that come along with this update, here are some notable
 - [InputRangeSelect](#rangeselect)
 - [IconButton](#iconbutton)
 - [Popover](#popover)
+- [Others](#others)
 
 ## Changes
 
@@ -70,3 +71,13 @@ The component has been reworked to match the existing `Button`. The `focusHighli
 ### Popover
 
 The default z-index has been increased from `2` to `50`. Verify if the current usage in your page may unintentionally block other elements.
+
+<a id="others" />
+
+---
+
+### Other
+
+> Help! I get a `Cannot read property 'font' of undefined` error in my tests
+
+If you're using the one of the dropdown components (for example, `InputSelect`), set up `jest-canvas-mock` in your tests as per the instructions in https://www.npmjs.com/package/jest-canvas-mock

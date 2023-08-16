@@ -20,6 +20,23 @@ Template. Keep at top
 
 -->
 
+## v2.1.0-canary.1 (Draft)
+
+### 🎉 New features
+
+- `NestedSelect` component
+- Enhance `Navbar`
+  - Support custom nav items
+  - Provide option to selectively display action buttons in the header or drawer on tablet/mobile viewports
+- Update button label in `MultiSelect` to "Clear all"
+- Add button to clear/select all options in `Filter.Checkbox`
+
+### 🐞 Bug fixes
+
+- [WARNING] Lower TypeScript target to `es6` for compatibility with older browsers such as iOS Safari 13
+
+---
+
 ## v2.0.0
 
 We have officially released a new major version! 🎉

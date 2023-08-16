@@ -20,11 +20,11 @@ Template. Keep at top
 
 -->
 
-## v2.1.0-canary.1 (Draft)
+## v2.1.0-canary.1
 
 ### 🎉 New features
 
-- `NestedSelect` component
+- `NestedSelect` component ([more details here](https://designsystem.life.gov.sg/react/index.html?path=/docs/form-nestedselect--nested-select))
 - Enhance `Navbar`
   - Support custom nav items
   - Provide option to selectively display action buttons in the header or drawer on tablet/mobile viewports

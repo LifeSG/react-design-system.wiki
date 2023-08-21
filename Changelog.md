@@ -20,6 +20,20 @@ Template. Keep at top
 
 -->
 
+## v2.1.0-canary.2
+
+### 🎉 New features
+
+- `Checkbox` enhancements
+  - Update look and size to visually match newer components
+  - Introduce `indeterminate` state
+
+### 🐞 Bug fixes
+
+- Fix `Navbar` typings
+
+---
+
 ## v2.1.0-canary.1
 
 ### 🎉 New features

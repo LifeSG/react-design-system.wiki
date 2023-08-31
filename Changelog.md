@@ -20,17 +20,17 @@ Template. Keep at top
 
 -->
 
-## v2.1.0-canary.2 (Draft)
+## v2.1.0-canary.3
 
 ### 🎉 New features
 
 - [WARNING] Make Toast a floating element by default. You may make it inline by passing `sticky={false}`
-- Update `Toast` animation for tablet view
-- New `NestedMultiSelect` component
-- New `MaskedInput` component
+- New `NestedMultiSelect` component. More details [here](https://designsystem.life.gov.sg/react/index.html?path=/docs/form-nestedmultiselect--nested-multi-select)
+- New `MaskedInput` component. More details [here](https://designsystem.life.gov.sg/react/index.html?path=/docs/form-maskedinput--field)
 
 ### 🖌️ Style fixes
 
+- Update `Toast` animation for tablet view
 - Adjust input box shadows
 - Adjust colour of `Modal` close icon
 - Adjust colour of disabled form labels across all form inputs fields

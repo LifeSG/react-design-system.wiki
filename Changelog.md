@@ -20,6 +20,27 @@ Template. Keep at top
 
 -->
 
+## v2.1.0-canary.2 (Draft)
+
+### 🎉 New features
+
+- [WARNING] Make Toast a floating element by default. You may make it inline by passing `sticky={false}`
+- Update `Toast` animation for tablet view
+- New `NestedMultiSelect` component
+- New `MaskedInput` component
+
+### 🖌️ Style fixes
+
+- Adjust input box shadows
+- Adjust colour of `Modal` close icon
+- Adjust colour of disabled form labels across all form inputs fields
+
+### 🐞 Bug fixes
+
+- Handle display of cleared and invalid date values in `DateInput` and `DateRangeInput`
+
+---
+
 ## v2.1.0-canary.2
 
 ### 🎉 New features

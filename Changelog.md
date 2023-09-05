@@ -20,11 +20,25 @@ Template. Keep at top
 
 -->
 
+## v2.1.0-canary.4
+
+### 🎉 New features
+
+- `Navbar` enhancements
+  - Resize brand logo
+  - Support targeted styling for brand section
+
+### 🐞 Bug fixes
+
+- **[BREAKING]** Update sticky style for fixed `Navbar`. This style will mean you will no longer need to add additional padding to your pages to deal with the `Navbar`'s positioning
+
+---
+
 ## v2.1.0-canary.3
 
 ### 🎉 New features
 
-- [WARNING] Make Toast a floating element by default. You may make it inline by passing `sticky={false}`
+- **[BREAKING]** Make Toast a floating element by default. You may make it inline by passing `sticky={false}`
 - New `NestedMultiSelect` component. More details [here](https://designsystem.life.gov.sg/react/index.html?path=/docs/form-nestedmultiselect--nested-multi-select)
 - New `MaskedInput` component. More details [here](https://designsystem.life.gov.sg/react/index.html?path=/docs/form-maskedinput--field)
 

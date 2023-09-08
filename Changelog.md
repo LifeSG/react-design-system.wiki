@@ -20,6 +20,48 @@ Template. Keep at top
 
 -->
 
+## v2.1.0 (Upcoming)
+
+### 🎉 New features
+
+- **[BREAKING]** Make Toast a floating element by default. You may make it inline by passing `sticky={false}`
+- New `NestedSelect` component ([more details here](https://designsystem.life.gov.sg/react/index.html?path=/docs/form-nestedselect--nested-select))
+- New `NestedMultiSelect` component. More details [here](https://designsystem.life.gov.sg/react/index.html?path=/docs/form-nestedmultiselect--nested-multi-select)
+- New `MaskedInput` component. More details [here](https://designsystem.life.gov.sg/react/index.html?path=/docs/form-maskedinput--field)
+- New `UneditableSection` component. More [details](https://designsystem.life.gov.sg/react/index.html?path=/docs/modules-uneditablesection--uneditable-section)
+- Add button to clear/select all options in `Filter.Checkbox`
+- `Checkbox` enhancements
+  - Update look and size to visually match newer components
+  - Introduce `indeterminate` state
+- Update button label in `MultiSelect` to "Clear all"
+- `Navbar` enhancements
+  - Resize brand logo
+  - Support targeted styling for brand section
+  - Support custom nav items
+  - Provide option to selectively display action buttons in the header or drawer on tablet/mobile viewports
+- Enhance `ErrorDisplay` to have more customisation options such as
+   - Introducing `data-id` to the image, title and description components to enable customisation. See [details](https://designsystem.life.gov.sg/react/index.html?path=/docs/modules-errordisplay--error-display#customisation)
+   - Introduce `imageOnly` prop to render just the image without the text content
+
+### 🐞 Bug fixes
+
+- `Navbar`
+    - **[BREAKING]** Update sticky style for fixed `Navbar`. This style will mean you will no longer need to add additional padding to your pages to deal with the `Navbar`'s positioning
+    - Fix typings
+- [WARNING] Lower TypeScript target to `es6` for compatibility with older browsers such as iOS Safari 13
+- Handle display of cleared and invalid date values in `DateInput` and `DateRangeInput`
+- Add `className`, `id` and `data-testid` props for components that are missing them. All components now have the holy trinity ☘️ of props
+- Update `@lifesg/react-icons` peer dependency that caused the `Checkbox` component to not have the updated icon
+
+### 🖌️ Style fixes
+
+- Update `Toast` animation for tablet view
+- Adjust input box shadows
+- Adjust colour of `Modal` close icon
+- Adjust colour of disabled form labels across all form inputs fields
+
+---
+
 ## v2.1.0-canary.5
 
 ### 🎉 New features

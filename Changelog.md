@@ -20,6 +20,22 @@ Template. Keep at top
 
 -->
 
+## v2.1.0-canary.5
+
+### 🎉 New features
+
+- Add `UneditableSection` component. More [details](https://designsystem.life.gov.sg/react/index.html?path=/docs/modules-uneditablesection--uneditable-section)
+- Enhance `ErrorDisplay` to have more customisation options such as
+   - Introducing `data-id` to the image, title and description components to enable customisation. See [details](https://designsystem.life.gov.sg/react/index.html?path=/docs/modules-errordisplay--error-display#customisation)
+   - Introduce `imageOnly` prop to render just the image without the text content
+
+### 🐞 Bug fixes
+
+- Add `className`, `id` and `data-testid` props for components that are missing them. All components now have these holy trinity ☘️
+- Update `@lifesg/react-icons` peer dependency that caused the `Checkbox` component to not have the updated icon
+
+---
+
 ## v2.1.0-canary.4
 
 ### 🎉 New features

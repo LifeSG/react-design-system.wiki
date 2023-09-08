@@ -31,7 +31,7 @@ Template. Keep at top
 
 ### 🐞 Bug fixes
 
-- Add `className`, `id` and `data-testid` props for components that are missing them. All components now have these holy trinity ☘️
+- Add `className`, `id` and `data-testid` props for components that are missing them. All components now have the holy trinity ☘️ of props
 - Update `@lifesg/react-icons` peer dependency that caused the `Checkbox` component to not have the updated icon
 
 ---

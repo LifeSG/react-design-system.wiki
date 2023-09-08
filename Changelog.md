@@ -25,10 +25,10 @@ Template. Keep at top
 ### 🎉 New features
 
 - **[BREAKING]** Make Toast a floating element by default. You may make it inline by passing `sticky={false}`
-- New `NestedSelect` component ([more details here](https://designsystem.life.gov.sg/react/index.html?path=/docs/form-nestedselect--nested-select))
-- New `NestedMultiSelect` component. More details [here](https://designsystem.life.gov.sg/react/index.html?path=/docs/form-nestedmultiselect--nested-multi-select)
-- New `MaskedInput` component. More details [here](https://designsystem.life.gov.sg/react/index.html?path=/docs/form-maskedinput--field)
-- New `UneditableSection` component. More [details](https://designsystem.life.gov.sg/react/index.html?path=/docs/modules-uneditablesection--uneditable-section)
+- New `NestedSelect` component. ([Details](https://designsystem.life.gov.sg/react/index.html?path=/docs/form-nestedselect--nested-select))
+- New `NestedMultiSelect` component. [Details](https://designsystem.life.gov.sg/react/index.html?path=/docs/form-nestedmultiselect--nested-multi-select)
+- New `MaskedInput` component. [Details](https://designsystem.life.gov.sg/react/index.html?path=/docs/form-maskedinput--field)
+- New `UneditableSection` component. [Details](https://designsystem.life.gov.sg/react/index.html?path=/docs/modules-uneditablesection--uneditable-section)
 - Add button to clear/select all options in `Filter.Checkbox`
 - `Checkbox` enhancements
   - Update look and size to visually match newer components
@@ -40,7 +40,7 @@ Template. Keep at top
   - Support custom nav items
   - Provide option to selectively display action buttons in the header or drawer on tablet/mobile viewports
 - Enhance `ErrorDisplay` to have more customisation options such as
-   - Introducing `data-id` to the image, title and description components to enable customisation. See [details](https://designsystem.life.gov.sg/react/index.html?path=/docs/modules-errordisplay--error-display#customisation)
+   - Introducing `data-id` to the image, title and description components to enable customisation. [Details](https://designsystem.life.gov.sg/react/index.html?path=/docs/modules-errordisplay--error-display#customisation)
    - Introduce `imageOnly` prop to render just the image without the text content
 
 ### 🐞 Bug fixes

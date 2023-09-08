@@ -25,7 +25,7 @@ Template. Keep at top
 ### 🎉 New features
 
 - **[BREAKING]** Make Toast a floating element by default. You may make it inline by passing `sticky={false}`
-- New `NestedSelect` component. ([Details](https://designsystem.life.gov.sg/react/index.html?path=/docs/form-nestedselect--nested-select))
+- New `NestedSelect` component. [Details](https://designsystem.life.gov.sg/react/index.html?path=/docs/form-nestedselect--nested-select)
 - New `NestedMultiSelect` component. [Details](https://designsystem.life.gov.sg/react/index.html?path=/docs/form-nestedmultiselect--nested-multi-select)
 - New `MaskedInput` component. [Details](https://designsystem.life.gov.sg/react/index.html?path=/docs/form-maskedinput--field)
 - New `UneditableSection` component. [Details](https://designsystem.life.gov.sg/react/index.html?path=/docs/modules-uneditablesection--uneditable-section)

@@ -24,10 +24,10 @@ Template. Keep at top
 
 ### 🎉 New features
 
-- Introduce `hideNavBranding` prop to `Navbar` to hide brand logos completely
-- Updated `DateInput` without button to return to day view after selecting month/year
+- Introduce `hideNavBranding` prop for `Navbar` to hide brand logos completely
+- Update `DateInput` without button to return to day view after selecting month/year
 - Introduce more `Timeline` variants
-- `Alert` enhancements
+- `Alert` enhancements 
   - Add small variant
   - Display matching status icon with `showIcon`
   - Support custom icon for hyperlink
@@ -39,7 +39,7 @@ Template. Keep at top
 ### 🐞 Bug fixes
 
 - Fix `Navbar` mobile menu button appearing even if no items or action buttons are specified
-- Handle `pageSize` prop change in `Pagination`
+- Ensure `Pagination` reflects `pageSize` prop change
 
 ---
 

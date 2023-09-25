@@ -20,6 +20,29 @@ Template. Keep at top
 
 -->
 
+## v2.2.0-canary.1 (upcoming)
+
+### 🎉 New features
+
+- Introduce `hideNavBranding` prop to `Navbar` to hide brand logos completely
+- Updated `DateInput` without button to return to day view after selecting month/year
+- Introduce more `Timeline` variants
+- `Alert` enhancements
+  - Add small variant
+  - Display matching status icon with `showIcon`
+  - Support custom icon for hyperlink
+
+### 🖌️ Style fixes
+
+- Reduce `Navbar` logo size on smallest screen to cater for wider logos 
+
+### 🐞 Bug fixes
+
+- Fix `Navbar` mobile menu button appearing even if no items or action buttons are specified
+- Handle `pageSize` prop change in `Pagination`
+
+---
+
 ## v2.1.0
 
 ### 🎉 New features

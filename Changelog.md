@@ -20,6 +20,14 @@ Template. Keep at top
 
 -->
 
+## v2.2.0-canary.2
+
+### 🎉 New features
+
+- New `DataTable` component. [Details](https://designsystem.life.gov.sg/react/index.html?path=/docs/modules-datatable--data-table)
+
+---
+
 ## v2.2.0-canary.1
 
 ### 🎉 New features

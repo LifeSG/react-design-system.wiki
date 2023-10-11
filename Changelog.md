@@ -20,12 +20,12 @@ Template. Keep at top
 
 -->
 
-## v2.2.0-canary.3 (Upcoming)
+## v2.2.0-canary.3
 
 ### 🎉 New features
 
-- New `CountdownTimer` component
-- Set initial expanded state and support custom handling in `Filter.Item`
+- New `CountdownTimer` component. [Details](https://designsystem.life.gov.sg/react/index.html?path=/docs/modules-countdowntimer--countdown-timer)
+- Support handling of expanded state in `Filter.Item`
 - Support auto transformation of `MaskedInput` value to uppercase or lowercase
 
 ### 🐞 Bug fixes

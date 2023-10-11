@@ -20,6 +20,21 @@ Template. Keep at top
 
 -->
 
+## v2.2.0-canary.3 (Upcoming)
+
+### 🎉 New features
+
+- New `CountdownTimer` component
+- Set initial expanded state and support custom handling in `Filter.Item`
+- Support auto transformation of `MaskedInput` value to uppercase or lowercase
+
+### 🐞 Bug fixes
+
+- Resolve React unique key prop warning in `Filter.Checkbox`
+- Fix invalid DOM nesting when specifying custom title or description in `FileUpload` 
+
+---
+
 ## v2.2.0-canary.2
 
 ### 🎉 New features

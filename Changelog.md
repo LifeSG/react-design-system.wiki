@@ -20,6 +20,17 @@ Template. Keep at top
 
 -->
 
+## v2.2.0-canary.4
+
+### 🎉 New features
+
+- Add prop in `Accordion` to enable it to be expanded by default
+- Add prop to enable maxlines display in `Text`. Content that exceeds the max lines will be truncated
+- Add `Layout.ColDiv` component for easier rendering of divs conforming to the grid columns
+  - Props to allow easier specification of column widths across different viewports
+
+---
+
 ## v2.2.0-canary.3
 
 ### 🎉 New features

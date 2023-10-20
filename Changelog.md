@@ -25,8 +25,8 @@ Template. Keep at top
 ### 🎉 New features
 
 - Add prop in `Accordion` to enable it to be expanded by default
-- Add prop to enable maxlines display in `Text`. Content that exceeds the max lines will be truncated
-- Add `Layout.ColDiv` component for easier rendering of divs conforming to the grid columns
+- Add prop to enable maxlines display in `Text`. Content that exceeds the max lines will be truncated. [More details](https://designsystem.life.gov.sg/react/index.html?path=/docs/general-text-introduction--introduction#component-api)
+- Add `Layout.ColDiv` component for easier rendering of divs conforming to the grid columns. [More details](https://designsystem.life.gov.sg/react/index.html?path=/docs/getting-started-layout-column-divs--column-divs)
   - Props to allow easier specification of column widths across different viewports
 
 ---

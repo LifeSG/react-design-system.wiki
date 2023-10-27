@@ -20,6 +20,20 @@ Template. Keep at top
 
 -->
 
+## v2.2.0-canary.5
+
+### 🎉 New features
+
+- Add `BookingSG` theme resources for `ErrorDisplay`. This affects the graphics only
+- Enhance `Form` components to support `ColDiv` props to enable easier styling in grid layouts
+   - You can now make use of the `mobileCols`, `tabletCols` and `desktopCols` props directly on the `Form` components instead of wrapping it around a div with column-wise styling
+
+### 🐞 Bug fixes
+
+- Fix incorrect text color on `Alert`
+
+---
+
 ## v2.2.0-canary.4
 
 ### 🎉 New features

@@ -20,13 +20,13 @@ Template. Keep at top
 
 -->
 
-## v2.2.0-canary.6 (Upcoming)
+## v2.2.0-canary.6
 
 ### 🎉 New features
 
 - Add fixed ranged variant for `DateRangeInput`
 - Introduce MyLegacy theme
-- Hide Done and Cancel buttons for the `DateInput` when `withButton` is false. Previously they were always forced to show on mobile viewports
+- Hide Done and Cancel buttons for `DateInput` when `withButton` is false. Previously they were always forced to show on mobile viewports
 
 ### 🖌️ Style fixes
 

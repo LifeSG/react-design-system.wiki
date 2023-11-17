@@ -20,6 +20,26 @@ Template. Keep at top
 
 -->
 
+## v2.2.0-canary.6 (Upcoming)
+
+### 🎉 New features
+
+- Add fixed ranged variant for `DateRangeInput`
+- Introduce MyLegacy theme
+- Hide Done and Cancel buttons for the `DateInput` when `withButton` is false. Previously they were always forced to show on mobile viewports
+
+### 🖌️ Style fixes
+
+- Fix value overflow in `DateRangeInput` on smaller device widths and grid layout
+- Fix mismatched box shadow when using other themes in `CountdownTimer`
+
+### 🐞 Bug fixes
+
+- Fix error when `ErrorDisplay` is used without a `ThemeProvider`
+- Fix unscrollable page after replacing `Overlay`s in quick succession
+
+---
+
 ## v2.2.0-canary.5
 
 ### 🎉 New features

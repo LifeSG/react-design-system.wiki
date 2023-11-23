@@ -20,7 +20,55 @@ Template. Keep at top
 
 -->
 
+## v2.2.0
+
+### 🎉 New features
+
+- `Navbar` enhancements
+  - Add `hideNavBranding` prop to hide brand logos completely
+- Date picker enhancements
+  - Update `DateInput` and `DateRangeInput` without button to return to day view after selecting month/year
+  - Hide Done and Cancel buttons for `DateInput` without button
+  - Add fixed ranged variant for `DateRangeInput`
+- Add more `Timeline` variants
+- `Alert` enhancements
+  - Add small variant
+  - Display matching status icon with `showIcon`
+  - Support custom icon for hyperlink
+- New `DataTable` component. [Details](https://designsystem.life.gov.sg/react/index.html?path=/docs/modules-datatable--data-table)
+- New `CountdownTimer` component. [Details](https://designsystem.life.gov.sg/react/index.html?path=/docs/modules-countdowntimer--countdown-timer)
+- Support handling of expanded state in `Filter.Item`
+- Support auto transformation of `MaskedInput` value to uppercase or lowercase
+- Add prop in `Accordion` to enable it to be expanded by default
+- Add prop to enable maxlines display in `Text`. Content that exceeds the max lines will be truncated. [Details](https://designsystem.life.gov.sg/react/index.html?path=/docs/general-text-introduction--introduction#component-api)
+- Support easier styling in grid layouts
+  - Add `Layout.ColDiv` component for easier rendering of divs conforming to the grid columns. [Details](https://designsystem.life.gov.sg/react/index.html?path=/docs/getting-started-layout-column-divs--column-divs)
+  - Enhance `Form` components to support `ColDiv` props
+- Add BookingSG theme resources for `ErrorDisplay`. This affects the graphics only
+- Introduce MyLegacy theme
+
+### 🖌️ Style fixes
+
+- Reduce `Navbar` logo size on smallest screen to cater for wider logos
+- Fix incorrect text color on `Alert`
+- Fix value overflow in `DateRangeInput` on smaller device widths and grid layout
+- Fix mismatched box shadow when using other themes in `CountdownTimer`
+
+### 🐞 Bug fixes
+
+- Fix `Navbar` mobile menu button appearing even if no items or action buttons are specified
+- Ensure `Pagination` reflects `pageSize` prop change
+- Resolve React unique key prop warning in `Filter.Checkbox`
+- Fix invalid DOM nesting when specifying custom title or description in `FileUpload`
+- Fix error when `ErrorDisplay` is used without a `ThemeProvider`
+- Fix unscrollable page after replacing `Overlay`s in quick succession
+
+---
+
 ## v2.2.0-canary.6
+
+> [!CAUTION]
+> This release may have caused pages to be unscrollable when using modals or drawers. Update to v2.2.0 to get the fix.
 
 ### 🎉 New features
 

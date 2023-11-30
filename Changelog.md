@@ -20,6 +20,22 @@ Template. Keep at top
 
 -->
 
+## v2.3.0-canary.1
+
+### 🖌️ Style fixes
+
+- Update copy and styling for `ErrorDisplay`. Now there are more specific default messages for each display type
+- Fix misalignment for `UneditableSection` content with the rest of `Layout.Container` layouts
+- Fix display glitch when the dropdown in `Form.DateInput` and `Form.DateRangeInput` is being minimised
+
+### 🐞 Bug fixes
+
+- Fix to `Form.MaskedInput` not reflecting the latest value when its value prop is updated
+- Fix incorrect `onBlur` behaviour on `Form.Select` and `Form.MultiSelect`
+- Fix NaN error in `Form.DateInput` if the year value specified has less than 4 digits
+
+---
+
 ## v2.2.0
 
 ### 🎉 New features

@@ -20,6 +20,25 @@ Template. Keep at top
 
 -->
 
+## v2.3.0-canary.2
+
+### 🎉 New features
+
+- New `FullscreenImageCarousel` component. [Details](https://designsystem.life.gov.sg/react/index.html?path=/docs/modules-fullscreenimagecarousel--fullscreen-image-carousel)
+- `TimeSlotBar` enhancements
+  - Adjust dimensions
+  - New minified variant
+- `BoxContainer` enhancements
+  - Tweak layout and update mobile breakpoint
+  - Reposition call-to-action in mobile viewports
+
+### 🐞 Bug fixes
+
+- Update `onBlur` to be optional for `MultiSelect`
+- Ensure `NestedSelect` and `NestedMultiSelect` reflect new options immediately
+
+---
+
 ## v2.3.0-canary.1
 
 ### 🖌️ Style fixes

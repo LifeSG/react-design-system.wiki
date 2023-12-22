@@ -20,7 +20,7 @@ Template. Keep at top
 
 -->
 
-## v2.3.0-canary.3
+## v2.3.0-canary.3 (Upcoming)
 
 ### 🎉 New features
 

@@ -20,6 +20,19 @@ Template. Keep at top
 
 -->
 
+## v2.3.0-canary.3
+
+### 🎉 New features
+
+- Introduce `Slider` component
+
+### 🐞 Bug fixes
+
+- Ensure `Filter.Item` is always expanded on mobile
+- Add width and height attributes to `ErrorDisplay` image to fix Lighthouse warnings
+
+---
+
 ## v2.3.0-canary.2
 
 ### 🎉 New features

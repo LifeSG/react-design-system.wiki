@@ -20,13 +20,13 @@ Template. Keep at top
 
 -->
 
-## v2.3.0-canary.4 (Upcoming)
+## v2.3.0-canary.4
 
 ### 🎉 New features
 
-- New `HistogramSlider` component. [Details](https://designsystem.life.gov.sg/react/index.html?path=/docs/form-histogramslider--docs)
-- New `Tabs` component. [Details](https://designsystem.life.gov.sg/react/index.html?path=/docs/modules-tab--docs)
-- Red variant for buttons with the `danger` prop
+- Introduce `HistogramSlider` component. [Details](https://designsystem.life.gov.sg/react/index.html?path=/docs/form-histogramslider--docs)
+- Introduce `Tabs` component. [Details](https://designsystem.life.gov.sg/react/index.html?path=/docs/modules-tab--docs)
+- Introduce red style variant for `Button` with the `danger` prop
 - Add `Button.Danger` design tokens
 
 ---

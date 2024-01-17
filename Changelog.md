@@ -27,6 +27,8 @@ Template. Keep at top
 - New `TimeSlotBarWeek` component. [Details](https://designsystem.life.gov.sg/react/index.html?path=/docs/modules-timeslotbarweek--docs)
 - Add `onChangeEnd` prop that is called when selection ends in `InputSlider`, `InputRangeSlider` and `HistogramSlider`
 
+---
+ 
 ## v2.3.0-canary.4
 
 ### 🎉 New features

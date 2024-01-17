@@ -44,7 +44,7 @@ Template. Keep at top
 
 ### 🎉 New features
 
-- Introduce `Slider` component
+- Introduce `Slider` component. [Details](https://designsystem.life.gov.sg/react/index.html?path=/docs/form-slider--docs)
 
 ### 🐞 Bug fixes
 
@@ -141,7 +141,7 @@ Template. Keep at top
 ### 🎉 New features
 
 - Add fixed ranged variant for `DateRangeInput`
-- Introduce MyLegacy theme
+- Introduce MyLegacy theme. [Details](https://designsystem.life.gov.sg/react/index.html?path=/docs/general-color-mylegacy-color--docs)
 - Hide Done and Cancel buttons for `DateInput` when `withButton` is false. Previously they were always forced to show on mobile viewports
 
 ### 🖌️ Style fixes

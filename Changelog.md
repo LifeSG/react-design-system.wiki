@@ -20,6 +20,20 @@ Template. Keep at top
 
 -->
 
+## v2.3.0-canary.6 (Upcoming)
+
+### 🖌️ Style fixes
+
+- Add styling when nesting HTML elements within `Form.Label`
+   - At the moment, we only provide styling for `span`, `p` and `a` tags. For other elements, you will have to style them separately
+
+### 🐞 Bug fixes
+
+- Fix lagginess experienced on components with dropdown effects when expanding the dropdown on Edge browsers on Windows devices
+   - You may refer to this [issue](https://github.com/LifeSG/react-design-system/issues/394) for more information
+
+---
+
 ## v2.3.0-canary.5
 
 ### 🎉 New features

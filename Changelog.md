@@ -26,8 +26,8 @@ Template. Keep at top
 
 - Add error variant for `Timeline`
 - Support JSX elements in `Filter.Checkbox` option labels
-- New PopoverV2 component with improved positioning behaviour
-- **[WARNING]** Deprecate Popover, to be removed in the next major version
+- New `PopoverV2` component with improved positioning behaviour
+- **[WARNING]** Deprecate `Popover`, to be removed in the next major version
 
 ### 🐞 Bug fixes
 

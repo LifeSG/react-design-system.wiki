@@ -20,14 +20,14 @@ Template. Keep at top
 
 -->
 
-## v2.3.0-canary.7 (Upcoming)
+## v2.3.0-canary.7
 
 ### 🎉 New features
 
 - Add error variant for `Timeline`
 - Support JSX elements in `Filter.Checkbox` option labels
-- Add tooltip to `Filter.Item` title
-- New `PopoverV2` component with improved positioning behaviour
+- Add tooltip to `Filter.Item` title. [Details](https://designsystem.life.gov.sg/react/index.html?path=/story/modules-filter--filter-item-tooltip)
+- New `PopoverV2` component with improved positioning behaviour. [Details](https://designsystem.life.gov.sg/react/index.html?path=/docs/modules-popoverv2--docs)
 - **[WARNING]** Deprecate `Popover`, to be removed in the next major version
 
 ### 🐞 Bug fixes

@@ -20,6 +20,21 @@ Template. Keep at top
 
 -->
 
+## v2.3.0-canary.7 (Upcoming)
+
+### 🎉 New features
+
+- Add error variant for `Timeline`
+- Support JSX elements in `Filter.Checkbox` option labels
+- New PopoverV2 component with improved positioning behaviour
+- **[WARNING]** Deprecate Popover, to be removed in the next major version
+
+### 🐞 Bug fixes
+
+- Fix `TimeSlotBarWeek` height being increased to `maxVisibleCellHeight` when actual height is lower
+
+---
+
 ## v2.3.0-canary.6
 
 ### 🖌️ Style fixes

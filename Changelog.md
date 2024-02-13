@@ -20,6 +20,53 @@ Template. Keep at top
 
 -->
 
+## v2.3.0
+
+### 🎉 New features
+
+- New `PopoverV2` component with improved positioning behaviour. [Details](https://designsystem.life.gov.sg/react/index.html?path=/docs/modules-popoverv2--docs)
+- **[WARNING]** Deprecate `Popover`, to be removed in the next major version
+- Add error variant for `Timeline`
+- Support JSX elements in `Filter.Checkbox` option labels
+- Add tooltip to `Filter.Item` title. [Details](https://designsystem.life.gov.sg/react/index.html?path=/story/modules-filter--filter-item-tooltip)
+- New `TimeSlotBarWeek` component. [Details](https://designsystem.life.gov.sg/react/index.html?path=/docs/modules-timeslotbarweek--docs)
+- Add `onChangeEnd` prop that is called when selection ends in `InputSlider`, `InputRangeSlider` and `HistogramSlider`
+- Introduce `HistogramSlider` component. [Details](https://designsystem.life.gov.sg/react/index.html?path=/docs/form-histogramslider--docs)
+- Introduce `Tabs` component. [Details](https://designsystem.life.gov.sg/react/index.html?path=/docs/modules-tab--docs)
+- Introduce red style variant for `Button` with the `danger` prop
+- Add `Button.Danger` design tokens
+- Introduce `Slider` component. [Details](https://designsystem.life.gov.sg/react/index.html?path=/docs/form-slider--docs)
+- New `FullscreenImageCarousel` component. [Details](https://designsystem.life.gov.sg/react/index.html?path=/docs/modules-fullscreenimagecarousel--fullscreen-image-carousel)
+- `TimeSlotBar` enhancements
+  - Adjust dimensions
+  - New minified variant
+- `BoxContainer` enhancements
+  - Tweak layout and update mobile breakpoint
+  - Reposition call-to-action in mobile viewports
+
+### 🖌️ Style fixes
+
+- Add styling when nesting HTML elements within `Form.Label`
+   - At the moment, we only provide styling for `span`, `p` and `a` tags. For other elements, you will have to style them separately
+- Update copy and styling for `ErrorDisplay`. Now there are more specific default messages for each display type
+- Fix misalignment for `UneditableSection` content with the rest of `Layout.Container` layouts
+- Fix display glitch when the dropdown in `Form.DateInput` and `Form.DateRangeInput` is being minimised
+
+### 🐞 Bug fixes
+
+- Fix `TimeSlotBarWeek` height being increased to `maxVisibleCellHeight` when actual height is lower
+- Fix lagginess experienced on components with dropdown effects when expanding the dropdown on Edge browsers on Windows devices
+   - You may refer to this [issue](https://github.com/LifeSG/react-design-system/issues/394) for more information
+- Ensure `Filter.Item` is always expanded on mobile
+- Add width and height attributes to `ErrorDisplay` image to fix Lighthouse warnings
+- Fix to `Form.MaskedInput` not reflecting the latest value when its value prop is updated
+- Fix incorrect `onBlur` behaviour on `Form.Select` and `Form.MultiSelect`
+- Update `onBlur` to be optional for `MultiSelect`
+- Ensure `NestedSelect` and `NestedMultiSelect` reflect new options immediately
+- Fix NaN error in `Form.DateInput` if the year value specified has less than 4 digits
+
+---
+
 ## v2.3.0-canary.7
 
 ### 🎉 New features

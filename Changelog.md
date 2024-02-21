@@ -20,6 +20,20 @@ Template. Keep at top
 
 -->
 
+## v2.4.0-canary.1 (Upcoming)
+
+### 🎉 New features
+
+- Incorporate `Pill` into `Timeline` statuses
+- **[WARNING]** Deprecate `statuses[*].label` and specific values of `statuses[*].type` to be replaced by `Pill` props, to be removed in the next version
+- Add selectors for desktop and mobile containers in `Filter`
+
+### 🐞 Bug fixes
+
+- Fix thumb controls in slider components potentially overlapping other elements
+
+---
+
 ## v2.3.0
 
 ### 🎉 New features

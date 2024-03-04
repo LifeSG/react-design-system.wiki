@@ -20,6 +20,27 @@ Template. Keep at top
 
 -->
 
+## v2.4.0-canary.2 (Upcoming)
+
+### 🎉 New features
+
+- Add loading and error displays to `MaskedInput` for asynchronous operations when unmasking
+- Introduce CCube theme
+- Support styling for html `li` in `Alert`, `FileUpload` and `Popover` text
+- Support interactive content in `Toggle` sublabel. [Details](https://designsystem.life.gov.sg/react/index.html?path=/story/data-input-toggle--interactive-sublabel)
+- Wrap `Timeline` pills to the next line if they exceed the container width
+
+### 🖌️ Style fixes
+
+- Update `UneditableSection` title font weight
+- Fix `Timeline` item title misalignment
+
+### 🐞 Bug fixes
+
+- Fix `BoxContainer` icon and font size in mobile view
+
+---
+
 ## v2.4.0-canary.1
 
 ### 🎉 New features

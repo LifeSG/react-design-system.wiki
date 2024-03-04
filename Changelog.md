@@ -20,7 +20,7 @@ Template. Keep at top
 
 -->
 
-## v2.4.0-canary.2 (Upcoming)
+## v2.4.0-canary.2
 
 ### 🎉 New features
 
@@ -34,9 +34,6 @@ Template. Keep at top
 
 - Update `UneditableSection` title font weight
 - Fix `Timeline` item title misalignment
-
-### 🐞 Bug fixes
-
 - Fix `BoxContainer` icon and font size in mobile view
 
 ---

@@ -24,12 +24,12 @@ Template. Keep at top
 
 ### 🎉 New features
 
-- Add mask and unmask features for items in `UneditableSection`
-- Add support for custom positioning and custom content in `PopoverV2`
+- Add mask and unmask features for items in `UneditableSection`. It also comes with the error and loading state like the `MaskedInput`. [Details](https://designsystem.life.gov.sg/react/index.html?path=/story/modules-uneditablesection--with-masked-items)
+- Add support for custom positioning and custom content in `PopoverV2`. [Details](https://designsystem.life.gov.sg/react/index.html?path=/story/modules-popoverv2--appearance)
 
 ### 🖌️ Style fixes
 
-- Fix `Timeline` item title alignment
+- Fix `Timeline` item title alignment when using custom JSX
 
 ---
 

@@ -20,6 +20,19 @@ Template. Keep at top
 
 -->
 
+## v2.4.0-canary.3
+
+### 🎉 New features
+
+- Add mask and unmask features for items in `UneditableSection`
+- Add support for custom positioning and custom content in `PopoverV2`
+
+### 🖌️ Style fixes
+
+- Fix `Timeline` item title alignment
+
+---
+
 ## v2.4.0-canary.2
 
 ### 🎉 New features

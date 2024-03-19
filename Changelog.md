@@ -25,8 +25,9 @@ Template. Keep at top
 ### 🎉 New features
 
 - `ProgressIndicator` enhancements
-  - Remove scrolling behaviour. The progress bar segments now have equal width
   - Display step count in tablet/mobile
+  - Remove scrolling behaviour. The progress bar segments now have equal width.
+  - **[WARNING]** `fadeColor` and `fadePosition` are deprecated and will be removed in a future release
 - Support displaying current selection in `Form.Slider` and `Form.RangeSlider`
 
 ---

@@ -20,6 +20,17 @@ Template. Keep at top
 
 -->
 
+## v2.4.0-canary.4
+
+### 🎉 New features
+
+- `ProgressIndicator` enhancements
+  - Remove scrolling behaviour. The progress bar segments now have equal width
+  - Display step count in tablet/mobile
+- Support displaying current selection in `Form.Slider` and `Form.RangeSlider`
+
+---
+
 ## v2.4.0-canary.3
 
 ### 🎉 New features

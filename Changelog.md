@@ -20,6 +20,15 @@ Template. Keep at top
 
 -->
 
+## v2.4.0-canary.5
+
+### 🖌️ Style fixes
+
+- Remove z-index from `ProgressIndicator`
+- Remove stacking context in `Toggle` to fix z-index issues with sublabel content
+
+---
+
 ## v2.4.0-canary.4
 
 ### 🎉 New features

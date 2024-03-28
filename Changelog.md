@@ -20,6 +20,41 @@ Template. Keep at top
 
 -->
 
+## v2.4.0
+
+### 🎉 New features
+
+- `ProgressIndicator` enhancements
+  - Display step count in tablet/mobile
+  - Remove scrolling behaviour. The progress bar segments now have equal width.
+  - **[WARNING]** `fadeColor` and `fadePosition` are deprecated and will be removed in a future release
+- Support displaying current selection in `Form.Slider` and `Form.RangeSlider`
+- Add mask and unmask features for items in `UneditableSection`. It also comes with the error and loading state like the `MaskedInput`. [Details](https://designsystem.life.gov.sg/react/index.html?path=/story/modules-uneditablesection--with-masked-items)
+- Add support for custom positioning and custom content in `PopoverV2`. [Details](https://designsystem.life.gov.sg/react/index.html?path=/story/modules-popoverv2--appearance)
+- Add loading and error displays to `MaskedInput` for asynchronous operations when unmasking
+- Introduce CCube theme
+- Support styling for html `li` in `Alert`, `FileUpload` and `Popover` text
+- Support interactive content in `Toggle` sublabel. [Details](https://designsystem.life.gov.sg/react/index.html?path=/story/data-input-toggle--interactive-sublabel)
+- Wrap `Timeline` pills to the next line if they exceed the container width
+- Incorporate `Pill` into `Timeline` statuses
+- **[WARNING]** Deprecate `statuses[*].label` and specific values of `statuses[*].type` to be replaced by `Pill` props, to be removed in the next version
+- Add selectors for desktop and mobile containers in `Filter`
+
+### 🖌️ Style fixes
+
+- Remove z-index from `ProgressIndicator`
+- Remove stacking context in `Toggle` to fix z-index issues with sublabel content
+- Fix `Timeline` item title alignment when using custom JSX
+- Update `UneditableSection` title font weight
+- Fix `Timeline` item title misalignment
+- Fix `BoxContainer` icon and font size in mobile view
+
+### 🐞 Bug fixes
+
+- Fix thumb controls in slider components potentially overlapping other elements
+
+---
+
 ## v2.4.0-canary.5
 
 ### 🖌️ Style fixes

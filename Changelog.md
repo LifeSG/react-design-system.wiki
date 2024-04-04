@@ -27,8 +27,8 @@ Template. Keep at top
    - Add magnifier function to zoom images
    - Add props to hide the thumbnails, image navigation, image counter and the magnifier function
 - Add id to the title and step counter label for `ProgressIndicator`
-- Add prop to control the zIndex to the `Form.Label` addon as well as the trigger element for `PopoverV2`
-- Add ability to hide the virtual keyboard when focusing on the `DateInput` and `DateRangeInput`
+- Add prop to control the z-index to the `Form.Label` addon as well as the trigger element for `PopoverV2`
+- Add ability to hide the virtual keyboard when focusing on the `Form.DateInput` and `Form.DateRangeInput`
 
 ---
 

@@ -20,15 +20,17 @@ Template. Keep at top
 
 -->
 
-## v2.5.0-canary.1
+## v2.5.0-canary.2
 
 ### 🎉 New features
-- Enhancements to `FullScreenImageCarousel`
-   - Add magnifier function to zoom images
-   - Add props to hide the thumbnails, image navigation, image counter and the magnifier function
-- Add id to the title and step counter label for `ProgressIndicator`
-- Add prop to control the z-index to the `Form.Label` addon as well as the trigger element for `PopoverV2`
-- Add ability to hide the virtual keyboard when focusing on the `Form.DateInput` and `Form.DateRangeInput`
+- **[BREAKING]** Remove deprecated TimelineStatusProps
+- New `ButtonWithIcon`. [Details](https://designsystem.life.gov.sg/react/index.html?path=/docs/general-button-with-icon--docs)
+- Update MyLegacy `Validation.Red.Text` in color theme
+
+### 🐞 Bug fixes
+
+- Match options without sub-items when searching in `NestedSelect` and `NestedMultiSelect`
+- Fix pluralisation in `Textarea` counter
 
 ---
 

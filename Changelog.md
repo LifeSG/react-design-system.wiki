@@ -20,6 +20,15 @@ Template. Keep at top
 
 -->
 
+## v2.5.0-canary.3
+
+### 🐞 Bug fixes
+
+- Fix inability to zoom in when image is specified without domain in `FullscreenImageCarousel`
+- Fix calendar dropdown in `DateInput` and `DateRangeInput` getting cut off when it exceeds the parent container bounds
+
+---
+
 ## v2.5.0-canary.2
 
 ### 🎉 New features

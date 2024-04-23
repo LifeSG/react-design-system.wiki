@@ -20,6 +20,23 @@ Template. Keep at top
 
 -->
 
+## v2.5.0-canary.4
+
+### 🎉 New features
+
+- Add ability to render an `Alert` in an `UneditableSection` item
+
+### 🖌️ Style fixes
+
+- Fix incorrect font weight for `Form.Label` subtitle
+
+### 🐞 Bug fixes
+
+- Fix clicks within popover closing itself in `PopoverTrigger`
+- Resolve `Maximum update depth` error triggered when opening calendar dropdown in `DateInput` and `DateRangeInput`
+
+---
+
 ## v2.5.0-canary.3
 
 ### 🐞 Bug fixes

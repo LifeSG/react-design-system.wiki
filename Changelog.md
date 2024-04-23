@@ -39,6 +39,9 @@ Template. Keep at top
 
 ## v2.5.0-canary.3
 
+> [!CAUTION]
+> This release caused date pickers to rerender infinitely. Update to `v2.5.0-canary.4` to get the fix.
+
 ### 🐞 Bug fixes
 
 - Fix inability to zoom in when image is specified without domain in `FullscreenImageCarousel`

@@ -20,6 +20,14 @@ Template. Keep at top
 
 -->
 
+## v2.5.0-canary.5
+
+### 🐞 Bug fixes
+
+- Fix unintended form submission when unmasking `UneditableSection` item
+
+---
+
 ## v2.5.0-canary.4
 
 ### 🎉 New features

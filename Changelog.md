@@ -20,6 +20,14 @@ Template. Keep at top
 
 -->
 
+## v2.5.0-canary.6
+
+### 🐞 Bug fixes
+
+- Fix icon in `ButtonWithIcon` shrinking if label is a longer text content
+
+---
+
 ## v2.5.0-canary.5
 
 ### 🐞 Bug fixes

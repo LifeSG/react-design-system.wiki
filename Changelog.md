@@ -20,6 +20,37 @@ Template. Keep at top
 
 -->
 
+## v2.5.0
+
+### 🎉 New features
+- **[BREAKING]** Remove deprecated TimelineStatusProps
+- Enhancements to `FullScreenImageCarousel`
+   - Add magnifier function to zoom images
+   - Add props to hide the thumbnails, image navigation, image counter and the magnifier function
+- Add id to the title and step counter label for `ProgressIndicator`
+- Add prop to control the z-index to the `Form.Label` addon as well as the trigger element for `PopoverV2`
+- Add ability to hide the virtual keyboard when focusing on the `Form.DateInput` and `Form.DateRangeInput`
+- New `ButtonWithIcon`. [Details](https://designsystem.life.gov.sg/react/index.html?path=/docs/general-button-with-icon--docs)
+- Update MyLegacy `Validation.Red.Text` in color theme
+- Add ability to render an `Alert` in an `UneditableSection` item
+
+### 🐞 Bug fixes
+
+- Match options without sub-items when searching in `NestedSelect` and `NestedMultiSelect`
+- Fix pluralisation in `Textarea` counter
+- Fix inability to zoom in when image is specified without domain in `FullscreenImageCarousel`
+- Fix calendar dropdown in `DateInput` and `DateRangeInput` getting cut off when it exceeds the parent container bounds
+- Fix clicks within popover closing itself in `PopoverTrigger`
+- Resolve `Maximum update depth` error triggered when opening calendar dropdown in `DateInput` and `DateRangeInput`
+- Fix unintended form submission when unmasking `UneditableSection` item
+- Fix icon in `ButtonWithIcon` shrinking if label is a longer text content
+
+### 🖌️ Style fixes
+
+- Fix incorrect font weight for `Form.Label` subtitle
+
+---
+
 ## v2.5.0-canary.6
 
 ### 🐞 Bug fixes

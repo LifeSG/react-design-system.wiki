@@ -20,6 +20,28 @@ Template. Keep at top
 
 -->
 
+## v2.6.0-canary.1 (pending)
+
+### 🎉 New features
+
+- `NotificationBanner` enhancements
+  - Support for action button that performs an action on click
+  - Ability to set `maxCollapsedHeight` on content, after which it gets collapsed
+  - Improve indication that banner is interactive when `onClick` is specified
+- `Alert` enhancements
+  - Support for custom icon
+  - Ability to set `maxCollapsedHeight` on content, after which it gets collapsed
+
+---
+
+## v2.5.1 (pending)
+
+### 🖌️ Style fixes
+
+- Remove extra bottom margin when `Textarea` does not have the counter or error message
+
+---
+
 ## v2.5.0
 
 ### 🎉 New features

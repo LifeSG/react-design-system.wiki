@@ -20,7 +20,7 @@ Template. Keep at top
 
 -->
 
-## v2.6.0-canary.1 (pending)
+## v2.6.0-canary.1
 
 ### 🎉 New features
 
@@ -34,7 +34,7 @@ Template. Keep at top
 
 ---
 
-## v2.5.1 (pending)
+## v2.5.1
 
 ### 🖌️ Style fixes
 

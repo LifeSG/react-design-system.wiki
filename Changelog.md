@@ -20,6 +20,19 @@ Template. Keep at top
 
 -->
 
+## v2.6.0-canary.2
+
+### 🎉 New features
+
+- New `Markup` to style HTML content. [Details](https://designsystem.life.gov.sg/react/index.html?path=/docs/general-markup--docs)
+
+### 🖌️ Style fixes
+
+- Fix spacing and font for `Alert` variants when `maxCollapsedHeight` is set
+- Allow more characters to be rendered in current option for `Select` before showing ellipsis
+
+---
+
 ## v2.6.0-canary.1
 
 ### 🎉 New features

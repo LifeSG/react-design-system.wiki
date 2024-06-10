@@ -20,6 +20,17 @@ Template. Keep at top
 
 -->
 
+## v2.6.0-canary.3
+
+> [!WARNING]
+> `package-lock.json` was upgraded to version 3. It is backwards compatible to npm v7.
+
+### 🖌️ Style fixes
+
+- Update font color for masked value in `UneditableSection`
+
+---
+
 ## v2.6.0-canary.2
 
 ### 🎉 New features

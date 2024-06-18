@@ -20,6 +20,23 @@ Template. Keep at top
 
 -->
 
+## v2.6.0-canary.4
+
+> [!NOTE]
+> Storybook was upgraded to v8. Development now requires Node 18 minimum.
+
+### 🎉 New features
+
+- Support action button, and JSX title and label for `Toast`
+- Support remove button and composite section in `Toggle`
+- Introduce small variant for `InputSelect` and `InputMultiSelect`
+
+### 🐞 Bug fixes
+
+- Fix precedence of mobile items and action buttons when hiding `Navbar` mobile menu button
+
+---
+
 ## v2.6.0-canary.3
 
 > [!WARNING]

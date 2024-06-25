@@ -20,6 +20,22 @@ Template. Keep at top
 
 -->
 
+## v2.6.0-canary.5 (Draft)
+
+### 🎉 New features
+
+- New `ESignature` component. [Details](https://designsystem.life.gov.sg/react/index.html?path=/docs/...)
+
+### 🖌️ Style fixes
+
+- Adjust `Toast` close button touch area and action button text wrapping
+
+### 🐞 Bug fixes
+
+- Fix double clicking issue with `Toggle`
+
+---
+
 ## v2.6.0-canary.4
 
 > [!NOTE]

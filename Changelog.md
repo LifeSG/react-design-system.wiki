@@ -20,11 +20,11 @@ Template. Keep at top
 
 -->
 
-## v2.6.0-canary.5 (Draft)
+## v2.6.0-canary.5
 
 ### 🎉 New features
 
-- New `ESignature` component. [Details](https://designsystem.life.gov.sg/react/index.html?path=/docs/...)
+- New `ESignature` component. [Details](https://designsystem.life.gov.sg/react/index.html?path=/docs/form-e-signature--docs)
 
 ### 🖌️ Style fixes
 

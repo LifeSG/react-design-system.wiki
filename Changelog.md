@@ -20,6 +20,25 @@ Template. Keep at top
 
 -->
 
+## v2.6.0-canary.6 (draft)
+
+### 🎉 New features
+
+- Add loading indicator to `ESignature`
+
+### 🖌️ Style fixes
+
+- Update colour of `Form.Label` and `Textarea` counter
+
+### 🐞 Bug fixes
+
+- `DateInput` and `DateRangeInput` focus/blur behaviour
+  - Restore behaviour to reset to the previous value if selection is not confirmed (when `withButton={false}`)
+  - Only trigger `onBlur` when leaving the field
+  - Ensure main input still appears focused when calendar is active
+
+---
+
 ## v2.6.0-canary.5
 
 > [!NOTE]

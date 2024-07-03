@@ -20,6 +20,39 @@ Template. Keep at top
 
 -->
 
+## v2.6.0 (upcoming)
+
+### 🎉 New features
+
+- `NotificationBanner` enhancements
+  - Support for action button that performs an action on click
+  - Ability to set `maxCollapsedHeight` on content, after which it gets collapsed
+  - Improve indication that banner is interactive when `onClick` is specified
+- `Alert` enhancements
+  - Support for custom icon
+  - Ability to set `maxCollapsedHeight` on content, after which it gets collapsed
+- New `Markup` to style HTML content. [Details](https://designsystem.life.gov.sg/react/index.html?path=/docs/general-markup--docs)
+- Support action button, and JSX title and label for `Toast`
+- Support remove button and composite section in `Toggle`
+- Introduce small variant for `InputSelect` and `InputMultiSelect`
+- New `ESignature` component. [Details](https://designsystem.life.gov.sg/react/index.html?path=/docs/form-e-signature--docs)
+
+### 🖌️ Style fixes
+
+- Allow more characters to be rendered in current option for `Select` before showing ellipsis
+- Update font color for masked value in `UneditableSection`
+- Update colour of `Form.Label` and `Textarea` counter
+
+### 🐞 Bug fixes
+
+- Fix precedence of mobile items and action buttons when hiding `Navbar` mobile menu button
+- `DateInput` and `DateRangeInput` focus/blur behaviour
+  - Restore behaviour to reset to the previous value if selection is not confirmed (when `withButton={false}`)
+  - Only trigger `onBlur` when leaving the field
+  - Ensure main input still appears focused when calendar is active
+
+---
+
 ## v2.6.0-canary.6
 
 ### 🎉 New features

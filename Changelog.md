@@ -22,6 +22,11 @@ Template. Keep at top
 
 ## v2.6.0
 
+> [!NOTE]
+> - Code splitting introduced to the build config to support `React.lazy`
+> - `package-lock.json` was upgraded to version 3. It is backwards compatible up to npm v7.
+> - Storybook was upgraded to v8. Development now requires Node 18 minimum.
+
 ### 🎉 New features
 
 - `NotificationBanner` enhancements

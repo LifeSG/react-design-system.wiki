@@ -20,7 +20,7 @@ Template. Keep at top
 
 -->
 
-## v2.6.0 (upcoming)
+## v2.6.0
 
 ### 🎉 New features
 
@@ -46,7 +46,7 @@ Template. Keep at top
 ### 🐞 Bug fixes
 
 - Fix precedence of mobile items and action buttons when hiding `Navbar` mobile menu button
-- `DateInput` and `DateRangeInput` focus/blur behaviour
+- Fix `DateInput` and `DateRangeInput` focus/blur behaviour
   - Restore behaviour to reset to the previous value if selection is not confirmed (when `withButton={false}`)
   - Only trigger `onBlur` when leaving the field
   - Ensure main input still appears focused when calendar is active

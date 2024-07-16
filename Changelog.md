@@ -25,16 +25,16 @@ Template. Keep at top
 ### 🎉 New features
 
 - Add `disabled` variant in `Timeline`
-- Supporting clicking header to expand/collapse the contents in `BoxContainer`
+- Support clicking on header to expand/collapse the contents in `BoxContainer`
 
 ### 🖌️ Style fixes
 
-- Wrap text to the next line in `UneditableSection.Item`
+- Wrap overflowing text to the next line in `UneditableSection.Item`
 
 ### 🐞 Bug fixes
 
 - Fix date pickers displaying NaN for invalid dates
-- Fix `DateInput` gray text colour of input after date selection in mobile
+- Fix gray text colour of input after date selection on mobile in `DateInput`
 - Fix initial flash of content in `Breadcrumb` on tablet/mobile
 
 ---

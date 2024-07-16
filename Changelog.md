@@ -26,6 +26,7 @@ Template. Keep at top
 
 - Add `disabled` variant in `Timeline`
 - Support clicking on header to expand/collapse the contents in `BoxContainer`
+- Accept custom JSX in `BoxContainer` title
 
 ### 🖌️ Style fixes
 

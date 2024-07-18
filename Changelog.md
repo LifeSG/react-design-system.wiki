@@ -20,6 +20,18 @@ Template. Keep at top
 
 -->
 
+## v2.6.1
+
+### 🖌️ Style fixes
+
+- Revert `Toggle` growing to full width of parent
+
+### 🐞 Bug fixes
+
+- Fix calendar still opening for disabled `DateInput` and `DateRangeInput`
+
+---
+
 ## v2.7.0-canary.1
 
 ### 🎉 New features

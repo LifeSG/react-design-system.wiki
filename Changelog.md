@@ -20,6 +20,18 @@ Template. Keep at top
 
 -->
 
+## v2.7.0-canary.2 (upcoming)
+
+### 🎉 New features
+
+- Add data-id for `Toggle` composite section children and make it easier to reset spacing
+
+### 🖌️ Style fixes
+
+- **[WARNING]** Update close button size and position in `Modal.Box`
+
+---
+
 ## v2.6.1
 
 ### 🖌️ Style fixes

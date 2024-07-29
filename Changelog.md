@@ -30,6 +30,7 @@ Template. Keep at top
   - Update look and feel of the dropdown list
   - Update aria attributes so that the list state is now reflected by screen readers
   - **[WARNING]** The list item role has been updated from `button` to `option`. If you're using `@testing-library/react` to target elements via `*ByRole`, update the parameter accordingly
+  - **[WARNING]** Deprecate `listStyleWidth` prop - it no longer has any effect
 
 ### 🖌️ Style fixes
 

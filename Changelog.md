@@ -20,6 +20,23 @@ Template. Keep at top
 
 -->
 
+## v2.7.0-canary.3
+
+### 🎉 New features
+
+- New OneService theme
+- `InputSelect` and `MultiSelect` enhancements
+  - Fix dropdown getting cut off when it exceeds the parent container bounds
+  - Update look and feel of the dropdown list
+  - Update aria attributes so that the list state is now reflected by screen readers
+  - **[WARNING]** The list item role has been updated from `button` to `option`. If you're using `@testing-library/react` to target elements via `*ByRole`, update the parameter accordingly
+
+### 🖌️ Style fixes
+
+- Ensure `Toast` contents are left aligned in mobile
+
+---
+
 ## v2.7.0-canary.2
 
 ### 🎉 New features

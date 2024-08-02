@@ -20,6 +20,15 @@ Template. Keep at top
 
 -->
 
+## v2.7.0-canary.4 (draft)
+
+### 🎉 New features
+
+- New `FileDownload` component. [Details](https://designsystem.life.gov.sg/react/index.html?path=/docs/modules-filedownload--docs)
+- Add new MyLegacy `ErrorDisplay` illustrations
+
+---
+
 ## v2.7.0-canary.3
 
 ### 🎉 New features

@@ -20,6 +20,16 @@ Template. Keep at top
 
 -->
 
+## v2.7.0-canary.5
+
+### 🎉 New features
+
+* New `SelectHistogram` component. [Details](https://designsystem.life.gov.sg/react/index.html?path=/docs/form-selecthistogram--docs)
+* Update touch area of `Accordion` title
+* Add `ready` state for scenario where download is still being generated or is not available in `FileDownload`
+
+---
+
 ## v2.7.0-canary.4
 
 ### 🎉 New features

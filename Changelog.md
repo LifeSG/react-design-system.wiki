@@ -20,6 +20,17 @@ Template. Keep at top
 
 -->
 
+## v2.7.0-canary.6
+
+### 🎉 New features
+
+* Add optional `showActiveMonthDaysOnly` prop for `Calendar` component
+* Add optional `timestamp` prop for `CountdownTimer` component
+* Add optional `useContentWidth` prop for `Toggle` and `Filter.Checkbox` components
+* Add optional `toggleFilterButtonStyle` prop for Filter component
+
+---
+
 ## v2.7.0-canary.5
 
 ### 🎉 New features

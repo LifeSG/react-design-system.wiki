@@ -20,6 +20,18 @@ Template. Keep at top
 
 -->
 
+## v2.7.0-canary.7
+
+### 🎉 New features
+* New Plus Jakarta Sans font style
+* Modify behaviour when selecting end date of `DateRangeInput`
+
+### 🐞 Bug fixes
+* Account for milliseconds when `CountdownTimer` counting down to a timestamp
+* Avoid rendering extra div in `Accordion` when `title` is undefined and `enabledExpandAll` is false
+
+---
+
 ## v2.7.0-canary.6
 
 ### 🎉 New features

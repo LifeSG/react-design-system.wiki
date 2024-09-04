@@ -59,3 +59,5 @@ Affected Design-Components:
 - Consumers can access these tokens in this manner by importing Breakpoint and Mediaquery from the react-design-system/theme library and access the tokens in such manner:
 - Breakpoint["xxs-max"], Breakpoint["xl-column"] -- Breakpoint
 - MediaQuery.MaxWidth.xxs, MediaQuery.MinWidth.xl -- MediaQuery
+
+## Usage of New Design Components

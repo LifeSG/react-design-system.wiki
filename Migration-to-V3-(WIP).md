@@ -74,5 +74,13 @@ Affected Design-Components:
 - <Typography.BodyMD weight={700} paragraph> Body </Typography.BodyMD>
 - <Typography.LinkSM external > Link </Typography.LinkSM>
 
+### Layout Component
 
-
+- The new and updated Layout component follows a similar usage as the previous deprecated Layout component with changes to the usage of the new Breakpoint and MediaQuery tokens as well as having theming capabilities now.
+- Container, Section and Content components in the layout component now use the new MediaQuery breakpoint values and its implementation. The props and styling used are still similar to before with the layout type being flex, flex-column and grid.
+- Col-Div component now uses the new MediaQuery theming specification for column and breakpoint values and in addition also includes the margin and gutter values which are now derived from the specifications of the intended theme. To use it it has to be wrapped in the Content component of type Grid.
+- Col-Div component can take in props in such manner defining the column type which would determine the size of the intended content in the DOM such as eg: ( xlCols = {4} ) where the number entered would be the span of the content within the component. Col-Div also takes in props that define the start and the span in the form of a array which determines the starting point of the content in the grid and the span of the content.
+- Consumers can access this component in this manner by importing Layout from the react-design-system library and use the component in such manner:
+- <Content type="flex-column"> <h1>Header Test</h1> </Content>
+- <Content type="grid"> <ColDiv xxlCols={3} > Mobile: Span 3 columns </ColDiv> </Content>
+- <Content type="grid"> <ColDiv xxlCols={[1, 5]} > Mobile: Takes up span 4 columns starting from 1 </ColDiv> </Content>

@@ -70,9 +70,9 @@ Affected Design-Components:
 - This applies for Body and Link as well and for Header, Body and Link they have access to these props for furthur styling which are weight and inline/paragraph where weight is used to determine the font weight of the content in the component and inline/paragraph to determine their display styling. 
 - Link has an addition prop, External which would allow the Consumer to render an external icon at the end of the content wrapped in the component.
 - Consumers can access this component in this manner by importing Typography from the react-design-system library and use the component in such manner:
-- <Typography.HeaderXXl weight="bold" inline> Header </Typography.HeaderXXL>
-- <Typography.BodyMD weight={700} paragraph> Body </Typography.BodyMD>
-- <Typography.LinkSM external > Link </Typography.LinkSM>
+- `<Typography.HeaderXXl weight="bold" inline> Header </Typography.HeaderXXL>`
+- `<Typography.BodyMD weight={700} paragraph> Body </Typography.BodyMD>`
+- `<Typography.LinkSM external > Link </Typography.LinkSM>`
 
 ### Layout Component
 
@@ -81,6 +81,6 @@ Affected Design-Components:
 - Col-Div component now uses the new MediaQuery theming specification for column and breakpoint values and in addition also includes the margin and gutter values which are now derived from the specifications of the intended theme. To use it it has to be wrapped in the Content component of type Grid.
 - Col-Div component can take in props in such manner defining the column type which would determine the size of the intended content in the DOM such as eg: ( xlCols = {4} ) where the number entered would be the span of the content within the component. Col-Div also takes in props that define the start and the span in the form of a array which determines the starting point of the content in the grid and the span of the content.
 - Consumers can access this component in this manner by importing Layout from the react-design-system library and use the component in such manner:
-- <Content type="flex-column"> <h1>Header Test</h1> </Content>
-- <ColDiv xxlCols={3} > Mobile: Span 3 columns </ColDiv>
-- <ColDiv xxlCols={[1, 5]} > Mobile: Takes up span 4 columns starting from 1 </ColDiv>
+- `<Content type="flex-column"> <h1>Header Test</h1> </Content>`
+- `<ColDiv xxlCols={3} > Mobile: Span 3 columns </ColDiv>`
+- `<ColDiv xxlCols={[1, 5]} > Mobile: Takes up span 4 columns starting from 1 </ColDiv>`

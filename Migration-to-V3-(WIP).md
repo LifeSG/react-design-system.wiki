@@ -1,5 +1,9 @@
 ## Summary of changes
 
+* [Migrate deprecated imports](#migrate-deprecated-imports)
+* [`Text` has been deprecated](#text-has-been-deprecated)
+* [`TextStyleHelper` has been deprecated](#textstylehelper-has-been-deprecated)
+
 ## Changes
 
 ### Migrate deprecated imports
@@ -74,7 +78,7 @@ Affected Design-Components:
 - `<Typography.BodyMD weight={700} paragraph> Body </Typography.BodyMD>`
 - `<Typography.LinkSM external > Link </Typography.LinkSM>`
 
-### `Text` deprecated
+### `Text` has been deprecated
 
 **V2 usage**
 ```
@@ -129,7 +133,7 @@ import { Typography } from "@lifesg/react-design-system/typography";
 </Typography.BodyMD>
 ```
 
-### `TextStyleHelper` deprecated
+### `TextStyleHelper` has been deprecated
 
 **V2 usage**
 ```

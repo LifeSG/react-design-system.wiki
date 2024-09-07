@@ -74,6 +74,83 @@ Affected Design-Components:
 - `<Typography.BodyMD weight={700} paragraph> Body </Typography.BodyMD>`
 - `<Typography.LinkSM external > Link </Typography.LinkSM>`
 
+### `Text` deprecated
+
+**V2 usage**
+```
+import { Text } from "@lifesg/react-design-system/text";
+
+<Text.H1 weight="semibold">
+  Hello world
+</Text.H1>
+
+<Text.Body weight="semibold">
+  Hello world
+</Text.Body>
+```
+
+**V3 usage**
+
+Use the `Typography` component with the equivalent font size and weight.
+```
+import { Typography } from "@lifesg/react-design-system/typography";
+
+<Typography.HeaderXXL weight="semibold">
+  Hello world
+</Typography.HeaderXXL>
+
+<Typography.Body weight="semibold">
+  Hello world
+</Typography.Body>
+```
+
+As a general rule of thumb, V2 can be mapped to V3 as follows:
+| V2  | V3 | `weight` |
+| ------------- | ------------- | ------------- |
+| Text.D1  | Typography.HeaderXXL  | bold |
+| Text.D2  | Typography.HeaderXL |bold |
+| Text.D3  | Typography.HeaderMD  |bold |
+| Text.D4  | Typography.HeaderSM  |bold |
+| Text.DBody  | Typography.HeaderSM  |light |
+| Text.H1  | Typography.HeaderLG  | bold |
+| Text.H2  | Typography.HeaderMD  |bold |
+| Text.H3  | Typography.HeaderSM  |bold |
+| Text.H4  | Typography.HeaderXS  |bold |
+| Text.H5  | Typography.BodyMD  |bold |
+| Text.H6  | Typography.BodySM  |bold |
+
+For accessibility, you should override the rendered HTML element by specifying the `as` prop. The actual element to use depends on your page structure. For more information on building accessible headers, refer to [this article](https://www.a11yproject.com/posts/how-to-accessible-heading-structure/) 
+
+```
+import { Typography } from "@lifesg/react-design-system/typography";
+
+<Typography.BodyMD weight="semibold" as="h5">
+  Hello world
+</Typography.BodyMD>
+```
+
+### `TextStyleHelper` deprecated
+
+**V2 usage**
+```
+import { TextStyleHelper } from "@lifesg/react-design-system/text";
+
+const Title = styled.div`
+  ${TextStyleHelper.getTextStyle("H1", "semibold")}
+`
+```
+
+**V3 usage**
+
+Use the `Typography` token which applies the basic font styles: font family, size, weight, line-height and letter-spacing.
+```
+import { Typography } from "@lifesg/react-design-system/theme";
+
+const Title = styled.div`
+  ${Typography["header-xxl-semibold"]}
+`
+```
+
 ### Layout Component
 
 - The new and updated Layout component follows a similar usage as the previous deprecated Layout component with changes to the usage of the new Breakpoint and MediaQuery tokens as well as having theming capabilities now.

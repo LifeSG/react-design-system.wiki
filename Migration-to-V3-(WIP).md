@@ -105,21 +105,21 @@ import { Typography } from "@lifesg/react-design-system/typography";
 ```
 
 As a general rule of thumb, V2 can be mapped to V3 as follows:
-| V2  | V3 | `weight` |
-| ------------- | ------------- | ------------- |
-| Text.D1  | Typography.HeaderXXL  | bold |
-| Text.D2  | Typography.HeaderXL |bold |
-| Text.D3  | Typography.HeaderMD  |bold |
-| Text.D4  | Typography.HeaderSM  |bold |
-| Text.DBody  | Typography.HeaderSM  |light |
-| Text.H1  | Typography.HeaderLG  | bold |
-| Text.H2  | Typography.HeaderMD  |bold |
-| Text.H3  | Typography.HeaderSM  |bold |
-| Text.H4  | Typography.HeaderXS  |bold |
-| Text.H5  | Typography.BodyMD  |bold |
-| Text.H6  | Typography.BodySM  |bold |
+| V2         | V3                   | `weight` |
+|------------|----------------------|----------|
+| Text.D1    | Typography.HeaderXXL | bold     |
+| Text.D2    | Typography.HeaderXL  | bold     |
+| Text.D3    | Typography.HeaderMD  | bold     |
+| Text.D4    | Typography.HeaderSM  | bold     |
+| Text.DBody | Typography.HeaderSM  | light    |
+| Text.H1    | Typography.HeaderLG  | bold     |
+| Text.H2    | Typography.HeaderMD  | bold     |
+| Text.H3    | Typography.HeaderSM  | bold     |
+| Text.H4    | Typography.HeaderXS  | bold     |
+| Text.H5    | Typography.BodyMD    | bold     |
+| Text.H6    | Typography.BodySM    | bold     |
 
-For accessibility, you should override the rendered HTML element by specifying the `as` prop. The actual element to use depends on your page structure. For more information on building accessible headers, refer to [this article](https://www.a11yproject.com/posts/how-to-accessible-heading-structure/) 
+For accessibility, you should override the rendered HTML element by specifying the `as` prop. The actual element to use depends on your page structure. For more information on building accessible headers, refer to [this article](https://www.a11yproject.com/posts/how-to-accessible-heading-structure/).
 
 ```
 import { Typography } from "@lifesg/react-design-system/typography";

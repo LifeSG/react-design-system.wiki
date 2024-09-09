@@ -155,6 +155,10 @@ const Title = styled.div`
 `
 ```
 
+### Removed `!important` from font styles
+
+(more info to be added)
+
 ### Layout Component
 
 - The new and updated Layout component follows a similar usage as the previous deprecated Layout component with changes to the usage of the new Breakpoint and MediaQuery tokens as well as having theming capabilities now.

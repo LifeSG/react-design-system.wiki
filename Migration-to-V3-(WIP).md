@@ -37,12 +37,13 @@ Affected Design-Components:
 
 ## Usage of New Design Tokens
 
+- Usage: Consumers can access these tokens by importing them from @lifesg/react-design-system/theme.
+
 ### Colour Token
 
 - Types of Tokens: The system includes two types of colour tokens: Primitive and Semantic
 - Primitive Tokens: Serve as the base colours, for example, primary-10 maps to the hex colour #001731 in the LifeSg theme.
 - Semantic Tokens: Used for specific styling needs, leveraging Primitive tokens, such as text-hover which uses the primary-40 Primitive token
-- Usage: Consumers can access these tokens by importing Colour from @lifesg/react-design-system/theme.
 
 ### `Color` has been deprecated
 
@@ -90,12 +91,9 @@ const overrideTheme: ThemeSpec = {
 ```
 ### Font and Typography Token
 
-- There are two types of Text Tokens, Font and Typography Tokens.
-- Font Tokens consist of various base font styling such as Font size and Font weight in such manner eg: (header-size-xxl, weight-light) which then maps to its corresponding sizing and weight. Font Token consists of header sizing, body sizing, Font label and Font weight.
-- Typography Tokens consist of a mix of Font tokens CSS stylings allowing consumers to use a mixture of them at once in such a manner eg: ( header-xxl-light) which would allow them to use it to have a built in CSS styling.
-- Consumers can access these tokens in this manner by importing Font and Typography from the react-design-system/theme library and access the tokens in such manner:
-- Font["header-size-xxl"], Font["weight-semibold"], Font["body-size-lg"] -- Font
-- Typography["header-xxl-regular"], Typography["body-lg-light"] -- Typography
+- Types of Tokens: Introduces two types of text tokens: Font and Typography Tokens.
+- Font Tokens: Include base styling elements like font size and weight, with specifications such as header-size-xxl for size and weight-light for weight. These tokens cover header and body sizes, as well as font labels and weights
+- Typography Tokens: Combine various Font token stylings into one, enabling built-in CSS styling like header-xxl-light for comprehensive typography management.
 
 **V3 usage**
 

@@ -355,3 +355,24 @@ Use the V3 `Layout` component with its updated and equivalent new specifications
     <Typography.BodySmall>One</Typography.BodySmall>
 </Layout.ColDiv>
 ```
+**Custom column specification**
+
+In version 3, consumers can customize column spans across various breakpoints in their applications by utilizing Declaration Merging. This feature enhances flexibility while ensuring robust typing security.
+
+In their `styled.d.ts` file they can declare it as such:
+
+```
+declare module "styled-components" {
+    export interface DefaultTheme extends ThemeSpec {
+        maxColumns?: {
+            xxs: 8;
+            xs: 8;
+            sm: 8;
+            md: 8;
+            lg: 12;
+            xl: 12;
+            xxl: 12;
+        };
+    }
+}
+```

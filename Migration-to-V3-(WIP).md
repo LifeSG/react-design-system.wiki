@@ -39,12 +39,10 @@ Affected Design-Components:
 
 ### Colour Token
 
-- Now there are two types of Colour Tokens. Primitive and Semantic Tokens.
-- Primitive Tokens are used for base colours such as (primary-10) which maps to a hex colour of #001731 for LifeSg.
-- Semantic Tokens are then used for more specific use cases which in turn uses the Primitive tokens such as text-hover in semantic token maps to primary-40 in primitive token.
-- Consumers can access these tokens in this manner by importing Colour from the react-design-system/theme library and access Primitive and Semantic Colour tokens in such manner:
-- Colour.Primitive["primary-10"] -- Primitive
-- Colour["text-hover"] -- Semantic
+- Types of Tokens: The system includes two types of colour tokens: Primitive and Semantic
+- Primitive Tokens: Serve as the base colours, for example, primary-10 maps to the hex colour #001731 in the LifeSg theme.
+- Semantic Tokens: Used for specific styling needs, leveraging Primitive tokens, such as text-hover which uses the primary-40 Primitive token
+- Usage: Consumers can access these tokens by importing Colour from @lifesg/react-design-system/theme.
 
 ### `Color` has been deprecated
 

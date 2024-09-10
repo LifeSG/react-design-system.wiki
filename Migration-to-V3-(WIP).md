@@ -62,7 +62,7 @@ box-shadow: 0px 0px 1px 1px ${Color.Neutral[5]};
 
 Use the `Colour` token that has both Primitive (base colours) and Semantic (specified styling) with the equivalent specifications.
 ```
-import { Colour } from "@lifesg/react-design-system/theme/index";
+import { Colour } from "@lifesg/react-design-system/theme";
 
 export const ExampleComponent = styled.div`
 color: ${Color.Primitive["primary-50"]}; -- Primitive
@@ -98,6 +98,51 @@ const overrideTheme: ThemeSpec = {
 - Consumers can access these tokens in this manner by importing Font and Typography from the react-design-system/theme library and access the tokens in such manner:
 - Font["header-size-xxl"], Font["weight-semibold"], Font["body-size-lg"] -- Font
 - Typography["header-xxl-regular"], Typography["body-lg-light"] -- Typography
+
+**V3 usage**
+
+Use the `Font` token to retrieve individual styling such as font size, font weight and line height which all returns sizing in rem.
+```
+import { Font } from "@lifesg/react-design-system/theme";
+
+const StyledFontSet = styled.div`
+    font-size: ${Font["header-size-xs"]};
+    font-weight: ${Font["weight-light"]};
+    line-height: ${Font["header-lh-sm"]};
+`;
+```
+
+Use the `Typography` token which applies the combination of the basic font styles: font family, size, weight, line-height and letter-spacing.
+```
+import { Typography } from "@lifesg/react-design-system/theme";
+
+const Title = styled.div`
+  ${Typography["header-xxl-semibold"]}
+`
+```
+**V3 Override usage**
+
+Use to integrate custom Font or Typography by overriding theme specifications.
+```
+const overrideTheme: ThemeSpec = {
+            colourScheme: "lifesg",
+            fontScheme: "lifesg",
+            overrides: {
+                typography: {
+                    "header-xxl-bold": {
+                        "font-size": "4rem",
+                        "font-weight": "800",
+                        "line-height": "4.5rem",
+                        "letter-spacing": "-0.1rem",
+                    },
+                },
+                font: {
+                    "header-lh-md": "3.5rem",
+                }
+            },
+        };
+
+```
 
 ### Breakpoint and MediaQuery Token
 

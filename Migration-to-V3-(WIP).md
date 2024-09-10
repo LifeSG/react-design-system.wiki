@@ -181,6 +181,19 @@ const StyledComponentTest = styled.div`
     }
 `;
 ```
+
+MediaQuery usage from V2 to V3 can be followed as such for reference:
+
+| V2         | V3 Max   | V3 Min   |
+|------------|----------|----------|
+| mobileS    | xxs      | xs       |
+| mobileM    | xs       | sm       |
+| mobileL    | sm       | md       |
+| tablet     | lg       | xl       |
+| desktopM   | xl       | xxl      |
+| desktopL   | xl       | xxl      |
+| desktop4k  | xl       | xxl      |
+
 **V3 Override usage**
 
 Use to integrate custom Breakpoint by overriding theme specifications.

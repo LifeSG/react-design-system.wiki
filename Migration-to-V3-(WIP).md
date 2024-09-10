@@ -215,15 +215,8 @@ const overrideTheme: ThemeSpec = {
 
 ### Typography Component
 
-- The new and updated Typography component follows a similar usage as the previous deprecated Text component with change in Naming convention, styling and theming capabilities. It uses specifications and styling from Font allowing override and more flexibility for consumers during its usage.
-- Typography component has 3 different types of styling Header, Body and Link each with capabilities of props for further styling to cater to consumers needs.
-- Consumers now access Header in such a manner eg: ( <Typography.HeaderXXl> Hello </Typography.HeaderXXL> ) allowing consumers to choose the styling they prefer to wrap their content within the component with each subcomponent having its own sizing styles such as line height etc from the Font specification.
-- This applies for Body and Link as well and for Header, Body and Link they have access to these props for furthur styling which are weight and inline/paragraph where weight is used to determine the font weight of the content in the component and inline/paragraph to determine their display styling. 
-- Link has an addition prop, External which would allow the Consumer to render an external icon at the end of the content wrapped in the component.
-- Consumers can access this component in this manner by importing Typography from the react-design-system library and use the component in such manner:
-- `<Typography.HeaderXXl weight="bold" inline> Header </Typography.HeaderXXL>`
-- `<Typography.BodyMD weight={700} paragraph> Body </Typography.BodyMD>`
-- `<Typography.LinkSM external > Link </Typography.LinkSM>`
+- Updated Features: The new Typography component updates the deprecated Text component with a new naming convention, enhanced styling, and expanded theming capabilities. It allows greater flexibility with the ability to override styles.
+- Styles & Types: The component offers three styling types: Header, Body, and Link, each tailored to different content needs and incorporating Font specifications such as line-height, font-size, letter-spacing.
 
 ### `Text` has been deprecated
 

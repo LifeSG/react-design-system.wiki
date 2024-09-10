@@ -46,6 +46,34 @@ Affected Design-Components:
 - Colour.Primitive["primary-10"] -- Primitive
 - Colour["text-hover"] -- Semantic
 
+### `Colour` has been deprecated
+
+**V2 usage**
+```
+import { Color } from "@lifesg/react-design-system/color";
+
+export const ExampleComponent = styled.div`
+color: ${Color.Brand[1]};
+box-shadow: 0px 0px 1px 1px ${Color.Neutral[5]};
+`
+```
+
+**V3 usage**
+
+Use the `Colour` token that has both Primitive (base colours) and Semantic (specified styling) with the equivalent specifications.
+```
+import { Colour } from "@lifesg/react-design-system/theme/index";
+
+export const ExampleComponent = styled.div`
+color: ${Color.Primitive["primary-50"]};
+box-shadow: 0px 0px 1px 1px ${Color.Primitive["neutral-40"]};
+:hover{
+	color: ${Colour["text-hover"]};
+}
+`
+
+```
+
 ### Font and Typography Token
 
 - There are two types of Text Tokens, Font and Typography Tokens.

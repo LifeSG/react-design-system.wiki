@@ -142,12 +142,61 @@ const overrideTheme: ThemeSpec = {
 
 ### Breakpoint and MediaQuery Token
 
-- Breakpoint tokens now follow a newer naming convention and as well as have theming capabilities as well. Consumers now are able to access the column size, gutter and margin of the breakpoint tokens as well.
-- Breakpoint tokens now use keys as such xxl, xl, xs etc and their breakpoints are separated into min and max values as well. So Breakpoint token now consists of such specifications eg: (sm-max, sm-min, xxs-column, xs-gutter, sm-margin) which are then mapped to their respective css styling values.
-- MediaQuery helper function now incorporates the theming capability and also allows direct usage of the Min and Max arguments to return the respective min or max media query css property.
-- Consumers can access these tokens in this manner by importing Breakpoint and Mediaquery from the react-design-system/theme library and access the tokens in such manner:
-- Breakpoint["xxs-max"], Breakpoint["xl-column"] -- Breakpoint
-- MediaQuery.MaxWidth.xxs, MediaQuery.MinWidth.xl -- MediaQuery
+- Token Updates: Breakpoint tokens now follow a new naming convention and include theming capabilities. They provide access to properties like column size, gutter, and margin.
+- Breakpoint Specifications: Tokens are defined with keys like xxl, xl, xs, etc., and specify min and max values alongside attributes like column count, gutter size, and margin (e.g., sm-max, sm-min, xxs-column).
+- MediaQuery Function: The MediaQuery helper function now supports theming and enables the direct use of Min and Max arguments to generate corresponding media query CSS properties.
+
+**V3 usage**
+
+Use the `Breakpoint` token to retrieve their respective breakpoint values based on Theme Specification.
+```
+import { Breakpoint } from "@lifesg/react-design-system/theme";
+
+const StyledComponentTest = styled.div`
+    background-color: red;
+
+    @media (min-width: ${Breakpoint["xs-min"]}px) {
+        background-color: blue;
+    }
+
+    @media (min-width: ${Breakpoint["xs-max"]}px) {
+        background-color: green;
+    }
+`;
+```
+
+Use the `MediaQuery` token which can be directly used by incorporating Max and Min width within its usage.
+```
+import { MediaQuery } from "@lifesg/react-design-system/theme";
+
+const StyledComponentTest = styled.div`
+    background-color: red;
+
+    ${MediaQuery.MinWidth.xs} {
+        background-color: yellow;
+    }
+
+    ${MediaQuery.MaxWidth.xs} {
+        background-color: purple;
+    }
+`;
+```
+**V3 Override usage**
+
+Use to integrate custom Breakpoint by overriding theme specifications.
+```
+const overrideTheme: ThemeSpec = {
+            colourScheme: "lifesg",
+            fontScheme: "lifesg",
+            breakpointScheme: "lifesg",
+            overrides: {
+                breakpoint: {
+                    "lg-min" : 900
+                }
+            },
+        };
+
+```
 
 ## Usage of New Design Components
 

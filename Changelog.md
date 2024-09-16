@@ -20,6 +20,48 @@ Template. Keep at top
 
 -->
 
+## v2.7.0
+
+### 🎉 New features
+
+- New `OneService` theme
+- New Plus Jakarta Sans font style
+- New `FileDownload` component. [Details](https://designsystem.life.gov.sg/react/index.html?path=/docs/modules-filedownload--docs)
+- New `SelectHistogram` component. [Details](https://designsystem.life.gov.sg/react/index.html?path=/docs/form-selecthistogram--docs)
+- Add disabled variant in `Timeline`
+- `BoxContainer` enhancements
+  - Support clicking on header to expand/collapse the contents
+  - Accept custom JSX in title
+- Add data-id for `Toggle` composite section children and make it easier to reset spacing
+- `InputSelect` and `MultiSelect` enhancements
+  - Fix dropdown getting cut off when it exceeds the parent container bounds
+  - Update look and feel of the dropdown list
+  - Update aria attributes so that the list state is now reflected by screen readers
+  - **[WARNING]** The list item role has been updated from `button` to `option`. If you're using `@testing-library/react` to target elements via `*ByRole`, update the parameter accordingly
+  - **[WARNING]** Deprecate `listStyleWidth` prop - it no longer has any effect
+- Add MyLegacy illustrations to `ErrorDisplay`
+- Update touch area of `Accordion` title
+- Add optional `showActiveMonthDaysOnly` prop for `Calendar` component
+- Add optional `timestamp` prop for `CountdownTimer` component
+- Add optional `useContentWidth` prop for `Toggle` and `Filter.Checkbox` components
+- Add optional `toggleFilterButtonStyle` prop for `Filter` component
+
+### 🖌️ Style fixes
+
+- Wrap overflowing text to the next line in `UneditableSection.Item`
+- **[WARNING]** Update close button size and position in `Modal.Box`
+- Ensure `Toast` contents are left aligned in mobile
+
+
+### 🐞 Bug fixes
+
+- Fix date pickers displaying NaN for invalid dates
+- Fix gray text colour of input after date selection on mobile in `DateInput`
+- Fix initial flash of content in `Breadcrumb` on tablet/mobile
+- Remove empty header div in `Accordion` when title and expand/collapse button are not displayed
+
+---
+
 ## v2.7.0-canary.7
 
 ### 🎉 New features

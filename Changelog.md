@@ -20,6 +20,16 @@ Template. Keep at top
 
 -->
 
+## v2.8.0-canary.1
+
+### 🎉 New features
+
+- Extend the hiding of `DateRangeInput` action buttons to mobile if `withButton={false}`
+- Enhance `Popover` and floating-enhanced inputs to be modal-aware by default
+- **[BREAKING]** Add peer dependencies `@floating-ui/dom` and `@floating-ui/react`
+
+---
+
 ## v2.7.0
 
 ### 🎉 New features

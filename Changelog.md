@@ -20,6 +20,18 @@ Template. Keep at top
 
 -->
 
+## v2.7.1
+
+### 🖌️ Style fixes
+
+- Fixed shrinking width bug in Chrome v129 for these components
+  - `NestedMultiSelect` and `NestedSelect`
+  - `RangeSelect`
+  - `InputGroup` and `PhoneNumberInput`
+  - `PredictiveTextInput`
+
+---
+
 ## v2.8.0-canary.1
 
 ### 🎉 New features

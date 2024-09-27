@@ -1,6 +1,7 @@
 ## Outline
 
 - New design tokens
+- Migrating theme
 - Deprecated modules
 - Color deprecated
 - Text deprecated
@@ -10,11 +11,18 @@
 
 ## New design tokens
 
+https://dev.designsystem.lifesg.io/react/index.html?path=/docs/foundations-introduction--docs
+
 (info on new design tokens, link to storybook)
 
 ## Migrating themes
 
-(new imports)
+BaseTheme => LifeSGTheme
+https://dev.designsystem.lifesg.io/react/index.html?path=/docs/foundations-themes-introduction--docs
+
+(info on new scheme keys)
+
+(info on new overrides)
 
 **Typescript support for custom columns**
 
@@ -51,6 +59,8 @@ declare module "styled-components" {
 
 **V3 usage**
 
+https://dev.designsystem.lifesg.io/react/index.html?path=/docs/foundations-colours-introduction--docs
+
 **Automated migration**
 
 ```
@@ -74,6 +84,8 @@ declare module "styled-components" {
 **V2 usage**
 
 **V3 usage**
+
+https://dev.designsystem.lifesg.io/react/index.html?path=/docs/foundations-typography-introduction--docs
 
 **Automated migration**
 

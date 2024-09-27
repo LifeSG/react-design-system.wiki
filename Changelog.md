@@ -25,7 +25,7 @@ Template. Keep at top
 ### 🎉 New features
 
 - Add `combobox` variant for `TimeRangePicker`
-- New `PopoverInline` to support text and/or icon as a popover trigger
+- New `PopoverInline` to support text and/or icon as a popover trigger. [Details](https://designsystem.life.gov.sg/react/index.html?path=/docs/modules-popoverv2-popoverinline--docs)
 - Improve `PopoverTrigger` accessibility with keyboard support and automatic focus trapping
   - **[WARNING]** If you use PopoverTrigger for custom popovers, verify that your interaction is not affected
 

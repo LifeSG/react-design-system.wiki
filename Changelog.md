@@ -20,6 +20,20 @@ Template. Keep at top
 
 -->
 
+## v2.8.0-canary.3
+
+### 🎉 New features
+
+- **[EXPERIMENTAL]** New `DateNavigator` component to facilitate date display and navigation. [Details](https://designsystem.life.gov.sg/react/index.html?path=/docs/modules-datenavigator--docs)
+- **[EXPERIMENTAL]** New `TimeTable` component. [Details](https://designsystem.life.gov.sg/react/index.html?path=/docs/modules-timetable--docs)
+- `TimeRangePicker` combobox tweaks
+  - Hide dropdown on `errorMessage` prop change
+  - On invalid time range, the end value is no longer cleared automatically
+  - Align blur event with other inputs
+- Add `stretch` prop for `UneditableSection` to take up full width
+
+---
+
 ## v2.8.0-canary.2
 
 ### 🎉 New features

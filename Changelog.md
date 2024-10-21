@@ -20,6 +20,27 @@ Template. Keep at top
 
 -->
 
+## v2.8.0-canary.4
+
+### 🎉 New features
+
+- Add default logo for `Navbar` based on theme
+- Add default logo and disclaimer links for `Footer` based on theme
+- Improvements to aria markup in the following components:
+  * Tab
+  * SideNav
+  * ProgressIndicator
+  * BoxContainer, CalendarManager, FeedbackRating, NotificationBanner, OtpInput
+  * PopoverInline, FormLabel
+- Support aria labels for `HistogramSlider` and `SelectHistogram` thumb controls
+
+### 🖌️ Style fixes
+
+- Hide selected icon in `InputSelect` list item if a custom `renderListItem` is specified
+- Center `InputSelect` and `MultiSelect` dropdown in mobile when it is too close to the screen edge
+
+---
+
 ## v2.8.0-canary.3
 
 ### 🎉 New features

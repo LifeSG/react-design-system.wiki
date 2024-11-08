@@ -98,7 +98,7 @@ export const ExampleComponent = styled.div`
 
 [Documentation](https://dev.designsystem.lifesg.io/react/v3/index.html?path=/docs/foundations-typography-introduction--docs)
 
-You can use the font tokens directly to specify text styling or specific overrides.
+You can use the font tokens  directly to specify text styling (font family, size, weight, line-height and letter-spacing) or specific overrides.
 
 ```
 import { Font, FontSpec } from "@lifesg/react-design-system/theme";
@@ -111,62 +111,28 @@ export const ExampleComponent = styled.div`
 
 ### `Text` has been deprecated
 
+**V2 usage**
+
+```
+import { Text } from "@lifesg/react-design-system/text";
+
+<Text.H1 weight="semibold">Hello world</Text.H1>
+<Text.Body>Hello world</Text.Body>
+<Text.Hyperlink.Default>Hello world</Text.Hyperlink.Default>
+```
+
 **V3 usage**
 
 [Documentation](https://dev.designsystem.lifesg.io/react/v3/index.html?path=/docs/core-typography--docs)
 
-```
-import { Font } from "@lifesg/react-design-system/theme";
+Use the `Typography` component with the equivalent font size and weight.
 
-const StyledFontSet = styled.div`
-    font-size: ${Font["header-size-xs"]};
-    font-weight: ${Font["weight-light"]};
-    line-height: ${Font["header-lh-sm"]};
-`;
-```
-
-Use the `Typography` token which applies the combination of the basic font styles: font family, size, weight, line-height and letter-spacing.
 ```
 import { Typography } from "@lifesg/react-design-system/theme";
 
-const Title = styled.div`
-  ${Typography["header-xxl-semibold"]}
-`
-```
-
-### Typography Component
-
-- Updated Features: The new Typography component updates the deprecated Text component with a new naming convention, enhanced styling, and expanded theming capabilities. It allows greater flexibility with the ability to override styles.
-- Styles & Types: The component offers three styling types: Header, Body, and Link, each tailored to different content needs and incorporating Font specifications such as line-height, font-size, letter-spacing.
-
-### `Text` has been deprecated
-
-**V2 usage**
-```
-import { Text } from "@lifesg/react-design-system/text";
-
-<Text.H1 weight="semibold">
-  Hello world
-</Text.H1>
-
-<Text.Body weight="semibold">
-  Hello world
-</Text.Body>
-```
-
-**V3 usage**
-
-Use the `Typography` component with the equivalent font size and weight.
-```
-import { Typography } from "@lifesg/react-design-system/typography";
-
-<Typography.HeaderXXL weight="semibold">
-  Hello world
-</Typography.HeaderXXL>
-
-<Typography.Body weight="semibold">
-  Hello world
-</Typography.Body>
+<Typography.HeaderXXL weight="semibold">Hello world</Typography.HeaderXXL>
+<Typography.BodyBL>Hello world</Typography.BodyBL>
+<Typography.LinkBL>Hello world</Text.LinkBL>
 ```
 
 As a general rule of thumb, V2 can be mapped to V3 as follows:
@@ -186,70 +152,51 @@ As a general rule of thumb, V2 can be mapped to V3 as follows:
 
 For accessibility, you should override the rendered HTML element by specifying the `as` prop. The actual element to use depends on your page structure. For more information on building accessible headers, refer to [this article](https://www.a11yproject.com/posts/how-to-accessible-heading-structure/).
 
+For example, to render `HeaderXXL` as a div instead of h1, you can do this:
+
 ```
-import { Typography } from "@lifesg/react-design-system/typography";
-
-<Typography.BodyMD weight="semibold" as="h5">
-  Hello world
-</Typography.BodyMD>
-```
-
-### `TextStyleHelper` has been deprecated
-
-**V2 usage**
-```
-import { TextStyleHelper } from "@lifesg/react-design-system/text";
-
-const Title = styled.div`
-  ${TextStyleHelper.getTextStyle("H1", "semibold")}
-`
-```
-
-**V3 usage**
-
-Use the `Typography` token which applies the basic font styles: font family, size, weight, line-height and letter-spacing.
-```
-import { Typography } from "@lifesg/react-design-system/theme";
-
-const Title = styled.div`
-  ${Typography["header-xxl-semibold"]}
-`
+<Typography.HeaderXXL as="div">Hello world<Typography.HeaderXXL>
 ```
 
 ### Removed `!important` from font styles
 
-(more info to be added)
+This makes inheritance easier when using the typography tokens or components. Do make sure that your existing page design remains unaffected.
 
-### Breakpoint and MediaQuery Token
+### `MediaWidths` has been deprecated
 
-- Token Updates: Breakpoint tokens now follow a new naming convention and include theming capabilities. They provide access to properties like column size, gutter, and margin.
-- Breakpoint Specifications: Tokens are defined with keys like xxl, xl, xs, etc., and specify min and max values alongside attributes like column count, gutter size, and margin (e.g., sm-max, sm-min, xxs-column).
-- MediaQuery Function: The MediaQuery helper function now supports theming and enables the direct use of Min and Max arguments to generate corresponding media query CSS properties.
+**V2 usage**
+
+```
+import { MediaWidths } from "@lifesg/react-design-system/media";
+
+useMediaQuery({ maxWidth: MediaWidths.mobileL });
+```
 
 **V3 usage**
 
-Use the `Breakpoint` token to retrieve their respective breakpoint values based on Theme Specification.
+[Documentation](https://dev.designsystem.lifesg.io/react/v3/index.html?path=/docs/foundations-breakpoint-introduction--docs)
+
+The viewport widths are now split into min/max values. Pick the correct one based on your desktop-first or mobile-first approach.
+
 ```
 import { Breakpoint } from "@lifesg/react-design-system/theme";
 
-const StyledComponentTest = styled.div`
-    background-color: red;
-
-    @media (min-width: ${Breakpoint["xs-min"]}px) {
-        background-color: blue;
-    }
-
-    @media (min-width: ${Breakpoint["xs-max"]}px) {
-        background-color: green;
-    }
-`;
+useMediaQuery({ minWidth: Breakpoint["lg-min"] }); // mobile-first
+useMediaQuery({ maxWidth: Breakpoint["md-max"] }); // desktop-first
 ```
 
-Use the `MediaQuery` token which can be directly used by incorporating Max and Min width within its usage.
+### `MediaQuery` has been deprecated
+
+**V2 usage**
+
+**V3 usage**
+
+[Documentation](https://dev.designsystem.lifesg.io/react/v3/index.html?path=/docs/foundations-breakpoint-introduction--docs)
+
 ```
 import { MediaQuery } from "@lifesg/react-design-system/theme";
 
-const StyledComponentTest = styled.div`
+const ExampleComponent = styled.div`
     background-color: red;
 
     ${MediaQuery.MinWidth.xs} {
@@ -262,7 +209,7 @@ const StyledComponentTest = styled.div`
 `;
 ```
 
-MediaQuery usage from V2 to V3 can be followed as such for reference:
+Generally, you can map `MediaQuery` usage as such:
 
 | V2         | V3 Max   | V3 Min   |
 |------------|----------|----------|
@@ -273,23 +220,6 @@ MediaQuery usage from V2 to V3 can be followed as such for reference:
 | desktopM   | xl       | xxl      |
 | desktopL   | xl       | xxl      |
 | desktop4k  | xl       | xxl      |
-
-**V3 Override usage**
-
-Use to integrate custom Breakpoint by overriding theme specifications.
-```
-const overrideTheme: ThemeSpec = {
-            colourScheme: "lifesg",
-            fontScheme: "lifesg",
-            breakpointScheme: "lifesg",
-            overrides: {
-                breakpoint: {
-                    "lg-min" : 900
-                }
-            },
-        };
-
-```
 
 ## Usage of New Design Components
 

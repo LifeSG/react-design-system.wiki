@@ -1,3 +1,19 @@
+## Migrating from V2
+
+First, upgrade to the V3 Design System
+
+```
+npm i @lifesg/react-design-system@latest
+```
+
+V3 offers a set of codemods written with JSCodeShift to ease migration to the new design tokens.
+
+To start the codemod helper, run the following command:
+
+```
+npx lifesg-react-design-system
+```
+
 ## Summary of changes
 
 * [Migrate deprecated imports](#migrate-deprecated-imports)
@@ -17,87 +33,88 @@ Affected components:
 - MediaQuery
 - Text
 
+To migrate, run the codemod helper and select `deprecate-v2-tokens`
+
 ```
-<codemod command>
+npx lifesg-react-design-system
 ```
 
-## New Design Tokens and Components
+### New design tokens
 
-The Design Tokens and Design Components stated below follow a different type of implementation as compared to V2. These tokens follow theming with themes such as LifeSg, BookingSg and etc where the specifications for each design token might differ for the respective themes. Consumers are also given the ability to override the default values provided in these specifications with their own custom styling whenever they prefer.
-
-Affected Design-Tokens:
-- Color
-- Font and Typography
+The design system offers the following types of tokens:
+- Colour
+- Typography
 - Breakpoint
+- Spacing
+- Motion
+- Border
+- Border radius
 
-Affected Design-Components:
-- Typography Component
-- Layout Component
-
-
-## Usage of New Design Tokens
-
-- Usage: Consumers can access these tokens by importing them from @lifesg/react-design-system/theme.
-
-### Colour Token
-
-- Types of Tokens: The system includes two types of colour tokens: Primitive and Semantic
-- Primitive Tokens: Serve as the base colours, for example, primary-10 maps to the hex colour #001731 in the LifeSg theme.
-- Semantic Tokens: Used for specific styling needs, leveraging Primitive tokens, such as text-hover which uses the primary-40 Primitive token
+Read up more on the usage of the new design tokens in [the documentation](https://dev.designsystem.lifesg.io/react/v3/index.html?path=/docs/foundations-introduction--docs).
 
 ### `Color` has been deprecated
 
 **V2 usage**
+
 ```
 import { Color } from "@lifesg/react-design-system/color";
 
 export const ExampleComponent = styled.div`
-color: ${Color.Brand[1]};
-box-shadow: 0px 0px 1px 1px ${Color.Neutral[5]};
+  color: ${Color.Neutral[3]};
+  box-shadow: 0px 0px 1px 1px ${Color.Neutral[5]};
 `
 ```
 
 **V3 usage**
 
-Use the `Colour` token that has both Primitive (base colours) and Semantic (specified styling) with the equivalent specifications.
+[Documentation](https://dev.designsystem.lifesg.io/react/v3/index.html?path=/docs/foundations-colours-introduction--docs)
+
 ```
 import { Colour } from "@lifesg/react-design-system/theme";
 
 export const ExampleComponent = styled.div`
-color: ${Color.Primitive["primary-50"]}; -- Primitive
-box-shadow: 0px 0px 1px 1px ${Color.Primitive["neutral-40"]};
-:hover{
-	color: ${Colour["text-hover"]}; -- Semantic
-}
+  color: ${Color["text"]};
+  :hover{
+    color: ${Colour["text-hover"]};
+  }
+
+  background-color: ${Color.Primitive["brand-80"]};
 `
 ```
-**V3 Override usage**
 
-Use to integrate custom colour by overriding theme specifications.
-```
-const overrideTheme: ThemeSpec = {
-            colourScheme: "lifesg",
-            fontScheme: "lifesg",
-            overrides: {
-                primitiveColour: {
-                    "primary-10": "#fefefe",
-                },
-                semanticColour: {
-                    "border-primary": "#fefefe",
-                },
-            },
-        };
+### `TextStyleHelper` has been deprecated
+
+**V2 usage**
 
 ```
-### Font and Typography Token
+import { TextStyleHelper } from "@lifesg/react-design-system/text";
 
-- Types of Tokens: Introduces two types of text tokens: Font and Typography Tokens.
-- Font Tokens: Include base styling elements like font size and weight, with specifications such as header-size-xxl for size and weight-light for weight. These tokens cover header and body sizes, as well as font labels and weights
-- Typography Tokens: Combine various Font token stylings into one, enabling built-in CSS styling like header-xxl-light for comprehensive typography management.
+export const ExampleComponent = styled.div`
+  ${TextStyleHelper.getTextStyle("Body", "semibold")}
+`
+```
 
 **V3 usage**
 
-Use the `Font` token to retrieve individual styling such as font size, font weight and line height which all returns sizing in rem.
+[Documentation](https://dev.designsystem.lifesg.io/react/v3/index.html?path=/docs/foundations-typography-introduction--docs)
+
+You can use the font tokens directly to specify text styling or specific overrides.
+
+```
+import { Font, FontSpec } from "@lifesg/react-design-system/theme";
+
+export const ExampleComponent = styled.div`
+  ${Font["body-baseline-semibold"]} // apply all font-related styles
+  font-weight: ${FontSpec["weight-regular"]}; // only override 1 property e.g. when inheriting
+`
+```
+
+### `Text` has been deprecated
+
+**V3 usage**
+
+[Documentation](https://dev.designsystem.lifesg.io/react/v3/index.html?path=/docs/core-typography--docs)
+
 ```
 import { Font } from "@lifesg/react-design-system/theme";
 
@@ -116,102 +133,6 @@ const Title = styled.div`
   ${Typography["header-xxl-semibold"]}
 `
 ```
-**V3 Override usage**
-
-Use to integrate custom Font or Typography by overriding theme specifications.
-```
-const overrideTheme: ThemeSpec = {
-            colourScheme: "lifesg",
-            fontScheme: "lifesg",
-            overrides: {
-                typography: {
-                    "header-xxl-bold": {
-                        "font-size": "4rem",
-                        "font-weight": "800",
-                        "line-height": "4.5rem",
-                        "letter-spacing": "-0.1rem",
-                    },
-                },
-                font: {
-                    "header-lh-md": "3.5rem",
-                }
-            },
-        };
-
-```
-
-### Breakpoint and MediaQuery Token
-
-- Token Updates: Breakpoint tokens now follow a new naming convention and include theming capabilities. They provide access to properties like column size, gutter, and margin.
-- Breakpoint Specifications: Tokens are defined with keys like xxl, xl, xs, etc., and specify min and max values alongside attributes like column count, gutter size, and margin (e.g., sm-max, sm-min, xxs-column).
-- MediaQuery Function: The MediaQuery helper function now supports theming and enables the direct use of Min and Max arguments to generate corresponding media query CSS properties.
-
-**V3 usage**
-
-Use the `Breakpoint` token to retrieve their respective breakpoint values based on Theme Specification.
-```
-import { Breakpoint } from "@lifesg/react-design-system/theme";
-
-const StyledComponentTest = styled.div`
-    background-color: red;
-
-    @media (min-width: ${Breakpoint["xs-min"]}px) {
-        background-color: blue;
-    }
-
-    @media (min-width: ${Breakpoint["xs-max"]}px) {
-        background-color: green;
-    }
-`;
-```
-
-Use the `MediaQuery` token which can be directly used by incorporating Max and Min width within its usage.
-```
-import { MediaQuery } from "@lifesg/react-design-system/theme";
-
-const StyledComponentTest = styled.div`
-    background-color: red;
-
-    ${MediaQuery.MinWidth.xs} {
-        background-color: yellow;
-    }
-
-    ${MediaQuery.MaxWidth.xs} {
-        background-color: purple;
-    }
-`;
-```
-
-MediaQuery usage from V2 to V3 can be followed as such for reference:
-
-| V2         | V3 Max   | V3 Min   |
-|------------|----------|----------|
-| mobileS    | xxs      | xs       |
-| mobileM    | xs       | sm       |
-| mobileL    | sm       | md       |
-| tablet     | lg       | xl       |
-| desktopM   | xl       | xxl      |
-| desktopL   | xl       | xxl      |
-| desktop4k  | xl       | xxl      |
-
-**V3 Override usage**
-
-Use to integrate custom Breakpoint by overriding theme specifications.
-```
-const overrideTheme: ThemeSpec = {
-            colourScheme: "lifesg",
-            fontScheme: "lifesg",
-            breakpointScheme: "lifesg",
-            overrides: {
-                breakpoint: {
-                    "lg-min" : 900
-                }
-            },
-        };
-
-```
-
-## Usage of New Design Components
 
 ### Typography Component
 
@@ -298,6 +219,79 @@ const Title = styled.div`
 ### Removed `!important` from font styles
 
 (more info to be added)
+
+### Breakpoint and MediaQuery Token
+
+- Token Updates: Breakpoint tokens now follow a new naming convention and include theming capabilities. They provide access to properties like column size, gutter, and margin.
+- Breakpoint Specifications: Tokens are defined with keys like xxl, xl, xs, etc., and specify min and max values alongside attributes like column count, gutter size, and margin (e.g., sm-max, sm-min, xxs-column).
+- MediaQuery Function: The MediaQuery helper function now supports theming and enables the direct use of Min and Max arguments to generate corresponding media query CSS properties.
+
+**V3 usage**
+
+Use the `Breakpoint` token to retrieve their respective breakpoint values based on Theme Specification.
+```
+import { Breakpoint } from "@lifesg/react-design-system/theme";
+
+const StyledComponentTest = styled.div`
+    background-color: red;
+
+    @media (min-width: ${Breakpoint["xs-min"]}px) {
+        background-color: blue;
+    }
+
+    @media (min-width: ${Breakpoint["xs-max"]}px) {
+        background-color: green;
+    }
+`;
+```
+
+Use the `MediaQuery` token which can be directly used by incorporating Max and Min width within its usage.
+```
+import { MediaQuery } from "@lifesg/react-design-system/theme";
+
+const StyledComponentTest = styled.div`
+    background-color: red;
+
+    ${MediaQuery.MinWidth.xs} {
+        background-color: yellow;
+    }
+
+    ${MediaQuery.MaxWidth.xs} {
+        background-color: purple;
+    }
+`;
+```
+
+MediaQuery usage from V2 to V3 can be followed as such for reference:
+
+| V2         | V3 Max   | V3 Min   |
+|------------|----------|----------|
+| mobileS    | xxs      | xs       |
+| mobileM    | xs       | sm       |
+| mobileL    | sm       | md       |
+| tablet     | lg       | xl       |
+| desktopM   | xl       | xxl      |
+| desktopL   | xl       | xxl      |
+| desktop4k  | xl       | xxl      |
+
+**V3 Override usage**
+
+Use to integrate custom Breakpoint by overriding theme specifications.
+```
+const overrideTheme: ThemeSpec = {
+            colourScheme: "lifesg",
+            fontScheme: "lifesg",
+            breakpointScheme: "lifesg",
+            overrides: {
+                breakpoint: {
+                    "lg-min" : 900
+                }
+            },
+        };
+
+```
+
+## Usage of New Design Components
 
 ### Layout Component
 

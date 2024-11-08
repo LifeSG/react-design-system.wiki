@@ -8,7 +8,7 @@ npm i @lifesg/react-design-system@latest
 
 V3 offers a set of codemods written with JSCodeShift to ease migration to the new design tokens.
 
-To start the codemod helper, run the following command:
+To start the codemod helper, run the following command and follow the instructions on the command line:
 
 ```
 npx lifesg-react-design-system
@@ -41,6 +41,18 @@ To migrate, run the codemod helper and select `deprecate-v2-tokens`
 
 ```
 npx lifesg-react-design-system
+```
+
+**V2 usage**
+
+```
+import { Color } from "@lifesg/react-design-system/color";
+```
+
+**V3 usage**
+
+```
+import { V2_Color } from "@lifesg/react-design-system/v2_color";
 ```
 
 ### New design tokens
@@ -84,6 +96,14 @@ export const ExampleComponent = styled.div`
 
   background-color: ${Color.Primitive["brand-80"]};
 `
+```
+
+**Codemod**
+
+A basic codemod is available to migrate V2 tokens to V3 primitive tokens. To migrate, run the codemod helper and select `deprecate-v2-tokens`:
+
+```
+npx lifesg-react-design-system
 ```
 
 ### `TextStyleHelper` has been deprecated
@@ -160,6 +180,14 @@ For example, to render `HeaderXXL` as a div instead of h1, you can do this:
 
 ```
 <Typography.HeaderXXL as="div">Hello world<Typography.HeaderXXL>
+```
+
+**Codemod**
+
+A basic codemod is available to migrate V2 Text to V3 Typography. To migrate, run the codemod helper and select `migrate-text`:
+
+```
+npx lifesg-react-design-system
 ```
 
 ### Removed `!important` from font styles

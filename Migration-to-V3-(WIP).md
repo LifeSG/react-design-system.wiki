@@ -17,8 +17,12 @@ npx lifesg-react-design-system
 ## Summary of changes
 
 * [Migrate deprecated imports](#migrate-deprecated-imports)
-* [`Text` has been deprecated](#text-has-been-deprecated)
+* [`Color` has been deprecated](#color-has-been-deprecated)
 * [`TextStyleHelper` has been deprecated](#textstylehelper-has-been-deprecated)
+* [`Text` has been deprecated](#text-has-been-deprecated)
+* [Removed `!important` from font styles](#removed-important-from-font-styles)
+* [`MediaWidths` has been deprecated](#mediawidths-has-been-deprecated)
+* [`MediaQuery` has been deprecated](#mediaquery-has-been-deprecated)
 
 ## Changes
 

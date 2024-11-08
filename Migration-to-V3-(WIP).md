@@ -85,12 +85,14 @@ export const ExampleComponent = styled.div`
 
 [Documentation](https://dev.designsystem.lifesg.io/react/v3/index.html?path=/docs/foundations-colours-introduction--docs)
 
+Where possible, switch to the semantic tokens. The primitive tokens can be used for cases where no suitable semantic tokens are available.
+
 ```
 import { Colour } from "@lifesg/react-design-system/theme";
 
 export const ExampleComponent = styled.div`
   color: ${Color["text"]};
-  :hover{
+  :hover {
     color: ${Colour["text-hover"]};
   }
 
@@ -98,13 +100,11 @@ export const ExampleComponent = styled.div`
 `
 ```
 
-**Codemod**
-
-A basic codemod is available to migrate V2 tokens to V3 primitive tokens. To migrate, run the codemod helper and select `deprecate-v2-tokens`:
-
-```
-npx lifesg-react-design-system
-```
+> [!TIP]  
+> A basic codemod is available to migrate V2 tokens to V3 primitive tokens. To migrate, run the codemod helper and select `deprecate-v2-tokens`:
+> ```
+> npx lifesg-react-design-system
+> ```
 
 ### `TextStyleHelper` has been deprecated
 
@@ -182,13 +182,11 @@ For example, to render `HeaderXXL` as a div instead of h1, you can do this:
 <Typography.HeaderXXL as="div">Hello world<Typography.HeaderXXL>
 ```
 
-**Codemod**
-
-A basic codemod is available to migrate V2 Text to V3 Typography. To migrate, run the codemod helper and select `migrate-text`:
-
-```
-npx lifesg-react-design-system
-```
+> [!TIP]  
+> A basic codemod is available to migrate V2 Text to V3 Typography. To migrate, run the codemod helper and select `migrate-text`:
+> ```
+> npx lifesg-react-design-system
+> ```
 
 ### Removed `!important` from font styles
 

@@ -24,7 +24,8 @@ Template. Keep at top
 
 ### 🎉 New features
 
-- Focus the first selected item in `Form.Select` and `Form.MultiSelect` dropdown on initial open
+- Enhance dropdown focus behaviour in `Form.Select` and `Form.MultiSelect`
+  - If input is prefilled, on initial open, focus the first selected item in the dropdown
 
 ### 🖌️ Style fixes
 

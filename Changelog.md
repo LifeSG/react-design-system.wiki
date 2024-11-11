@@ -20,6 +20,19 @@ Template. Keep at top
 
 -->
 
+## v2.8.0-canary.5
+
+### 🎉 New features
+
+- Focus the first selected item in `Form.Select` and `Form.MultiSelect` dropdown on initial open
+
+### 🖌️ Style fixes
+
+- Fix extra bottom spacing on `Alert` with icon when content is single-line
+- Fix text color for disabled `RangeSelect` and other dropdown-based form inputs
+
+---
+
 ## v2.8.0-canary.4
 
 ### 🎉 New features

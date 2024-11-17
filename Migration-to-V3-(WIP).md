@@ -23,6 +23,7 @@ npx lifesg-react-design-system
 * [Removed `!important` from font styles](#removed-important-from-font-styles)
 * [`MediaWidths` has been deprecated](#mediawidths-has-been-deprecated)
 * [`MediaQuery` has been deprecated](#mediaquery-has-been-deprecated)
+* [Change to `ResourceScheme`](#change-to-resourcescheme)
 
 ## Changes
 
@@ -250,6 +251,24 @@ Generally, you can map `MediaQuery` usage as such:
 | desktopM   | xl       | xxl      |
 | desktopL   | xl       | xxl      |
 | desktop4k  | xl       | xxl      |
+
+### Change to `ResourceScheme`
+
+`base` has been renamed to `lifesg`.
+
+**V2 usage**
+
+```
+<ErrorDisplay illustrationScheme="base" />
+<TimeTable illustrationScheme="base" />
+```
+
+**V3 usage**
+
+```
+<ErrorDisplay illustrationScheme="lifesg" />
+<TimeTable illustrationScheme="lifesg" />
+```
 
 ## Usage of New Design Components
 

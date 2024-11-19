@@ -20,6 +20,46 @@ Template. Keep at top
 
 -->
 
+## v2.8.0
+
+### 🎉 New features
+
+> [!NOTE]
+> Peer dependencies `@floating-ui/dom` and `@floating-ui/react` introduced in this version
+
+- Extend the hiding of `DateRangeInput` action buttons to mobile if `withButton={false}`
+- Enhance `Popover` and floating-enhanced inputs to be modal-aware by default
+- Add `combobox` variant for `TimeRangePicker`
+- New `PopoverInline` to support text and/or icon as a popover trigger. [Details](https://designsystem.life.gov.sg/react/index.html?path=/docs/modules-popoverv2-popoverinline--docs)
+- Improve `PopoverTrigger` accessibility with keyboard support and automatic focus trapping
+- **[EXPERIMENTAL]** New `DateNavigator` component to facilitate date display and navigation. [Details](https://designsystem.life.gov.sg/react/index.html?path=/docs/modules-datenavigator--docs)
+- **[EXPERIMENTAL]** New `TimeTable` component. [Details](https://designsystem.life.gov.sg/react/index.html?path=/docs/modules-timetable--docs)
+- Add `stretch` prop for `UneditableSection` to take up full width
+- Add default logo for `Navbar` based on theme
+- Add default logo and disclaimer links for `Footer` based on theme
+- Improvements to aria markup in the following components:
+  * Tab
+  * SideNav
+  * ProgressIndicator
+  * BoxContainer, CalendarManager, FeedbackRating, NotificationBanner, OtpInput
+  * PopoverInline, FormLabel
+- Support aria labels for `HistogramSlider` and `SelectHistogram` thumb controls
+- Enhance dropdown focus behaviour in `InputSelect` and `MultiSelect`: if input is prefilled, on initial open, focus the first selected item in the dropdown
+
+### 🖌️ Style fixes
+
+- Fixed shrinking width bug in Chrome v129 for these components
+  - `NestedMultiSelect` and `NestedSelect`
+  - `RangeSelect`
+  - `InputGroup` and `PhoneNumberInput`
+  - `PredictiveTextInput`
+- Hide selected icon in `InputSelect` list item if a custom `renderListItem` is specified
+- Center `InputSelect` and `MultiSelect` dropdown in mobile when it is too close to the screen edge
+- Fix extra bottom spacing on `Alert` with icon when content is single-line
+- Fix text color for disabled `RangeSelect` and other dropdown-based form inputs
+
+---
+
 ## v2.8.0-canary.5
 
 ### 🎉 New features

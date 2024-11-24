@@ -24,7 +24,7 @@ Template. Keep at top
 
 ### 🎉 New features
 
-- New `LocalNavMenu` and `LocalNavDropdown` components
+- New `LocalNavMenu` and `LocalNavDropdown` components. [Details](https://designsystem.life.gov.sg/react/index.html?path=/docs/modules-localnav--docs)
 
 ---
 

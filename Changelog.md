@@ -20,6 +20,14 @@ Template. Keep at top
 
 -->
 
+## v2.9.0-canary.1
+
+### 🎉 New features
+
+- New `LocalNavMenu` and `LocalNavDropdown` components
+
+---
+
 ## v2.8.0
 
 ### 🎉 New features

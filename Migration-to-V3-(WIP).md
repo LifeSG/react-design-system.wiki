@@ -1,12 +1,12 @@
 ## Migrating from V2
 
-First, upgrade to the V3 Design System
+### 1. Upgrade to the V3 Design System
 
 ```
 npm i @lifesg/react-design-system@latest
 ```
 
-Next, replace the css stylesheet
+### 2. Replace the css stylesheet
 
 ```diff
 - https://assets.life.gov.sg/react-design-system/v2/css/main.css
@@ -23,12 +23,28 @@ https://assets.life.gov.sg/react-design-system/v3/css/open-sans.css
 https://assets.life.gov.sg/react-design-system/v3/css/plus-jakarta-sans.css
 ```
 
+### 3. Run codemods to migrate code
+
 V3 offers a set of codemods written with JSCodeShift to ease migration to the new design tokens.
 
 To start the codemod helper, run the following command and follow the instructions on the command line:
 
 ```
 npx lifesg-react-design-system
+```
+
+### 4. Declare theme types
+
+If you access the theme object via the `useTheme` hook in a Typescript project, you can apply typings by adding a custom declaration file. Read more at the [Styled Components api docs](https://styled-components.com/docs/api#create-a-declarations-file).
+
+```
+import "styled-components";
+
+import { ThemeSpec } from "@lifesg/react-design-system/theme/types";
+
+declare module "styled-components" {
+    export interface DefaultTheme extends ThemeSpec {}
+}
 ```
 
 ## Summary of changes

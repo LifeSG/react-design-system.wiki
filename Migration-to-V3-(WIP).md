@@ -33,11 +33,12 @@ To start the codemod helper, run the following command and follow the instructio
 npx lifesg-react-design-system
 ```
 
-### 4. Declare theme types
+### 4. Declare theme types (recommended)
 
-If you access the theme object via the `useTheme` hook in a Typescript project, you can apply typings by adding a custom declaration file. Read more at the [Styled Components api docs](https://styled-components.com/docs/api#create-a-declarations-file).
+If you access the theme object via the `useTheme` hook in a Typescript project, you can type it by adding a custom declaration file. Read more at the [Styled Components api docs](https://styled-components.com/docs/api#create-a-declarations-file).
 
 ```
+// styled.d.ts
 import "styled-components";
 
 import { ThemeSpec } from "@lifesg/react-design-system/theme/types";

@@ -22,17 +22,30 @@ https://assets.life.gov.sg/react-design-system/v3/css/open-sans.css
 https://assets.life.gov.sg/react-design-system/v3/css/plus-jakarta-sans.css
 ```
 
-### 3. Run codemods to migrate code
+### 3. Run codemod to migrate imports
 
 V3 offers a set of codemods written with JSCodeShift to ease migration to the new design tokens.
 
-To start the codemod helper, run the following command and follow the instructions on the command line:
+To start the codemod helper, run the following command:
 
 ```
 npx lifesg-react-design-system
 ```
 
-### 4. Declare theme types (recommended)
+Press \<space\> to select `deprecate-v2-tokens` and press \<enter\> to proceed. Follow the remaining prompts on the command line.
+
+### 4. Use the new theme object
+
+```diff
+- import { V2_BaseTheme } from "@lifesg/react-design-system/v2_theme";
++ import { LifeSGTheme } from "@lifesg/react-design-system/theme";
+import { ThemeProvider } from "styled-components";
+
+- <ThemeProvider theme={V2_BaseTheme}>{children}</ThemeProvider>
++ <ThemeProvider theme={LifeSGTheme}>{children}</ThemeProvider>
+```
+
+### 5. Declare theme types (recommended)
 
 If you access the theme object via the `useTheme` hook in a Typescript project, you can type it by adding a custom declaration file. Read more at the [Styled Components api docs](https://styled-components.com/docs/api#create-a-declarations-file).
 

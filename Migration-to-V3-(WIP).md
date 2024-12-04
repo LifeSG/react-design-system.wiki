@@ -6,20 +6,19 @@
 npm i @lifesg/react-design-system@latest
 ```
 
-### 2. Replace the css stylesheet
+### 2. Add the V3 css stylesheet
 
 ```diff
-- https://assets.life.gov.sg/react-design-system/v2/css/main.css
 + https://assets.life.gov.sg/react-design-system/v3/css/main.css
 ```
 
 Depending on the theme that your product uses, load the corresponding font stylesheet
 
 ```
-// if using LifeSG or open sans font
+// if using default LifeSG theme, or Open Sans font
 https://assets.life.gov.sg/react-design-system/v3/css/open-sans.css
 
-// if using BookingSG or jakarta font
+// if using default BookingSG theme, or Jakarta Sans font
 https://assets.life.gov.sg/react-design-system/v3/css/plus-jakarta-sans.css
 ```
 

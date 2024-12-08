@@ -20,6 +20,24 @@ Template. Keep at top
 
 -->
 
+## v2.9.0-canary.2
+
+### 🎉 New features
+
+- Support JSX.Element in `FileUpload` error message
+
+### 🖌️ Style fixes
+
+- Set `LocalNavDropdown` title to semibold
+- Fix issue where using `Modal` together with `LocalNavDropdown` causes the background window to be scrollable
+
+### 🐞 Bug fixes
+
+- Fix custom z-index not being set on `Overlay`
+- Fix value not being updated when applying input transformation in `Textarea`
+
+---
+
 ## v2.9.0-canary.1
 
 ### 🎉 New features

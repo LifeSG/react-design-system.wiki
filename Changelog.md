@@ -24,10 +24,10 @@ Template. Keep at top
 
 ### 🎉 New features
 
-- Add `autoComplete` props to `PhoneNumberInput` and `UnitNumberInput`
+- Add `autoComplete` prop to `PhoneNumberInput` and `UnitNumberInput`
 - Disable autocomplete for `OtpInput`
-- Give more control over LocalNavDropdown custom render
-  - **[WARNING]** Removed default padding
+- Give more control over `LocalNavDropdown` custom render
+  - **[WARNING]** The default padding for the dropdown item has been removed
   - New stickied state
 
 ---

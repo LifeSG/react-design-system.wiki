@@ -20,6 +20,18 @@ Template. Keep at top
 
 -->
 
+## v2.9.0-canary.3
+
+### 🎉 New features
+
+- Add `autoComplete` props to `PhoneNumberInput` and `UnitNumberInput`
+- Disable autocomplete for `OtpInput`
+- Give more control over LocalNavDropdown custom render
+  - **[WARNING]** Removed default padding
+  - New stickied state
+
+---
+
 ## v2.9.0-canary.2
 
 ### 🎉 New features

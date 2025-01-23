@@ -20,6 +20,26 @@ Template. Keep at top
 
 -->
 
+## v2.9.0
+
+### 🎉 New features
+
+- New `LocalNavMenu` and `LocalNavDropdown` components. [Details](https://designsystem.life.gov.sg/react/index.html?path=/docs/modules-localnav--docs)
+- Support JSX.Element in `FileUpload` error message
+- Add `autoComplete` prop to `PhoneNumberInput` and `UnitNumberInput`
+- Disable autocomplete for `OtpInput`
+
+### 🖌️ Style fixes
+
+- Fix issue where using `Modal` together with `LocalNavDropdown` causes the background window to be scrollable
+
+### 🐞 Bug fixes
+
+- Fix custom z-index not being set on `Overlay`
+- Fix value not being updated when applying input transformation in `Textarea`
+
+---
+
 ## v2.9.0-canary.3
 
 ### 🎉 New features

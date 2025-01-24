@@ -29,10 +29,6 @@ Template. Keep at top
 - Add `autoComplete` prop to `PhoneNumberInput` and `UnitNumberInput`
 - Disable autocomplete for `OtpInput`
 
-### 🖌️ Style fixes
-
-- Fix issue where using `Modal` together with `LocalNavDropdown` causes the background window to be scrollable
-
 ### 🐞 Bug fixes
 
 - Fix custom z-index not being set on `Overlay`

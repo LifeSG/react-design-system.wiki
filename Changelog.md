@@ -20,6 +20,15 @@ Template. Keep at top
 
 -->
 
+## v3.0.0-alpha.2
+
+> [!CAUTION]
+> V3 is in early alpha and is not ready for production use
+
+- Migrate existing components to use the new V3 design tokens
+
+---
+
 ## v2.10.0-canary.1
 
 ### 🎉 New features
@@ -125,6 +134,17 @@ Template. Keep at top
 - Center `InputSelect` and `MultiSelect` dropdown in mobile when it is too close to the screen edge
 - Fix extra bottom spacing on `Alert` with icon when content is single-line
 - Fix text color for disabled `RangeSelect` and other dropdown-based form inputs
+
+---
+
+## v3.0.0-alpha.1
+
+> [!CAUTION]
+> V3 is in early alpha and is not ready for production use
+
+- Overhaul theming to use new standardised design tokens
+- Deprecate components based on the old V2 design tokens
+- New components based on the new V3 design tokens
 
 ---
 

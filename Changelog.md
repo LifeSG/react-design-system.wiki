@@ -26,6 +26,7 @@ Template. Keep at top
 > V3 is in early alpha and is not ready for production use
 
 - Migrate existing components to use the new V3 design tokens
+- Fixes for codemods
 
 ---
 
@@ -145,6 +146,7 @@ Template. Keep at top
 - Overhaul theming to use new standardised design tokens
 - Deprecate components based on the old V2 design tokens
 - New components based on the new V3 design tokens
+- Codemods to support migration
 
 ---
 

@@ -20,6 +20,19 @@ Template. Keep at top
 
 -->
 
+## v2.10.0-canary.2
+
+### 🎉 New features
+
+- `TimeTable` and `DateNavigator` design enhancements
+  - Add ability to select date from a calendar dropdown
+  - Add `showCurrentDateAsToday` prop to show current date as "Today"
+  - Add `showDateAsShortForm` prop to display day of week in short form
+  - **[BREAKING]** `onLeftArrowClick` and `onRightArrowClick` are now mandatory props
+  - **[BREAKING]** Replace `emptyContent` with `emptyContentMessage`
+
+---
+
 ## v3.0.0-alpha.2
 
 > [!CAUTION]

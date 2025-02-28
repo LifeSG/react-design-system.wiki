@@ -20,6 +20,18 @@ Template. Keep at top
 
 -->
 
+## v2.10.0-canary.3
+
+### 🎉 New features
+
+- Replace `LoadingSpinner` animation
+
+### 🐞 Bug fixes
+
+- Fix error on Node 22 when loading animations
+
+---
+
 ## v2.10.0-canary.2
 
 ### 🎉 New features

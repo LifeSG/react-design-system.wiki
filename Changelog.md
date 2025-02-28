@@ -28,7 +28,7 @@ Template. Keep at top
 
 ### 🐞 Bug fixes
 
-- Fix error on Node 22 when loading animations
+- Fix SSR errors on Node 22
 
 ---
 

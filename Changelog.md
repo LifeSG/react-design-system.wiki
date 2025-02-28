@@ -28,7 +28,7 @@ Template. Keep at top
 
 ### 🐞 Bug fixes
 
-- Fix SSR errors on Node 22
+- Fix SSR errors on Node 22 caused by lottie animation library
 
 ---
 

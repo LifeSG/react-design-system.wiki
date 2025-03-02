@@ -1,3 +1,63 @@
+## Migrating from V2
+
+
+### 1. Upgrade to the V3 Design System
+
+```
+npm i @lifesg/react-design-system@latest
+```
+
+### 2. Add the V3 css stylesheet
+
+```diff
++ https://assets.life.gov.sg/react-design-system/v3/css/main.css
+```
+
+Depending on the theme that your product uses, load the corresponding font stylesheet
+
+```
+// if using default LifeSG theme, or Open Sans font
+https://assets.life.gov.sg/react-design-system/v3/css/open-sans.css
+
+// if using default BookingSG theme, or Jakarta Sans font
+https://assets.life.gov.sg/react-design-system/v3/css/plus-jakarta-sans.css
+```
+
+### 3. Run codemod to migrate imports
+
+```
+npx lifesg-react-design-system
+```
+
+Press \<space\> to select `deprecate-v2-tokens` and press \<enter\> to proceed. Follow the remaining prompts on the command line.
+
+### 4. Use the new theme object
+
+```diff
+- import { V2_BaseTheme } from "@lifesg/react-design-system/v2_theme";
++ import { LifeSGTheme } from "@lifesg/react-design-system/theme";
+import { ThemeProvider } from "styled-components";
+
+- <ThemeProvider theme={V2_BaseTheme}>{children}</ThemeProvider>
++ <ThemeProvider theme={LifeSGTheme}>{children}</ThemeProvider>
+```
+
+### 5. Declare theme types (recommended)
+
+If you access the theme object via the `useTheme` hook in a Typescript project, you can type it by adding a custom declaration file. Read more at the [Styled Components api docs](https://styled-components.com/docs/api#create-a-declarations-file).
+
+```
+// styled.d.ts
+import "styled-components";
+
+import { ThemeSpec } from "@lifesg/react-design-system/theme/types";
+
+declare module "styled-components" {
+    export interface DefaultTheme extends ThemeSpec {}
+}
+```
+
+
 ## Outline
 
 - New design tokens

@@ -107,7 +107,7 @@ The design system offers the following types of tokens:
 
 `BaseTheme` has been renamed to `LifeSGTheme`
 
-```
+```diff
 - import { BaseTheme } from "@lifesg/react-design-system/theme";
 + import { LifeSGTheme } from "@lifesg/react-design-system/theme";
 import { ThemeProvider } from "styled-components";
@@ -117,6 +117,24 @@ import { ThemeProvider } from "styled-components";
 ```
 
 If you use a customised theme, it has to be updated to match `ThemeSpec`
+
+### Change to `ResourceScheme`
+
+`base` has been renamed to `lifesg`.
+
+**V2 usage**
+
+```
+<ErrorDisplay illustrationScheme="base" />
+<TimeTable illustrationScheme="base" />
+```
+
+**V3 usage**
+
+```
+<ErrorDisplay illustrationScheme="lifesg" />
+<TimeTable illustrationScheme="lifesg" />
+```
 
 ## Deprecated modules
 
@@ -164,7 +182,7 @@ export const ExampleComponent = styled.div`
 
 **Codemod**
 
-Run the codemod helper and select `migrate-color`
+Run the codemod helper and select `migrate-colour`
 
 ```
 npx lifesg-react-design-system
@@ -239,31 +257,130 @@ You can use the font tokens directly to specify text styling (font family, size,
 import { Font } from "@lifesg/react-design-system/theme";
 
 export const ExampleComponent = styled.div`
-  ${Font["body-baseline-semibold"]} // apply all font-related styles
-  
-  p {
-    font-weight: ${Font.Spec["weight-regular"]}; // only override 1 property
-  }
+  ${Font["body-baseline-semibold"]}
 `
 ```
 
 **Codemod**
 
-## MediaQuery deprecated
+Run the codemod command and select `migrate-text`
+
+## Variable fonts and `!important`
+
+To optimise font loading performance, we've switched to new assets that support variable weights and come in smaller character sets. It is now also easier to inherit font styles when using the typography components.
 
 **V2 usage**
 
+```
+import { TextStyleHelper } from "@lifesg/react-design-system/text";
+
+export const ExampleComponent = styled.div`
+  ${TextStyleHelper.getTextStyle("Body", "regular")}
+
+  strong {
+    ${TextStyleHelper.getTextStyle("Body", "semibold")}
+  }
+`
+```
+
 **V3 usage**
 
-**Automated migration**
+```
+import { Font } from "@lifesg/react-design-system/theme";
+
+export const ExampleComponent = styled.div`
+  ${Font["body-baseline-regular"]} // apply all font-related styles
+  
+  strong {
+    font-weight: ${Font.Spec["weight-semibold"]}; // only 1 property to override
+  }
+`
+```
+
+## `MediaQuery` deprecated
+
+**V2 usage**
 
 ```
-<codemod command>
+import { MediaQuery } from "@lifesg/react-design-system/media";
+
+const ExampleComponent = styled.div`
+    background-color: red;
+
+    ${MediaQuery.MinWidth.tablet} {
+        background-color: yellow;
+    }
+
+    ${MediaQuery.MaxWidth.tablet} {
+        background-color: purple;
+    }
+`;
 ```
 
-## Removed `!important` from font styles
+**V3 usage**
 
-(more info to be added)
+[Documentation](https://designsystem.life.gov.sg/react/v3/index.html?path=/docs/foundations-breakpoint-introduction--docs)
+
+```
+import { MediaQuery } from "@lifesg/react-design-system/theme";
+
+const ExampleComponent = styled.div`
+    background-color: red;
+
+    ${MediaQuery.MinWidth.lg} {
+        background-color: yellow;
+    }
+
+    ${MediaQuery.MaxWidth.lg} {
+        background-color: purple;
+    }
+`;
+```
+
+Generally, you can map `MediaQuery` usage as such:
+
+| V2         | V3 max   | V3 min   |
+|------------|----------|----------|
+| mobileS    | xxs      | xs       |
+| mobileM    | xs       | sm       |
+| mobileL    | sm       | md       |
+| tablet     | lg       | xl       |
+| desktopM   | xl       | xxl      |
+| desktopL   | xl       | xxl      |
+| desktop4k  | xl       | xxl      |
+
+**Codemod**
+
+Run the codemod helper and select `migrate-media-query`
+
+```
+npx lifesg-react-design-system
+```
+
+### `MediaWidths` deprecated
+
+**V2 usage**
+
+```
+import { MediaWidths } from "@lifesg/react-design-system/media";
+
+useMediaQuery({ maxWidth: MediaWidths.mobileL });
+```
+
+**V3 usage**
+
+[Documentation](https://designsystem.life.gov.sg/react/v3/index.html?path=/docs/foundations-breakpoint-introduction--docs)
+
+The viewport widths are now split into min/max values. Pick the correct one based on your desktop-first or mobile-first approach.
+
+```
+import { Breakpoint } from "@lifesg/react-design-system/theme";
+import { useTheme } from "styled-components";
+
+const theme = useTheme();
+useMediaQuery({ minWidth: Breakpoint["lg-min"]({ theme }) }); // mobile-first
+useMediaQuery({ maxWidth: Breakpoint["md-max"]({ theme }) }); // desktop-first
+```
 
 ## Migrating Layout
 

@@ -25,7 +25,7 @@ Template. Keep at top
 > [!CAUTION]
 > V3 is in early alpha
 
-- Migrate components to use the new V3 design tokens
+- All components migrated to the new V3 design tokens
 - Add PA theme
 
 ---

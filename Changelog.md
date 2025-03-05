@@ -20,6 +20,16 @@ Template. Keep at top
 
 -->
 
+## v3.0.0-alpha.3
+
+> [!CAUTION]
+> V3 is in early alpha
+
+- Migrate components to use the new V3 design tokens
+- Add PA theme
+
+---
+
 ## v2.10.0-canary.3
 
 ### 🎉 New features

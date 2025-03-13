@@ -24,7 +24,7 @@ Template. Keep at top
 
 ### 🎉 New features
 
-- Improve performance of large lists in select and nested select inputs
+- Improve performance of large lists in select and nested select inputs (`InputSelect`, `MultiSelect`, `NestedSelect`, `NestedMultiSelect`)
   - Apply virtualisation in dropdown menus
   - Optimise algorithms when processing large nested select lists
 

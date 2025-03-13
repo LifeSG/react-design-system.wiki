@@ -20,6 +20,24 @@ Template. Keep at top
 
 -->
 
+## v2.10.0-canary.4
+
+### 🎉 New features
+
+- Improve performance of large lists in select and nested select inputs
+  - Apply virtualisation in dropdown menus
+  - Optimise algorithms when processing large nested select lists
+
+### 🖌️ Style fixes
+
+- Fix dates of non-active months still showing when both `showActiveMonthDays` and `minDate` are set
+
+### 🐞 Bug fixes
+
+- Fix value not updated for `TimeRangePicker`
+
+---
+
 ## v3.0.0-alpha.3
 
 > [!CAUTION]

@@ -27,6 +27,7 @@ Template. Keep at top
 - Improve performance of large lists in select and nested select inputs (`InputSelect`, `MultiSelect`, `NestedSelect`, `NestedMultiSelect`)
   - Apply virtualisation in dropdown menus
   - Optimise algorithms when processing large nested select lists
+- Add `fullWidthIndicatorLine` prop to extend the indicator line to the full width of `Tab`
 
 ### 🖌️ Style fixes
 

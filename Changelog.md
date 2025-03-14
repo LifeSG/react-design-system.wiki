@@ -24,14 +24,14 @@ Template. Keep at top
 
 ### 🎉 New features
 
-- Improve performance of large lists in select and nested select inputs (`InputSelect`, `MultiSelect`, `NestedSelect`, `NestedMultiSelect`)
+- Improve performance of large lists in `InputSelect`, `MultiSelect`, `NestedSelect`, and `NestedMultiSelect`
   - Apply virtualisation in dropdown menus
   - Optimise algorithms when processing large nested select lists
 - Add `fullWidthIndicatorLine` prop to extend the indicator line to the full width of `Tab`
 
 ### 🖌️ Style fixes
 
-- Fix dates of non-active months still showing when both `showActiveMonthDays` and `minDate` are set
+- Fix dates of non-active months still showing when both `showActiveMonthDays` and `minDate` are set in `Calendar`
 
 ### 🐞 Bug fixes
 

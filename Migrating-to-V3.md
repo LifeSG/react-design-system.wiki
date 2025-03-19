@@ -1,27 +1,27 @@
-## What's new in V3?
+# What's new in V3?
 
 In V3, we have a new design token system, improved font handling, expanded theming capabilities, and more! Core components based on the old design tokens from V3 have been deprecated and will be removed in a future version.
 
 [More info](https://designsystem.life.gov.sg/react/v3/index.html?path=/docs/foundations-introduction--docs)
 
-## Migrating from V2
+# Migrating from V2
 
 If your project uses V2, follow these steps to install V3.
 
-### 1. Upgrade to the V3 Design System
+**1. Upgrade to the V3 Design System**
 
 ```
 npm i @lifesg/react-design-system@latest
 ```
 
-### 2. Add the V3 css stylesheet
+**2. Add the V3 css stylesheet**
 
 ```diff
 - https://assets.life.gov.sg/react-design-system/v2/css/main.css
 + https://assets.life.gov.sg/react-design-system/v3/css/main.css
 ```
 
-### 3. Load the corresponding font stylesheet
+**3. Load the corresponding font stylesheet**
 
 If using default LifeSG theme, or Open Sans font
 
@@ -34,7 +34,7 @@ If using default BookingSG theme, or Jakarta Sans font
 + https://assets.life.gov.sg/react-design-system/v3/css/plus-jakarta-sans.css
 ```
 
-### 4. Run codemod to migrate imports
+**4. Run codemod to migrate imports**
 
 ```
 npx lifesg-react-design-system
@@ -42,7 +42,7 @@ npx lifesg-react-design-system
 
 Press \<space\> to select `deprecate-v2-tokens` and press \<enter\> to proceed. Follow the remaining prompts on the command line.
 
-### 5. Use the new theme object
+**5. Use the new theme object**
 
 ```diff
 - import { V2_BaseTheme } from "@lifesg/react-design-system/v2_theme";
@@ -53,7 +53,7 @@ import { ThemeProvider } from "styled-components";
 + <ThemeProvider theme={LifeSGTheme}>{children}</ThemeProvider>
 ```
 
-### 6. Declare theme types (optional, recommended)
+**6. Declare theme types (optional, recommended)**
 
 If you access the theme object via the `useTheme` hook in a Typescript project, you can type it by adding a custom declaration file. Read more at the [Styled Components api docs](https://styled-components.com/docs/api#create-a-declarations-file).
 
@@ -78,7 +78,7 @@ declare module "styled-components" {
 }
 ```
 
-## Summary of changes
+# Summary of changes
 
 * [Theme changes](#theme-changes)
 * [`ErrorDisplay` `illustrationScheme`](#errordisplay-illustrationscheme)
@@ -92,6 +92,8 @@ declare module "styled-components" {
 * [`Layout` breakpoints updated](#layout-breakpoints-updated)
 * [Grid columns updated](#grid-columns-updated)
 * [`Layout.ColDiv` columns updated](#layoutcoldiv-columns-updated)
+
+# Changes
 
 ## Theme changes
 

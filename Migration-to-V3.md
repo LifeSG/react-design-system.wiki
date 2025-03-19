@@ -81,17 +81,17 @@ declare module "styled-components" {
 ## Summary of changes
 
 * [Theme changes](#theme-changes)
-* [ErrorDisplay `illustrationScheme`](#errordisplay-illustrationscheme)
+* [`ErrorDisplay` `illustrationScheme`](#errordisplay-illustrationscheme)
 * [Deprecated V2 modules](#deprecated-v2-modules)
-* [Color overhauled](#color-overhauled)
-* [Text and TextList overhauled](#text-and-textlist-overhauled)
-* [TextStyleHelper deprecated](#textstylehelper-deprecated)
+* [`Color` overhauled](#color-overhauled)
+* [`Text` and `TextList` overhauled](#text-and-textlist-overhauled)
+* [`TextStyleHelper` deprecated](#textstylehelper-deprecated)
 * [Variable fonts and `!important`](#variable-fonts-and-important)
-* [MediaQuery overhauled](#mediaquery-overhauled)
-* [MediaWidths overhauled](#mediawidths-overhauled)
-* [Layout breakpoints updated](#layout-breakpoints-updated)
+* [`MediaQuery` overhauled](#mediaquery-overhauled)
+* [`MediaWidths` overhauled](#mediawidths-overhauled)
+* [`Layout` breakpoints updated](#layout-breakpoints-updated)
 * [Grid columns updated](#grid-columns-updated)
-* [Layout.ColDiv columns updated](#layoutcoldiv-columns-updated)
+* [`Layout.ColDiv` columns updated](#layoutcoldiv-columns-updated)
 
 ## Theme changes
 

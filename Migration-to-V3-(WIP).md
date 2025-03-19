@@ -1,4 +1,12 @@
+## What's new in V3?
+
+In V3, we have a new design token system, improved font handling, expanded theming capabilities, and more! Core components based on the old design tokens from V3 have been deprecated and will be removed in a future version.
+
+[More info](https://designsystem.life.gov.sg/react/v3/index.html?path=/docs/foundations-introduction--docs)
+
 ## Migrating from V2
+
+If your project uses V2, follow these steps to install V3.
 
 ### 1. Upgrade to the V3 Design System
 
@@ -9,24 +17,24 @@ npm i @lifesg/react-design-system@latest
 ### 2. Add the V3 css stylesheet
 
 ```diff
+- https://assets.life.gov.sg/react-design-system/v2/css/main.css
 + https://assets.life.gov.sg/react-design-system/v3/css/main.css
 ```
 
-Depending on the theme that your product uses, load the corresponding font stylesheet
+### 3. Load the corresponding font stylesheet
 
-```
-// if using default LifeSG theme, or Open Sans font
-https://assets.life.gov.sg/react-design-system/v3/css/open-sans.css
+If using default LifeSG theme, or Open Sans font
 
-// if using default BookingSG theme, or Jakarta Sans font
-https://assets.life.gov.sg/react-design-system/v3/css/plus-jakarta-sans.css
+```diff
++ https://assets.life.gov.sg/react-design-system/v3/css/open-sans.css
 ```
 
-### 3. Run codemod to migrate imports
+If using default BookingSG theme, or Jakarta Sans font
+```diff
++ https://assets.life.gov.sg/react-design-system/v3/css/plus-jakarta-sans.css
+```
 
-V3 offers a set of codemods written with JSCodeShift to ease migration to the new design tokens.
-
-To start the codemod helper, run the following command:
+### 4. Run codemod to migrate imports
 
 ```
 npx lifesg-react-design-system
@@ -34,7 +42,7 @@ npx lifesg-react-design-system
 
 Press \<space\> to select `deprecate-v2-tokens` and press \<enter\> to proceed. Follow the remaining prompts on the command line.
 
-### 4. Use the new theme object
+### 5. Use the new theme object
 
 ```diff
 - import { V2_BaseTheme } from "@lifesg/react-design-system/v2_theme";
@@ -45,77 +53,92 @@ import { ThemeProvider } from "styled-components";
 + <ThemeProvider theme={LifeSGTheme}>{children}</ThemeProvider>
 ```
 
-### 5. Declare theme types (recommended)
+### 6. Declare theme types (optional, recommended)
 
 If you access the theme object via the `useTheme` hook in a Typescript project, you can type it by adding a custom declaration file. Read more at the [Styled Components api docs](https://styled-components.com/docs/api#create-a-declarations-file).
 
-```
+```ts
 // styled.d.ts
 import "styled-components";
 
 import { ThemeSpec } from "@lifesg/react-design-system/theme/types";
 
 declare module "styled-components" {
-    export interface DefaultTheme extends ThemeSpec {}
+  export interface DefaultTheme extends ThemeSpec {
+    maxColumns?: {
+      xxs: 8;
+      xs: 8;
+      sm: 8;
+      md: 8;
+      lg: 12;
+      xl: 12;
+      xxl: 12;
+    };
+  }
 }
 ```
 
 ## Summary of changes
 
-* [Migrate deprecated imports](#migrate-deprecated-imports)
-* [`Color` has been deprecated](#color-has-been-deprecated)
-* [`TextStyleHelper` has been deprecated](#textstylehelper-has-been-deprecated)
-* [`Text` has been deprecated](#text-has-been-deprecated)
-* [Removed `!important` from font styles](#removed-important-from-font-styles)
-* [`MediaWidths` has been deprecated](#mediawidths-has-been-deprecated)
-* [`MediaQuery` has been deprecated](#mediaquery-has-been-deprecated)
-* [Change to `ResourceScheme`](#change-to-resourcescheme)
+* [Theme changes](#theme-changes)
+* [ErrorDisplay `illustrationScheme`](#errordisplay-illustrationscheme)
+* [Deprecated V2 modules](#deprecated-v2-modules)
+* [Color overhauled](#color-overhauled)
+* [Text and TextList overhauled](#text-and-textlist-overhauled)
+* [TextStyleHelper deprecated](#textstylehelper-deprecated)
+* [Variable fonts and `!important`](#variable-fonts-and-important)
+* [MediaQuery overhauled](#mediaquery-overhauled)
+* [MediaWidths overhauled](#mediawidths-overhauled)
+* [Layout breakpoints updated](#layout-breakpoints-updated)
+* [Grid columns updated](#grid-columns-updated)
+* [Layout.ColDiv columns updated](#layoutcoldiv-columns-updated)
 
-## Changes
+## Theme changes
 
-### Migrate deprecated imports
+[Documentation](https://designsystem.life.gov.sg/react/v3/index.html?path=/docs/foundations-themes-introduction--docs)
 
-The old design tokens have been deprecated and renamed to make way for the new tokens. They will be removed in a future version. However, you may continue to use them in V3 until your project is ready to switch over.
+### `BaseTheme` has been renamed to `LifeSGTheme`
 
-Affected components:
-- Color
-- DesignToken
-- Layout
-- MediaQuery
-- Text
+```diff
+- import { BaseTheme } from "@lifesg/react-design-system/theme";
++ import { LifeSGTheme } from "@lifesg/react-design-system/theme";
+import { ThemeProvider } from "styled-components";
 
-To migrate, run the codemod helper and select `deprecate-v2-tokens`
-
+- <ThemeProvider theme={BaseTheme}>{children}</ThemeProvider>
++ <ThemeProvider theme={LifeSGTheme}>{children}</ThemeProvider>
 ```
-npx lifesg-react-design-system
-```
+
+### New theme definition
+
+If you use a customised theme, it has to be updated to match [`ThemeSpec`](https://github.com/LifeSG/react-design-system/blob/pre-release/v3/src/theme/types.ts#L75)
+
+## ErrorDisplay `illustrationScheme`
+
+`base` has been renamed to `lifesg`.
 
 **V2 usage**
 
 ```
-import { Color } from "@lifesg/react-design-system/color";
+<ErrorDisplay illustrationScheme="base" />
 ```
 
 **V3 usage**
 
 ```
-import { V2_Color } from "@lifesg/react-design-system/v2_color";
+<ErrorDisplay illustrationScheme="lifesg" />
 ```
 
-### New design tokens
+## Deprecated V2 modules
 
-The design system offers the following types of tokens:
-- Colour
-- Typography
-- Breakpoint
-- Spacing
-- Motion
-- Border
-- Border radius
+- Color → V2_Color
+- DesignToken → V2_DesignToken
+- Layout → V2_Layout
+- MediaQuery → V2_MediaQuery
+- MediaWidths → V2_MediaWidths
+- Text → V2_Text
+- TextList → V2_TextList
 
-Read up more on the usage of the new design tokens in [the documentation](https://dev.designsystem.lifesg.io/react/v3/index.html?path=/docs/foundations-introduction--docs).
-
-### `Color` has been deprecated
+## `Color` overhauled
 
 **V2 usage**
 
@@ -124,18 +147,20 @@ import { Color } from "@lifesg/react-design-system/color";
 
 export const ExampleComponent = styled.div`
   color: ${Color.Neutral[3]};
-  box-shadow: 0px 0px 1px 1px ${Color.Neutral[5]};
+  :hover {
+    color: ${Color.Neutral[2]};
+  }
+
+  border-color: ${Color.Neutral[5]};
 `
 ```
 
 **V3 usage**
 
-[Documentation](https://dev.designsystem.lifesg.io/react/v3/index.html?path=/docs/foundations-colours-introduction--docs)
-
-Where possible, switch to the semantic tokens. The primitive tokens can be used for cases where no suitable semantic tokens are available.
+[Documentation](https://designsystem.life.gov.sg/react/v3/index.html?path=/docs/foundations-colours-introduction--docs)
 
 ```
-import { Colour } from "@lifesg/react-design-system/theme";
+import { Border, Colour } from "@lifesg/react-design-system/theme";
 
 export const ExampleComponent = styled.div`
   color: ${Color["text"]};
@@ -143,17 +168,85 @@ export const ExampleComponent = styled.div`
     color: ${Colour["text-hover"]};
   }
 
-  background-color: ${Color.Primitive["brand-80"]};
+  border-color: ${Colour["border"]};
 `
 ```
 
-> [!TIP]  
-> A basic codemod is available to migrate V2 tokens to V3 primitive tokens. To migrate, run the codemod helper and select `deprecate-v2-tokens`:
-> ```
-> npx lifesg-react-design-system
-> ```
+**Codemod**
 
-### `TextStyleHelper` has been deprecated
+A codemod is available to replace the old colours with the V3 primitive colour tokens. However, you are recommended to switch to the semantic tokens where possible.
+
+Run the codemod helper and select `migrate-colour`:
+
+```
+npx lifesg-react-design-system
+```
+
+## `Text` and `TextList` overhauled
+
+**V2 usage**
+
+```
+import { Text } from "@lifesg/react-design-system/text";
+import { TextList } from "@lifesg/react-design-system/text-list";
+
+<Text.H1>Hello world</Text.H1>
+<Text.Body>Hello world</Text.Body>
+<Text.Hyperlink.Default>Hello world</Text.Hyperlink.Default>
+
+<TextList.Ul size="BodySmall">
+  <li>Lorem ipsum</li>
+</TextList.Ul>
+```
+
+**V3 usage**
+
+[Documentation](https://designsystem.life.gov.sg/react/v3/index.html?path=/docs/core-typography--docs)
+
+Headers are no longer bolded by default. The `weight` prop must be explicitly set.
+
+```
+import { Typography } from "@lifesg/react-design-system/theme";
+import { TextList } from "@lifesg/react-design-system/text-list";
+
+<Typography.HeaderXXL weight="bold">Hello world</Typography.HeaderXXL>
+<Typography.BodyBL>Hello world</Typography.BodyBL>
+<Typography.LinkBL>Hello world</Text.LinkBL>
+
+<TextList.Ul size="body-md">
+  <li>Lorem ipsum</li>
+</TextList.Ul>
+```
+
+As a general rule of thumb, V2 can be mapped to V3 as follows:
+| V2        | V3        | `weight` |
+| --------- | --------- | -------- |
+| D1        | HeaderXXL | bold     |
+| D2        | HeaderXL  | bold     |
+| D3        | HeaderMD  | bold     |
+| D4        | HeaderSM  | bold     |
+| DBody     | HeaderSM  | light    |
+| H1        | HeaderLG  | bold     |
+| H2        | HeaderMD  | bold     |
+| H3        | HeaderSM  | bold     |
+| H4        | HeaderXS  | bold     |
+| H5        | BodyMD    | bold     |
+| H6        | BodySM    | bold     |
+| Body      | BodyBL    | regular  |
+| BodySmall | BodyMD    | regular  |
+| XSmall    | BodyXS    | regular  |
+
+**Codemod**
+
+A codemod is available to migrate to the equivalent V3 component. However, you still need to set the correct font weight.
+
+Run the codemod command and select `migrate-text`
+
+```
+npx lifesg-react-design-system
+```
+
+## `TextStyleHelper` deprecated
 
 **V2 usage**
 
@@ -167,79 +260,113 @@ export const ExampleComponent = styled.div`
 
 **V3 usage**
 
-[Documentation](https://dev.designsystem.lifesg.io/react/v3/index.html?path=/docs/foundations-typography-introduction--docs)
+[Documentation](https://designsystem.life.gov.sg/react/v3/index.html?path=/docs/foundations-typography-introduction--docs)
 
-You can use the font tokens  directly to specify text styling (font family, size, weight, line-height and letter-spacing) or specific overrides.
+You can use the font tokens directly to specify text styling (font family, size, weight, line-height and letter-spacing).
 
 ```
-import { Font, FontSpec } from "@lifesg/react-design-system/theme";
+import { Font } from "@lifesg/react-design-system/theme";
 
 export const ExampleComponent = styled.div`
-  ${Font["body-baseline-semibold"]} // apply all font-related styles
-  font-weight: ${FontSpec["weight-regular"]}; // only override 1 property e.g. when inheriting
+  ${Font["body-baseline-semibold"]}
 `
 ```
 
-### `Text` has been deprecated
+## Variable fonts and `!important`
+
+To optimise font loading performance, we've switched to new assets that support variable weights. It is now also easier to inherit font styles when using the typography components.
 
 **V2 usage**
 
 ```
-import { Text } from "@lifesg/react-design-system/text";
+import { TextStyleHelper } from "@lifesg/react-design-system/text";
 
-<Text.H1 weight="semibold">Hello world</Text.H1>
-<Text.Body>Hello world</Text.Body>
-<Text.Hyperlink.Default>Hello world</Text.Hyperlink.Default>
+export const ExampleComponent = styled.div`
+  ${TextStyleHelper.getTextStyle("Body", "regular")}
+
+  strong {
+    ${TextStyleHelper.getTextStyle("Body", "semibold")}
+  }
+`
 ```
 
 **V3 usage**
 
-[Documentation](https://dev.designsystem.lifesg.io/react/v3/index.html?path=/docs/core-typography--docs)
-
-Use the `Typography` component with the equivalent font size and weight.
-
 ```
-import { Typography } from "@lifesg/react-design-system/theme";
+import { Font } from "@lifesg/react-design-system/theme";
 
-<Typography.HeaderXXL weight="semibold">Hello world</Typography.HeaderXXL>
-<Typography.BodyBL>Hello world</Typography.BodyBL>
-<Typography.LinkBL>Hello world</Text.LinkBL>
-```
-
-As a general rule of thumb, V2 can be mapped to V3 as follows:
-| V2         | V3                   | `weight` |
-|------------|----------------------|----------|
-| Text.D1    | Typography.HeaderXXL | bold     |
-| Text.D2    | Typography.HeaderXL  | bold     |
-| Text.D3    | Typography.HeaderMD  | bold     |
-| Text.D4    | Typography.HeaderSM  | bold     |
-| Text.DBody | Typography.HeaderSM  | light    |
-| Text.H1    | Typography.HeaderLG  | bold     |
-| Text.H2    | Typography.HeaderMD  | bold     |
-| Text.H3    | Typography.HeaderSM  | bold     |
-| Text.H4    | Typography.HeaderXS  | bold     |
-| Text.H5    | Typography.BodyMD    | bold     |
-| Text.H6    | Typography.BodySM    | bold     |
-
-For accessibility, you should override the rendered HTML element by specifying the `as` prop. The actual element to use depends on your page structure. For more information on building accessible headers, refer to [this article](https://www.a11yproject.com/posts/how-to-accessible-heading-structure/).
-
-For example, to render `HeaderXXL` as a div instead of h1, you can do this:
-
-```
-<Typography.HeaderXXL as="div">Hello world<Typography.HeaderXXL>
+export const ExampleComponent = styled.div`
+  ${Font["body-baseline-regular"]} // apply all font-related styles
+  
+  strong {
+    font-weight: ${Font.Spec["weight-semibold"]}; // only 1 property to override
+  }
+`
 ```
 
-> [!TIP]  
-> A basic codemod is available to migrate V2 Text to V3 Typography. To migrate, run the codemod helper and select `migrate-text`:
-> ```
-> npx lifesg-react-design-system
-> ```
+## `MediaQuery` overhauled
 
-### Removed `!important` from font styles
+**V2 usage**
 
-This makes inheritance easier when using the typography tokens or components. Do make sure that your existing page design remains unaffected.
+```
+import { MediaQuery } from "@lifesg/react-design-system/media";
 
-### `MediaWidths` has been deprecated
+const ExampleComponent = styled.div`
+  background-color: red;
+
+  ${MediaQuery.MinWidth.tablet} {
+    background-color: yellow;
+  }
+
+  ${MediaQuery.MaxWidth.tablet} {
+    background-color: purple;
+  }
+`;
+```
+
+**V3 usage**
+
+[Documentation](https://designsystem.life.gov.sg/react/v3/index.html?path=/docs/foundations-breakpoint-introduction--docs)
+
+```
+import { MediaQuery } from "@lifesg/react-design-system/theme";
+
+const ExampleComponent = styled.div`
+  background-color: red;
+
+  ${MediaQuery.MinWidth.lg} {
+    background-color: yellow;
+  }
+
+  ${MediaQuery.MaxWidth.lg} {
+    background-color: purple;
+  }
+`;
+```
+
+Generally, you can map `MediaQuery` usage as such:
+
+| V2         | V3 max   | V3 min   |
+|------------|----------|----------|
+| mobileS    | xxs      | xs       |
+| mobileM    | xs       | sm       |
+| mobileL    | sm       | md       |
+| tablet     | lg       | xl       |
+| desktopM   | xl       | xxl      |
+| desktopL   | xl       | xxl      |
+| desktop4k  | xl       | xxl      |
+
+**Codemod**
+
+A codemod is available to migrate to the equivalent V3 token.
+
+Run the codemod helper and select `migrate-media-query`
+
+```
+npx lifesg-react-design-system
+```
+
+## `MediaWidths` overhauled
 
 **V2 usage**
 
@@ -251,94 +378,53 @@ useMediaQuery({ maxWidth: MediaWidths.mobileL });
 
 **V3 usage**
 
-[Documentation](https://dev.designsystem.lifesg.io/react/v3/index.html?path=/docs/foundations-breakpoint-introduction--docs)
+[Documentation](https://designsystem.life.gov.sg/react/v3/index.html?path=/docs/foundations-breakpoint-introduction--docs)
 
 The viewport widths are now split into min/max values. Pick the correct one based on your desktop-first or mobile-first approach.
 
 ```
 import { Breakpoint } from "@lifesg/react-design-system/theme";
+import { useTheme } from "styled-components";
 
-useMediaQuery({ minWidth: Breakpoint["lg-min"] }); // mobile-first
-useMediaQuery({ maxWidth: Breakpoint["md-max"] }); // desktop-first
+const theme = useTheme();
+useMediaQuery({ minWidth: Breakpoint["lg-min"]({ theme }) }); // mobile-first
+useMediaQuery({ maxWidth: Breakpoint["md-max"]({ theme }) }); // desktop-first
 ```
 
-### `MediaQuery` has been deprecated
+## `Layout` breakpoints updated
+
+The `V2_Layout` components still reference the old breakpoints. When you are ready to switch to V3, simply update the imports.
+
+```diff
+- import { V2_Layout } from "@lifesg/react-design-system/v2_layout";
+- <V2_Layout.Content />
+
++ import { Layout } from "@lifesg/react-design-system/layout";
++ <Layout.Content />
+```
+
+**Codemod**
+
+Run the codemod helper and select `migrate-layout`
+
+```
+npx lifesg-react-design-system
+```
+
+## Grid columns updated
+
+The default grid column number has changed.
+
+| V2      | V2 columns | V3     | V3 columns |
+| ------- | ---------- | ------ | ---------- |
+| mobile  | 4          | xxs-sm | 8          |
+| tablet  | 8          | md-lg  | 8          |
+| desktop | 12         | xl-xxl | 12         |
+
+## `Layout.ColDiv` columns updated
 
 **V2 usage**
 
-**V3 usage**
-
-[Documentation](https://dev.designsystem.lifesg.io/react/v3/index.html?path=/docs/foundations-breakpoint-introduction--docs)
-
-```
-import { MediaQuery } from "@lifesg/react-design-system/theme";
-
-const ExampleComponent = styled.div`
-    background-color: red;
-
-    ${MediaQuery.MinWidth.xs} {
-        background-color: yellow;
-    }
-
-    ${MediaQuery.MaxWidth.xs} {
-        background-color: purple;
-    }
-`;
-```
-
-Generally, you can map `MediaQuery` usage as such:
-
-| V2         | V3 Max   | V3 Min   |
-|------------|----------|----------|
-| mobileS    | xxs      | xs       |
-| mobileM    | xs       | sm       |
-| mobileL    | sm       | md       |
-| tablet     | lg       | xl       |
-| desktopM   | xl       | xxl      |
-| desktopL   | xl       | xxl      |
-| desktop4k  | xl       | xxl      |
-
-### Change to `ResourceScheme`
-
-`base` has been renamed to `lifesg`.
-
-**V2 usage**
-
-```
-<ErrorDisplay illustrationScheme="base" />
-<TimeTable illustrationScheme="base" />
-```
-
-**V3 usage**
-
-```
-<ErrorDisplay illustrationScheme="lifesg" />
-<TimeTable illustrationScheme="lifesg" />
-```
-
-## Usage of New Design Components
-
-### Layout Component
-
-- Updated Features: The revised Layout component replaces the deprecated version, integrating new Breakpoint and MediaQuery tokens along with enhanced theming capabilities.
-- Component Integration:
-  -- Container, Section, and Content: 
-   ---Utilize updated MediaQuery breakpoint values for layouts such as flex, flex-column, and grid.
-   ---Col-Div: Adopts the new MediaQuery theming for column and breakpoint values, adding margin and gutter specifications from the intended theme. It must be used within the Content component set to a grid type.
-- Props to specify the span will be updated with the new Breakpoint token use.
-
-New props usage mapping for reference:
-
-| V2 Prop      | V3 Prop |
-|---------------|----------|
-| desktopCols   | xlCols   |
-| tabletCols    | lgCols   |
-| mobileCols    | smCols   |
-
-
-### V2 `Layout` has been deprecated
-
-**V2 usage**
 ```
 import { Layout } from "@lifesg/react-design-system/layout";
 
@@ -346,52 +432,29 @@ import { Layout } from "@lifesg/react-design-system/layout";
     mobileCols={[1, 5]}
     tabletCols={[6, 9]}
     desktopCols={[7, 12]}
-    style={{
-        background: "#FDDDD7",
-        textAlign: "center",
-        padding: "0.5rem 0",
-    }}
 >
-    One
+  Lorem ipsum
 </Layout.ColDiv>
-
 ```
 
 **V3 usage**
 
-Use the V3 `Layout` component with its updated and equivalent new specifications.
 ```
+import { Layout } from "@lifesg/react-design-system/layout";
+
 <Layout.ColDiv
     smCols={[1, 5]}
     lgCols={[6, 9]}
     xlCols={[7, 12]}
-    style={{
-        background: "#FDDDD7",
-        textAlign: "center",
-        padding: "0.5rem 0",
-    }}
 >
-    <Typography.BodySmall>One</Typography.BodySmall>
+  Lorem ipsum
 </Layout.ColDiv>
 ```
-**Custom column specification**
 
-In version 3, consumers can customize column spans across various breakpoints in their applications by utilizing Declaration Merging. This feature enhances flexibility while ensuring robust typing security.
+**Codemod**
 
-In their `styled.d.ts` file they can declare it as such:
+Run the codemod helper and select `migrate-layout`
 
 ```
-declare module "styled-components" {
-    export interface DefaultTheme extends ThemeSpec {
-        maxColumns?: {
-            xxs: 8;
-            xs: 8;
-            sm: 8;
-            md: 8;
-            lg: 12;
-            xl: 12;
-            xxl: 12;
-        };
-    }
-}
+npx lifesg-react-design-system
 ```

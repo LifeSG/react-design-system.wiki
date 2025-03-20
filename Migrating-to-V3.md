@@ -36,8 +36,10 @@ If using default BookingSG theme, or Jakarta Sans font
 
 **4. Run codemod to migrate imports**
 
-```
-npx lifesg-react-design-system
+```console
+$ npx lifesg-react-design-system
+Select codemods to run:
+❯◉ deprecate-v2-tokens
 ```
 
 Press \<space\> to select `deprecate-v2-tokens` and press \<enter\> to proceed. Follow the remaining prompts on the command line.
@@ -80,57 +82,26 @@ declare module "styled-components" {
 
 # Summary of changes
 
-* [Theme changes](#theme-changes)
-* [`ErrorDisplay` `illustrationScheme`](#errordisplay-illustrationscheme)
+**General**
 * [Deprecated V2 modules](#deprecated-v2-modules)
-* [`Color` overhauled](#color-overhauled)
-* [`Text` overhauled](#text-and-textlist-overhauled)
-* [`TextList` font size](#textlist-font-size)
-* [`Markup` font size](#markup-font-size)
-* [`TextStyleHelper` deprecated](#textstylehelper-deprecated)
 * [Variable fonts and `!important`](#variable-fonts-and-important)
-* [`MediaQuery` overhauled](#mediaquery-overhauled)
-* [`MediaWidths` overhauled](#mediawidths-overhauled)
-* [`Layout` breakpoints updated](#layout-breakpoints-updated)
-* [Grid columns updated](#grid-columns-updated)
-* [`Layout.ColDiv` columns updated](#layoutcoldiv-columns-updated)
+
+**Modules**
+* [Color](#color)
+* [ErrorDisplay](#errordisplay)
+* [Footer](#footer)
+* [Layout](#layout)
+* [Markup](#markup)
+* [MediaQuery](#mediaquery)
+* [MediaWidths](#mediawidths)
+* [Navbar](#navbar)
+* [NotificationBanner](#notificationbanner)
+* [Text](#text)
+* [TextList](#textlist)
+* [TextStyleHelper](#textstylehelper)
+* [Theme](#theme)
 
 # Changes
-
-## Theme changes
-
-[Documentation](https://designsystem.life.gov.sg/react/v3/index.html?path=/docs/foundations-themes-introduction--docs)
-
-### `BaseTheme` has been renamed to `LifeSGTheme`
-
-```diff
-- import { BaseTheme } from "@lifesg/react-design-system/theme";
-+ import { LifeSGTheme } from "@lifesg/react-design-system/theme";
-import { ThemeProvider } from "styled-components";
-
-- <ThemeProvider theme={BaseTheme}>{children}</ThemeProvider>
-+ <ThemeProvider theme={LifeSGTheme}>{children}</ThemeProvider>
-```
-
-### New theme definition
-
-If you use a customised theme, it has to be updated to match [`ThemeSpec`](https://github.com/LifeSG/react-design-system/blob/pre-release/v3/src/theme/types.ts#L75)
-
-## ErrorDisplay `illustrationScheme`
-
-`base` has been renamed to `lifesg`.
-
-**V2 usage**
-
-```
-<ErrorDisplay illustrationScheme="base" />
-```
-
-**V3 usage**
-
-```
-<ErrorDisplay illustrationScheme="lifesg" />
-```
 
 ## Deprecated V2 modules
 
@@ -141,148 +112,6 @@ If you use a customised theme, it has to be updated to match [`ThemeSpec`](https
 - MediaWidths → V2_MediaWidths
 - Text → V2_Text
 - TextList → V2_TextList
-
-## `Color` overhauled
-
-**V2 usage**
-
-```
-import { Color } from "@lifesg/react-design-system/color";
-
-export const ExampleComponent = styled.div`
-  color: ${Color.Neutral[3]};
-  :hover {
-    color: ${Color.Neutral[2]};
-  }
-
-  border-color: ${Color.Neutral[5]};
-`
-```
-
-**V3 usage**
-
-[Documentation](https://designsystem.life.gov.sg/react/v3/index.html?path=/docs/foundations-colours-introduction--docs)
-
-```
-import { Border, Colour } from "@lifesg/react-design-system/theme";
-
-export const ExampleComponent = styled.div`
-  color: ${Color["text"]};
-  :hover {
-    color: ${Colour["text-hover"]};
-  }
-
-  border-color: ${Colour["border"]};
-`
-```
-
-**Codemod**
-
-A codemod is available to replace the old colours with the V3 primitive colour tokens. However, you are recommended to switch to the semantic tokens where possible.
-
-Run the codemod helper and select `migrate-colour`:
-
-```
-npx lifesg-react-design-system
-```
-
-## `Text` overhauled
-
-**V2 usage**
-
-```
-import { Text } from "@lifesg/react-design-system/text";
-
-<Text.H1>Hello world</Text.H1>
-<Text.Body>Hello world</Text.Body>
-<Text.Hyperlink.Default>Hello world</Text.Hyperlink.Default>
-```
-
-**V3 usage**
-
-[Documentation](https://designsystem.life.gov.sg/react/v3/index.html?path=/docs/core-typography--docs)
-
-Headings are no longer bolded by default. The `weight` prop must be explicitly set.
-
-```
-import { Typography } from "@lifesg/react-design-system/theme";
-
-<Typography.HeadingXXL weight="bold">Hello world</Typography.HeadingXXL>
-<Typography.BodyBL>Hello world</Typography.BodyBL>
-<Typography.LinkBL>Hello world</Text.LinkBL>
-```
-
-As a general rule of thumb, V2 can be mapped to V3 as follows:
-| V2        | V3        | `weight` |
-| --------- | --------- | -------- |
-| D1        | HeadingXXL | bold     |
-| D2        | HeadingXL  | bold     |
-| D3        | HeadingMD  | bold     |
-| D4        | HeadingSM  | bold     |
-| DBody     | HeadingSM  | light    |
-| H1        | HeadingLG  | bold     |
-| H2        | HeadingMD  | bold     |
-| H3        | HeadingSM  | bold     |
-| H4        | HeadingXS  | bold     |
-| H5        | BodyMD    | bold     |
-| H6        | BodySM    | bold     |
-| Body      | BodyBL    | regular  |
-| BodySmall | BodyMD    | regular  |
-| XSmall    | BodyXS    | regular  |
-
-**Codemod**
-
-A codemod is available to migrate to the equivalent V3 component. However, you still need to set the correct font weight.
-
-Run the codemod command and select `migrate-text`
-
-```
-npx lifesg-react-design-system
-```
-
-## `TextList` font size
-
-The `size` prop has been updated to match the new font sizes.
-
-```diff
-- type TextSizeType = "D1" | "D2" | "D3" | "D4" | "DBody" | "H1" | "H2" | "H3" | "H4" | "H5" | "H6" | "Body" | "BodySmall" | "XSmall";
-+ type TypographySizeType = "header-xxl" | "header-xl" | "header-lg" | "header-md" | "header-sm" | "header-xs" | "body-baseline" | "body-md" | "body-sm" | "body-xs";
-```
-
-## `Markup` font size
-
-The `baseTextSize` prop has been updated to match the new font sizes.
-
-```diff
-- type TextSizeType = "D1" | "D2" | "D3" | "D4" | "DBody" | "H1" | "H2" | "H3" | "H4" | "H5" | "H6" | "Body" | "BodySmall" | "XSmall";
-+ type TypographySizeType = "header-xxl" | "header-xl" | "header-lg" | "header-md" | "header-sm" | "header-xs" | "body-baseline" | "body-md" | "body-sm" | "body-xs";
-```
-
-## `TextStyleHelper` deprecated
-
-**V2 usage**
-
-```
-import { TextStyleHelper } from "@lifesg/react-design-system/text";
-
-export const ExampleComponent = styled.div`
-  ${TextStyleHelper.getTextStyle("Body", "semibold")}
-`
-```
-
-**V3 usage**
-
-[Documentation](https://designsystem.life.gov.sg/react/v3/index.html?path=/docs/foundations-typography-introduction--docs)
-
-You can use the font tokens directly to specify text styling (font family, size, weight, line-height and letter-spacing).
-
-```
-import { Font } from "@lifesg/react-design-system/theme";
-
-export const ExampleComponent = styled.div`
-  ${Font["body-baseline-semibold"]}
-`
-```
 
 ## Variable fonts and `!important`
 
@@ -316,7 +145,132 @@ export const ExampleComponent = styled.div`
 `
 ```
 
-## `MediaQuery` overhauled
+## Color
+
+**V2 usage**
+
+```
+import { Color } from "@lifesg/react-design-system/color";
+
+export const ExampleComponent = styled.div`
+  color: ${Color.Neutral[3]};
+  :hover {
+    color: ${Color.Neutral[2]};
+  }
+
+  border-color: ${Color.Neutral[5]};
+`
+```
+
+**V3 usage**
+
+[Documentation](https://designsystem.life.gov.sg/react/v3/index.html?path=/docs/foundations-colours-introduction--docs)
+
+```
+import { Colour } from "@lifesg/react-design-system/theme";
+
+export const ExampleComponent = styled.div`
+  color: ${Color["text"]};
+  :hover {
+    color: ${Colour["text-hover"]};
+  }
+
+  border-color: ${Colour["border"]};
+`
+```
+
+**Codemod**
+
+A codemod is available to replace the old colours with the V3 primitive colour tokens. However, you are recommended to switch to the semantic tokens where possible.
+
+```console
+$ npx lifesg-react-design-system
+Select codemods to run:
+❯◉ migrate-colour
+```
+
+## ErrorDisplay
+
+- `illustrationScheme` prop value `base` has been renamed to `lifesg`.
+
+  ```diff
+  <ErrorDisplay
+  -  illustrationScheme="base"
+  +  illustrationScheme="lifesg"
+  />
+  ```
+
+## Footer
+
+- `DisclaimerLinks` props now inherit `TypographyLinkProps`.
+
+## Layout
+
+- The `V2_Layout` components still reference the old breakpoints. When you are ready to switch to V3, simply update the imports.
+
+  ```diff
+  - import { V2_Layout } from "@lifesg/react-design-system/v2_layout";
+  - <V2_Layout.Content />
+  + import { Layout } from "@lifesg/react-design-system/layout";
+  + <Layout.Content />
+  ```
+
+- The default grid column number has changed.
+
+  | V2      | V2 columns | V3     | V3 columns |
+  | ------- | ---------- | ------ | ---------- |
+  | mobile  | 4          | xxs-sm | 8          |
+  | tablet  | 8          | md     | 8          |
+  | tablet  | 8          | lg     | 12         |
+  | desktop | 12         | xl-xxl | 12         |
+
+- The `Layout.ColDiv` column props have been updated to match the new breakpoints.
+
+  ```diff
+  import { Layout } from "@lifesg/react-design-system/layout";
+
+  <Layout.ColDiv
+  -    mobileCols={4}
+  -    tabletCols={8}
+  -    desktopCols={12}
+  +    xxsCols={8}
+  +    xsCols={8}
+  +    smCols={8}
+  +    mdCols={8}
+  +    lgCols={12}
+  +    xlCols={12}
+  +    xxlCols={12}
+  />
+  ```
+
+  Generally, you can map the column usage as such:
+
+  | V2          | V3            |
+  | ----------- | ------------- |
+  | mobileCols  | xxsCols       |
+  | tabletCols  | mdCols/lgCols |
+  | desktopCols | xlCols        |
+
+**Codemod**
+
+A codemod is available to migrate to the equivalent V3 import and new column props. However, you'll need to manually update the column count.
+
+```console
+$ npx lifesg-react-design-system
+Select codemods to run:
+❯◉ migrate-layout
+```
+
+## Markup
+
+- The `baseTextSize` prop has been updated to match the new font sizes.
+
+  ```diff
+  - type TextSizeType = "D1" | "D2" | "D3" | "D4" | "DBody" | "H1" | "H2" | "H3" | "H4" | "H5" | "H6" | "Body" | "BodySmall" | "XSmall";
+  + type TypographySizeType = "header-xxl" | "header-xl" | "header-lg" | "header-md" | "header-sm" | "header-xs" | "body-baseline" | "body-md" | "body-sm" | "body-xs";
+  ```
+
+## MediaQuery
 
 **V2 usage**
 
@@ -372,13 +326,13 @@ Generally, you can map `MediaQuery` usage as such:
 
 A codemod is available to migrate to the equivalent V3 token.
 
-Run the codemod helper and select `migrate-media-query`
-
+```console
+$ npx lifesg-react-design-system
+Select codemods to run:
+❯◉ migrate-media-query
 ```
-npx lifesg-react-design-system
-```
 
-## `MediaWidths` overhauled
+## MediaWidths
 
 **V2 usage**
 
@@ -403,70 +357,129 @@ useMediaQuery({ minWidth: Breakpoint["lg-min"]({ theme }) }); // mobile-first
 useMediaQuery({ maxWidth: Breakpoint["md-max"]({ theme }) }); // desktop-first
 ```
 
-## `Layout` breakpoints updated
+## Navbar
 
-The `V2_Layout` components still reference the old breakpoints. When you are ready to switch to V3, simply update the imports.
+- `NavItemLinkProps` now inherits `TypographyLinkProps`.
 
-```diff
-- import { V2_Layout } from "@lifesg/react-design-system/v2_layout";
-- <V2_Layout.Content />
+## NotificationBanner
 
-+ import { Layout } from "@lifesg/react-design-system/layout";
-+ <Layout.Content />
-```
+- The `NotificationContentAttributes.otherAttributes` prop now inherits `TypographyLinkProps` and `TypographyProps`.
+- `ContentLinkAttributes` now inherits `TypographyLinkProps`.
+- `ContentTextAttributes` now inherits `TypographyProps`.
 
-**Codemod**
-
-Run the codemod helper and select `migrate-layout`
-
-```
-npx lifesg-react-design-system
-```
-
-## Grid columns updated
-
-The default grid column number has changed.
-
-| V2      | V2 columns | V3     | V3 columns |
-| ------- | ---------- | ------ | ---------- |
-| mobile  | 4          | xxs-sm | 8          |
-| tablet  | 8          | md-lg  | 8          |
-| desktop | 12         | xl-xxl | 12         |
-
-## `Layout.ColDiv` columns updated
+## Text
 
 **V2 usage**
 
 ```
-import { Layout } from "@lifesg/react-design-system/layout";
+import { Text } from "@lifesg/react-design-system/text";
 
-<Layout.ColDiv
-    mobileCols={[1, 5]}
-    tabletCols={[6, 9]}
-    desktopCols={[7, 12]}
->
-  Lorem ipsum
-</Layout.ColDiv>
+<Text.H1>Hello world</Text.H1>
+<Text.Body>Hello world</Text.Body>
+<Text.Hyperlink.Default>Hello world</Text.Hyperlink.Default>
 ```
 
 **V3 usage**
 
-```
-import { Layout } from "@lifesg/react-design-system/layout";
+[Documentation](https://designsystem.life.gov.sg/react/v3/index.html?path=/docs/core-typography--docs)
 
-<Layout.ColDiv
-    smCols={[1, 5]}
-    lgCols={[6, 9]}
-    xlCols={[7, 12]}
->
-  Lorem ipsum
-</Layout.ColDiv>
+```
+import { Typography } from "@lifesg/react-design-system/theme";
+
+<Typography.HeadingXXL weight="bold">Hello world</Typography.HeadingXXL>
+<Typography.BodyBL>Hello world</Typography.BodyBL>
+<Typography.LinkBL>Hello world</Text.LinkBL>
+```
+
+- Headings are no longer bolded by default. The `weight` prop must be explicitly set.
+- Numeric values are no longer supported for the `weight` prop. Only `regular`, `semibold`, `bold` and `light` are accepted.
+- As a general rule of thumb, V2 can be mapped to V3 as follows:
+
+  | V2        | V3         | `weight` |
+  | --------- | ---------- | -------- |
+  | D1        | HeadingXXL | bold     |
+  | D2        | HeadingXL  | bold     |
+  | D3        | HeadingMD  | bold     |
+  | D4        | HeadingSM  | bold     |
+  | DBody     | HeadingSM  | light    |
+  | H1        | HeadingLG  | bold     |
+  | H2        | HeadingMD  | bold     |
+  | H3        | HeadingSM  | bold     |
+  | H4        | HeadingXS  | bold     |
+  | H5        | BodyMD     | bold     |
+  | H6        | BodySM     | bold     |
+  | Body      | BodyBL     | regular  |
+  | BodySmall | BodyMD     | regular  |
+  | XSmall    | BodyXS     | regular  |
+
+**Codemod**
+
+A codemod is available to migrate to the equivalent V3 component. However, you still need to set the correct font weight.
+
+```console
+$ npx lifesg-react-design-system
+Select codemods to run:
+❯◉ migrate-text
+```
+
+## TextList
+
+- The `size` prop has been updated to match the new font sizes.
+
+```diff
+- type TextSizeType = "D1" | "D2" | "D3" | "D4" | "DBody" | "H1" | "H2" | "H3" | "H4" | "H5" | "H6" | "Body" | "BodySmall" | "XSmall";
++ type TypographySizeType = "header-xxl" | "header-xl" | "header-lg" | "header-md" | "header-sm" | "header-xs" | "body-baseline" | "body-md" | "body-sm" | "body-xs";
 ```
 
 **Codemod**
 
-Run the codemod helper and select `migrate-layout`
+A codemod is available to migrate to the equivalent V3 component.
+
+```console
+$ npx lifesg-react-design-system
+Select codemods to run:
+❯◉ migrate-text-list
+```
+
+## TextStyleHelper
+
+**V2 usage**
 
 ```
-npx lifesg-react-design-system
+import { TextStyleHelper } from "@lifesg/react-design-system/text";
+
+export const ExampleComponent = styled.div`
+  ${TextStyleHelper.getTextStyle("Body", "semibold")}
+`
 ```
+
+**V3 usage**
+
+[Documentation](https://designsystem.life.gov.sg/react/v3/index.html?path=/docs/foundations-typography-introduction--docs)
+
+You can use the font tokens directly to specify text styling (font family, size, weight, line-height and letter-spacing).
+
+```
+import { Font } from "@lifesg/react-design-system/theme";
+
+export const ExampleComponent = styled.div`
+  ${Font["body-baseline-semibold"]}
+`
+```
+
+## Theme
+
+[Documentation](https://designsystem.life.gov.sg/react/v3/index.html?path=/docs/foundations-themes-introduction--docs)
+
+- `BaseTheme` has been renamed to `LifeSGTheme`
+
+  ```diff
+  - import { BaseTheme } from "@lifesg/react-design-system/theme";
+  + import { LifeSGTheme } from "@lifesg/react-design-system/theme";
+  import { ThemeProvider } from "styled-components";
+
+  - <ThemeProvider theme={BaseTheme}>{children}</ThemeProvider>
+  + <ThemeProvider theme={LifeSGTheme}>{children}</ThemeProvider>
+  ```
+
+- If you use a customised theme, it has to be updated to match [`ThemeSpec`](https://github.com/LifeSG/react-design-system/blob/pre-release/v3/src/theme/types.ts#L75)

@@ -84,7 +84,9 @@ declare module "styled-components" {
 * [`ErrorDisplay` `illustrationScheme`](#errordisplay-illustrationscheme)
 * [Deprecated V2 modules](#deprecated-v2-modules)
 * [`Color` overhauled](#color-overhauled)
-* [`Text` and `TextList` overhauled](#text-and-textlist-overhauled)
+* [`Text` overhauled](#text-and-textlist-overhauled)
+* [`TextList` font size](#textlist-font-size)
+* [`Markup` font size](#markup-font-size)
 * [`TextStyleHelper` deprecated](#textstylehelper-deprecated)
 * [Variable fonts and `!important`](#variable-fonts-and-important)
 * [`MediaQuery` overhauled](#mediaquery-overhauled)
@@ -184,54 +186,44 @@ Run the codemod helper and select `migrate-colour`:
 npx lifesg-react-design-system
 ```
 
-## `Text` and `TextList` overhauled
+## `Text` overhauled
 
 **V2 usage**
 
 ```
 import { Text } from "@lifesg/react-design-system/text";
-import { TextList } from "@lifesg/react-design-system/text-list";
 
 <Text.H1>Hello world</Text.H1>
 <Text.Body>Hello world</Text.Body>
 <Text.Hyperlink.Default>Hello world</Text.Hyperlink.Default>
-
-<TextList.Ul size="BodySmall">
-  <li>Lorem ipsum</li>
-</TextList.Ul>
 ```
 
 **V3 usage**
 
 [Documentation](https://designsystem.life.gov.sg/react/v3/index.html?path=/docs/core-typography--docs)
 
-Headers are no longer bolded by default. The `weight` prop must be explicitly set.
+Headings are no longer bolded by default. The `weight` prop must be explicitly set.
 
 ```
 import { Typography } from "@lifesg/react-design-system/theme";
-import { TextList } from "@lifesg/react-design-system/text-list";
 
-<Typography.HeaderXXL weight="bold">Hello world</Typography.HeaderXXL>
+<Typography.HeadingXXL weight="bold">Hello world</Typography.HeadingXXL>
 <Typography.BodyBL>Hello world</Typography.BodyBL>
 <Typography.LinkBL>Hello world</Text.LinkBL>
-
-<TextList.Ul size="body-md">
-  <li>Lorem ipsum</li>
-</TextList.Ul>
 ```
 
 As a general rule of thumb, V2 can be mapped to V3 as follows:
 | V2        | V3        | `weight` |
 | --------- | --------- | -------- |
-| D1        | HeaderXXL | bold     |
-| D2        | HeaderXL  | bold     |
-| D3        | HeaderMD  | bold     |
-| D4        | HeaderSM  | bold     |
-| DBody     | HeaderSM  | light    |
-| H1        | HeaderLG  | bold     |
-| H2        | HeaderMD  | bold     |
-| H3        | HeaderSM  | bold     |
-| H4        | HeaderXS  | bold     |
+| D1        | HeadingXXL | bold     |
+| D2        | HeadingXL  | bold     |
+| D3        | HeadingMD  | bold     |
+| D4        | HeadingSM  | bold     |
+| DBody     | HeadingSM  | light    |
+| H1        | HeadingLG  | bold     |
+| H2        | HeadingMD  | bold     |
+| H3        | HeadingSM  | bold     |
+| H4        | HeadingXS  | bold     |
 | H5        | BodyMD    | bold     |
 | H6        | BodySM    | bold     |
 | Body      | BodyBL    | regular  |
@@ -246,6 +238,24 @@ Run the codemod command and select `migrate-text`
 
 ```
 npx lifesg-react-design-system
+```
+
+## `TextList` font size
+
+The `size` prop has been updated to match the new font sizes.
+
+```tsx
+- type TextSizeType = "D1" | "D2" | "D3" | "D4" | "DBody" | "H1" | "H2" | "H3" | "H4" | "H5" | "H6" | "Body" | "BodySmall" | "XSmall";
++ type TypographySizeType = "header-xxl" | "header-xl" | "header-lg" | "header-md" | "header-sm" | "header-xs" | "body-baseline" | "body-md" | "body-sm" | "body-xs";
+```
+
+## `Markup` font size
+
+The `baseTextSize` prop has been updated to match the new font sizes.
+
+```tsx
+- type TextSizeType = "D1" | "D2" | "D3" | "D4" | "DBody" | "H1" | "H2" | "H3" | "H4" | "H5" | "H6" | "Body" | "BodySmall" | "XSmall";
++ type TypographySizeType = "header-xxl" | "header-xl" | "header-lg" | "header-md" | "header-sm" | "header-xs" | "body-baseline" | "body-md" | "body-sm" | "body-xs";
 ```
 
 ## `TextStyleHelper` deprecated

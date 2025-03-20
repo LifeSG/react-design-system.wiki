@@ -20,6 +20,16 @@ Template. Keep at top
 
 -->
 
+## v3.0.0-alpha.4
+
+> [!CAUTION]
+> V3 is in early alpha
+
+- Update PA colour tokens
+- Enable Typescript strict mode - this should not affect you as a consumer. However, you are highly recommended to enable `strict` mode or `noImplicitAny` in your project for improved type safety when accessing design tokens.
+
+---
+
 ## v2.10.0-canary.4
 
 ### 🎉 New features

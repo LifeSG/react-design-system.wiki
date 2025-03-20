@@ -244,7 +244,7 @@ npx lifesg-react-design-system
 
 The `size` prop has been updated to match the new font sizes.
 
-```tsx
+```diff
 - type TextSizeType = "D1" | "D2" | "D3" | "D4" | "DBody" | "H1" | "H2" | "H3" | "H4" | "H5" | "H6" | "Body" | "BodySmall" | "XSmall";
 + type TypographySizeType = "header-xxl" | "header-xl" | "header-lg" | "header-md" | "header-sm" | "header-xs" | "body-baseline" | "body-md" | "body-sm" | "body-xs";
 ```
@@ -253,7 +253,7 @@ The `size` prop has been updated to match the new font sizes.
 
 The `baseTextSize` prop has been updated to match the new font sizes.
 
-```tsx
+```diff
 - type TextSizeType = "D1" | "D2" | "D3" | "D4" | "DBody" | "H1" | "H2" | "H3" | "H4" | "H5" | "H6" | "Body" | "BodySmall" | "XSmall";
 + type TypographySizeType = "header-xxl" | "header-xl" | "header-lg" | "header-md" | "header-sm" | "header-xs" | "body-baseline" | "body-md" | "body-sm" | "body-xs";
 ```

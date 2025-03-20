@@ -113,6 +113,8 @@ declare module "styled-components" {
 - Text → V2_Text
 - TextList → V2_TextList
 
+These modules have been replaced with new equivalents.
+
 ## Variable fonts and `!important`
 
 To optimise font loading performance, we've switched to new assets that support variable weights. It is now also easier to inherit font styles when using the typography components.
@@ -146,6 +148,8 @@ export const ExampleComponent = styled.div`
 ```
 
 ## Color
+
+This module is deprecated and replaced by `Colour`.
 
 **V2 usage**
 
@@ -334,6 +338,8 @@ Select codemods to run:
 
 ## MediaWidths
 
+This module is deprecated and replaced by `Breakpoint`.
+
 **V2 usage**
 
 ```
@@ -368,6 +374,8 @@ useMediaQuery({ maxWidth: Breakpoint["md-max"]({ theme }) }); // desktop-first
 - `ContentTextAttributes` now inherits `TypographyProps`.
 
 ## Text
+
+This module is deprecated and replaced by `Typography`.
 
 **V2 usage**
 
@@ -442,6 +450,8 @@ Select codemods to run:
 ```
 
 ## TextStyleHelper
+
+This helper is deprecated.
 
 **V2 usage**
 

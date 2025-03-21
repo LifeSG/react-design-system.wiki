@@ -1,6 +1,6 @@
 # What's new in V3?
 
-In V3, we have a new design token system, improved font handling, expanded theming capabilities, and more! Core components based on the old design tokens from V3 have been deprecated and will be removed in a future version.
+In V3, we have a new design token system, improved font handling, expanded theming capabilities, and more! Core components based on the old design tokens from V2 have been deprecated and will be removed in a future version.
 
 [More info on the V3 design tokens](https://designsystem.life.gov.sg/react/v3/index.html?path=/docs/foundations-introduction--docs)
 

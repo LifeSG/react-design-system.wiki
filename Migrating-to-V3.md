@@ -85,6 +85,7 @@ declare module "styled-components" {
 **General**
 * [Deprecated V2 modules](#deprecated-v2-modules)
 * [Variable fonts and `!important`](#variable-fonts-and-important)
+* [Pixels vs rem for spacing](#pixels-vs-rem-for-spacing)
 
 **Modules**
 * [Color](#color)
@@ -146,6 +147,33 @@ export const ExampleComponent = styled.div`
   }
 `
 ```
+
+## Pixels vs rem for spacing
+
+As a general rule of thumb, use `em`/`rem` only when you want things to scale with font size, and `px` otherwise.
+
+Use the new `px`-based `Spacing` tokens to define the distance between UI elements when setting margin and padding.
+
+[Documentation](https://designsystem.life.gov.sg/react/v3/index.html?path=/docs/foundations-spacing-introduction--docs)
+
+```
+import { Spacing } from "@lifesg/react-design-system/theme";
+
+const SectionContainer = styled.div`
+  // use layout to position page-level sections
+  margin-bottom: ${Spacing["layout-md"]};
+`;
+
+const Row = styled.div`
+  // use spacing within elements
+  display: flex;
+  gap: ${Spacing["spacing-8"]};
+`
+```
+
+While it is tempting to simply specify `gap: 8px`, we recommend using the tokens for the potential use cases:
+1. Switching to `rem` units if you find that this works better for your project
+2. You need to rescale the spacing
 
 ## Color
 

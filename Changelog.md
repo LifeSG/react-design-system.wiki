@@ -26,7 +26,7 @@ Template. Keep at top
 > V3 is in early alpha
 
 - Update PA theme
-- Enable Typescript strict mode - this should not affect you as a consumer. However, you are highly recommended to enable `strict` mode or `noImplicitAny` in your project for improved type safety when accessing design tokens.
+- Enable Typescript strict mode - this should not affect you as a consumer. However, you are highly recommended to enable `strict` mode (or minimally `noImplicitAny`) in your project for improved type safety when accessing design tokens.
 
 ---
 

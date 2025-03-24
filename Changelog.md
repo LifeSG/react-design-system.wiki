@@ -20,6 +20,15 @@ Template. Keep at top
 
 -->
 
+## v2.10.0-canary.5
+
+### 🎉 New features
+
+- Support loading state in `ButtonWithIcon`
+- Disable common ligatures for PlusJakartaSans font
+
+---
+
 ## v3.0.0-alpha.4
 
 > [!CAUTION]

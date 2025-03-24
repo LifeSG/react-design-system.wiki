@@ -493,7 +493,7 @@ export const ExampleComponent = styled.div`
 
 **V3 usage**
 
-[Documentation](https://designsystem.life.gov.sg/react/v3/index.html?path=/docs/foundations-typography-introduction--docs)
+[Documentation](https://designsystem.life.gov.sg/react/v3/index.html?path=/docs/foundations-font-introduction--docs)
 
 You can use the font tokens directly to specify text styling (font family, size, weight, line-height and letter-spacing).
 

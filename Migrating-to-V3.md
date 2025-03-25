@@ -10,7 +10,7 @@ If your project uses V2, follow these steps to install V3.
 
 **Recommended step:**
 
-Upgrade to the latest V2 release and ensure your build and unit tests are passing. This will help us with troubleshooting V3-specific issues.
+Upgrade to the latest V2 release and ensure your build and unit tests are passing first. This will help us with troubleshooting V3-specific issues.
 
 ```
 npm i @lifesg/react-design-system@2

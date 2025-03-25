@@ -8,6 +8,14 @@ In V3, we have a new design token system, improved font handling, expanded themi
 
 If your project uses V2, follow these steps to install V3.
 
+**Recommended step:**
+
+Upgrade to the latest V2 release and ensure your build and unit tests are passing. This will help us with troubleshooting V3-specific issues.
+
+```
+npm i @lifesg/react-design-system@2
+```
+
 **1. Upgrade to the V3 Design System**
 
 ```
@@ -17,9 +25,12 @@ npm i @lifesg/react-design-system@latest
 **2. Add the V3 css stylesheet**
 
 ```diff
-- https://assets.life.gov.sg/react-design-system/v2/css/main.css
+https://assets.life.gov.sg/react-design-system/v2/css/main.css
 + https://assets.life.gov.sg/react-design-system/v3/css/main.css
 ```
+
+> [!IMPORTANT]  
+> Don't remove the v2 stylesheet yet as that is still needed for the old fonts to work
 
 **3. Load the corresponding font stylesheet**
 
@@ -80,6 +91,17 @@ declare module "styled-components" {
 }
 ```
 
+**7. Migrate to V3**
+
+Remove references to the deprecated V2 tokens. Refer to the remaining sections in this page.
+
+> [!IMPORTANT]  
+> Once you've fully switched to V3, you can safely remove the v2 stylesheet
+
+```diff
+- https://assets.life.gov.sg/react-design-system/v2/css/main.css
+```
+
 # Summary of changes
 
 **General**
@@ -106,15 +128,17 @@ declare module "styled-components" {
 
 ## Deprecated V2 modules
 
-- Color → V2_Color
-- DesignToken → V2_DesignToken
-- Layout → V2_Layout
-- MediaQuery → V2_MediaQuery
-- MediaWidths → V2_MediaWidths
-- Text → V2_Text
-- TextList → V2_TextList
-
 These modules have been replaced with new equivalents.
+
+| V2          | Renamed in V3  | Replaced by |
+|-------------|----------------|-------------|
+| Color       | V2_Color       | Colour      |
+| DesignToken | V2_DesignToken | -           |
+| Layout      | V2_Layout      | Layout      |
+| MediaQuery  | V2_MediaQuery  | MediaQuery  |
+| MediaWidths | V2_MediaWidths | Breakpoint  |
+| Text        | V2_Text        | Typography  |
+| TextList    | V2_TextList    | TextList    |
 
 ## Variable fonts and `!important`
 

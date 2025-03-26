@@ -93,7 +93,7 @@ declare module "styled-components" {
 
 **7. Migrate to V3**
 
-Remove references to the deprecated V2 tokens. Refer to the remaining sections in this page.
+Switch to the new design tokens and remove references to the deprecated V2 tokens. Refer to the next section for more details.
 
 > [!IMPORTANT]  
 > Once you've fully switched to V3, you can safely remove the v2 stylesheet

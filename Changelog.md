@@ -20,6 +20,16 @@ Template. Keep at top
 
 -->
 
+## v3.0.0-alpha.5
+
+> [!CAUTION]
+> V3 is in early alpha
+
+- Disable common ligatures for PlusJakartaSans and Lato font
+- Install `jscodeshift` before executing codemods
+
+---
+
 ## v2.10.0-canary.5
 
 ### 🎉 New features

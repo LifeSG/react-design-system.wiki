@@ -142,7 +142,9 @@ These modules have been replaced with new equivalents.
 
 ## Variable fonts and `!important`
 
-To optimise font loading performance, we've switched to new assets that support variable weights. It is now also easier to inherit font styles when using the typography components.
+To optimise font loading performance, we've switched to new assets that support variable weights.
+
+We've also removed the use of `!important`. It is now easier to inherit font styles when using the font tokens or typography components.
 
 **V2 usage**
 

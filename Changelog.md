@@ -27,6 +27,7 @@ Template. Keep at top
 
 - Disable common ligatures for PlusJakartaSans and Lato font
 - Install `jscodeshift` before executing codemods
+- Includes changes from `v2.10.0-canary.6`
 
 ---
 
@@ -46,6 +47,7 @@ Template. Keep at top
 
 - Update PA theme
 - Enable Typescript strict mode - this should not affect you as a consumer. However, you are highly recommended to enable `strict` mode (or minimally `noImplicitAny`) in your project for improved type safety when accessing design tokens.
+- Includes changes from `v2.10.0-canary.4`
 
 ---
 
@@ -75,6 +77,7 @@ Template. Keep at top
 
 - All components migrated to the new V3 design tokens
 - Add PA theme
+- Includes changes from `v2.10.0-canary.2` and `v2.10.0-canary.3`
 
 ---
 

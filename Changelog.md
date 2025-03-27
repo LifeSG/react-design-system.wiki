@@ -31,6 +31,13 @@ Template. Keep at top
 
 ---
 
+## v2.10.0-canary.6
+
+### 🐞 Bug fixes
+
+- Disable virtualisation for `InputSelect`, `MultiSelect`, `NestedSelect`, and `NestedMultiSelect` in testing environments (`NODE_ENV === "test"`)
+---
+
 ## v2.10.0-canary.5
 
 ### 🎉 New features

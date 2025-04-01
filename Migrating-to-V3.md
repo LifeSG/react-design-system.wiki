@@ -325,7 +325,7 @@ Select codemods to run:
 
   ```diff
   - type TextSizeType = "D1" | "D2" | "D3" | "D4" | "DBody" | "H1" | "H2" | "H3" | "H4" | "H5" | "H6" | "Body" | "BodySmall" | "XSmall";
-  + type TypographySizeType = "header-xxl" | "header-xl" | "header-lg" | "header-md" | "header-sm" | "header-xs" | "body-baseline" | "body-md" | "body-sm" | "body-xs";
+  + type TypographySizeType = "heading-xxl" | "heading-xl" | "heading-lg" | "heading-md" | "heading-sm" | "heading-xs" | "body-baseline" | "body-md" | "body-sm" | "body-xs";
   ```
 
 ## MediaQuery
@@ -446,7 +446,7 @@ import { Text } from "@lifesg/react-design-system/text";
 [Documentation](https://designsystem.life.gov.sg/react/v3/index.html?path=/docs/core-typography--docs)
 
 ```
-import { Typography } from "@lifesg/react-design-system/theme";
+import { Typography } from "@lifesg/react-design-system/typography";
 
 <Typography.HeadingXXL weight="bold">Hello world</Typography.HeadingXXL>
 <Typography.BodyBL>Hello world</Typography.BodyBL>
@@ -490,7 +490,7 @@ Select codemods to run:
 
 ```diff
 - type TextSizeType = "D1" | "D2" | "D3" | "D4" | "DBody" | "H1" | "H2" | "H3" | "H4" | "H5" | "H6" | "Body" | "BodySmall" | "XSmall";
-+ type TypographySizeType = "header-xxl" | "header-xl" | "header-lg" | "header-md" | "header-sm" | "header-xs" | "body-baseline" | "body-md" | "body-sm" | "body-xs";
++ type TypographySizeType = "heading-xxl" | "heading-xl" | "heading-lg" | "heading-md" | "heading-sm" | "heading-xs" | "body-baseline" | "body-md" | "body-sm" | "body-xs";
 ```
 
 **Codemod**

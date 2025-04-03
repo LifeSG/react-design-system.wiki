@@ -531,6 +531,27 @@ export const ExampleComponent = styled.div`
 `
 ```
 
+If you were using `TextStyleHelper.getDisplayStyle()`:
+- Replace `inline`/`paragraph` props with `display: block` or `display: inline`
+- Replace `maxLines` with line clamp css
+    ```
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 1;
+    line-clamp: 1;
+    overflow: hidden;
+   ```
+
+**Codemod (v3.0.0-alpha.6)**
+
+A codemod is available to migrate `TextStyleHelper.getTextStyle()` to the equivalent V3 Font token. You'll need to manually update remaining references to `TextStyleHelper`.
+
+```console
+$ npx lifesg-react-design-system
+Select codemods to run:
+❯◉ migrate-text
+```
+
 ## Theme
 
 [Documentation](https://designsystem.life.gov.sg/react/v3/index.html?path=/docs/foundations-themes-introduction--docs)

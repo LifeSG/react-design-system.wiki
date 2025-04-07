@@ -20,6 +20,42 @@ Template. Keep at top
 
 -->
 
+## v2.10.0
+
+### 🎉 New features
+
+- Introduce prefix prop to `Textarea` that adds uneditable text to the start of the field
+- `NestedSelect` and `NestedMultiSelect` enhancements
+  - Fix dropdown getting cut off when it exceeds the parent container bounds
+  - Update dropdown list styling to better accommodate different screen sizes
+  - Update aria attributes so that the list state is now reflected by screen readers
+  - **[WARNING]** The list item role has been updated from button to option. If you're using @testing-library/react to target elements via *ByRole, update the parameter accordingly
+  - **[WARNING]** listStyleWidth prop is deprecated - it no longer has any effect
+- `TimeTable` and `DateNavigator` design enhancements
+  - Add ability to select date from a calendar dropdown
+  - Add `showCurrentDateAsToday` prop to show current date as "Today"
+  - Add `showDateAsShortForm` prop to display day of week in short form
+  - **[BREAKING]** `onLeftArrowClick` and `onRightArrowClick` are now mandatory props
+  - **[BREAKING]** Replace `emptyContent` with `emptyContentMessage`
+- Replace `LoadingSpinner` animation
+- Improve performance of large lists in `InputSelect`, `MultiSelect`, `NestedSelect`, and `NestedMultiSelect`
+  - Apply virtualisation in dropdown menus
+  - Optimise algorithms when processing large nested select lists
+- Add `fullWidthIndicatorLine` prop to extend the indicator line to the full width of `Tab`
+- Support loading state in `ButtonWithIcon`
+- Disable common ligatures for PlusJakartaSans font
+
+### 🖌️ Style fixes
+
+- Fix dates of non-active months still showing when both `showActiveMonthDays` and `minDate` are set in `Calendar`
+
+### 🐞 Bug fixes
+
+- Fix SSR errors on Node 22 caused by lottie animation library
+- Fix value not updated for `TimeRangePicker`
+
+---
+
 ## v3.0.0-alpha.5
 
 > [!CAUTION]

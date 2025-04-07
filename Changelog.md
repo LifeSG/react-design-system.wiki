@@ -20,6 +20,17 @@ Template. Keep at top
 
 -->
 
+## v3.0.0-alpha.6
+
+> [!NOTE]
+> V3 is in early alpha
+
+- Codemod enhancements
+  - Migrate `TextStyleHelper.getTextStyle()` in `migrate-text`
+  - Improve handling of imports
+
+---
+
 ## v2.10.0
 
 ### 🎉 New features

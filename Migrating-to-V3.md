@@ -579,4 +579,4 @@ Select codemods to run:
   + <ThemeProvider theme={LifeSGTheme}>{children}</ThemeProvider>
   ```
 
-- If you use a customised theme, it has to be updated to match [`ThemeSpec`](https://github.com/LifeSG/react-design-system/blob/pre-release/v3/src/theme/types.ts#L75)
+- If you use a customised theme, it has to be updated to match [`ThemeSpec`](https://github.com/LifeSG/react-design-system/blob/master/src/theme/types.ts#L71)

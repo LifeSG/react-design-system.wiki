@@ -96,7 +96,7 @@ declare module "styled-components" {
 Switch to the new design tokens and remove references to the deprecated V2 tokens. Refer to the next section for more details.
 
 > [!IMPORTANT]  
-> Once you've fully switched to V3, you can safely remove the v2 stylesheet
+> Once you've fully switched to V3, you can safely remove the V2 stylesheet
 
 ```diff
 - https://assets.life.gov.sg/react-design-system/v2/css/main.css
@@ -142,7 +142,7 @@ These modules have been replaced with new equivalents.
 
 ## Variable fonts and `!important`
 
-To optimise font loading performance, we've switched to new assets that support variable weights.
+To optimise font loading performance, we've switched to new woff2 assets that support subsets (Open Sans, Plus Jakarta Sans only) and variable weights.
 
 We've also removed the use of `!important`. It is now easier to inherit font styles when using the font tokens or typography components.
 
@@ -198,7 +198,7 @@ const Row = styled.div`
 ```
 
 While it is tempting to simply specify `gap: 8px`, we recommend using the tokens for the potential use cases:
-1. Switching to `rem` units if you find that this works better for your project
+1. Switching to `rem` units if you find that this works better for your project (not supported yet - feel feel to raise a PR!)
 2. You need to rescale the spacing
 
 ## Color
@@ -416,6 +416,18 @@ const theme = useTheme();
 useMediaQuery({ minWidth: Breakpoint["lg-min"]({ theme }) }); // mobile-first
 useMediaQuery({ maxWidth: Breakpoint["md-max"]({ theme }) }); // desktop-first
 ```
+
+Generally, you can map the breakpoints as such:
+
+| V2         | V3 max   | V3 min   |
+|------------|----------|----------|
+| mobileS    | xxs      | xs       |
+| mobileM    | xs       | sm       |
+| mobileL    | sm       | md       |
+| tablet     | lg       | xl       |
+| desktopM   | xl       | xxl      |
+| desktopL   | xl       | xxl      |
+| desktop4k  | xl       | xxl      |
 
 ## Navbar
 

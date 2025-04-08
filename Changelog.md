@@ -39,8 +39,8 @@ Template. Keep at top
   - Fix dropdown getting cut off when it exceeds the parent container bounds
   - Update dropdown list styling to better accommodate different screen sizes
   - Update aria attributes so that the list state is now reflected by screen readers
-  - **[WARNING]** The list item role has been updated from button to option. If you're using @testing-library/react to target elements via *ByRole, update the parameter accordingly
-  - **[WARNING]** listStyleWidth prop is deprecated - it no longer has any effect
+  - **[WARNING]** The list item role has been updated from button to option. If you're using `@testing-library/react` to target elements via `*ByRole`, update the parameter accordingly
+  - **[WARNING]** `listStyleWidth` prop is deprecated - it no longer has any effect
 - `TimeTable` and `DateNavigator` design enhancements
   - Add ability to select date from a calendar dropdown
   - Add `showCurrentDateAsToday` prop to show current date as "Today"

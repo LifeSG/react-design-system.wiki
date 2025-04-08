@@ -26,6 +26,7 @@ Template. Keep at top
   - Migrate `TextStyleHelper.getTextStyle()` in `migrate-text`
   - Improve handling of imports
 - Add placeholder OneService theme
+- Update PA tokens
 
 ---
 

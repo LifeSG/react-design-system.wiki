@@ -370,15 +370,22 @@ const ExampleComponent = styled.div`
 
 Generally, you can map `MediaQuery` usage as such:
 
-| V2         | V3       |
-|------------|----------|
-| mobileS    | xxs      |
-| mobileM    | xs       |
-| mobileL    | sm       |
-| tablet     | md, lg   |
-| desktopM   | xl, xxl  |
-| desktopL   | xl, xxl  |
-| desktop4k  | xl, xxl  |
+| V2                 | V3              |
+| ------------------ | --------------- |
+| MaxWidth.mobileS   | MaxWidth["xxs"] |
+| MaxWidth.mobileM   | MaxWidth["xs"]  |
+| MaxWidth.mobileL   | MaxWidth["sm"]  |
+| MaxWidth.tablet    | MaxWidth["lg"]  |
+| MaxWidth.desktopM  | MaxWidth["xl"]  |
+| MaxWidth.desktopL  | MaxWidth["xxl"] |
+| MaxWidth.desktop4k | -               |
+| MinWidth.mobileS   | MinWidth["xs"]  |
+| MinWidth.mobileM   | MinWidth["sm"]  |
+| MinWidth.mobileL   | MinWidth["md"]  |
+| MinWidth.tablet    | MinWidth["xl"]  |
+| MinWidth.desktopM  | MinWidth["xxl"] |
+| MinWidth.desktopL  | MinWidth["xxl"] |
+| MinWidth.desktop4k | MinWidth["xxl"] |
 
 **Codemod**
 
@@ -419,15 +426,15 @@ useMediaQuery({ maxWidth: Breakpoint["sm-max"]({ theme }) }); // desktop-first
 
 Generally, you can map the breakpoints as such:
 
-| V2        | V3 max  | V3 min  |
-| --------- | ------- | ------- |
-| mobileS   | xxs-max | xxs-min |
-| mobileM   | xs-max  | xs-min  |
-| mobileL   | sm-max  | sm-min  |
-| tablet    | lg-max  | md-min  |
-| desktopM  | xl-max  | xl-min  |
-| desktopL  | xxl-max | xxl-min |
-| desktop4k | xxl-max | xxl-min |
+| V2        | V3     |
+| --------- | ------ |
+| mobileS   | xxs    |
+| mobileM   | xs     |
+| mobileL   | sm     |
+| tablet    | md-lg  |
+| desktopM  | xl-xxl |
+| desktopL  | xl-xxl |
+| desktop4k | xl-xxl |
 
 ## Navbar
 

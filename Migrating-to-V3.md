@@ -370,15 +370,15 @@ const ExampleComponent = styled.div`
 
 Generally, you can map `MediaQuery` usage as such:
 
-| V2         | V3 max   | V3 min   |
-|------------|----------|----------|
-| mobileS    | xxs      | xs       |
-| mobileM    | xs       | sm       |
-| mobileL    | sm       | md       |
-| tablet     | lg       | xl       |
-| desktopM   | xl       | xxl      |
-| desktopL   | xl       | xxl      |
-| desktop4k  | xl       | xxl      |
+| V2         | V3       |
+|------------|----------|
+| mobileS    | xxs      |
+| mobileM    | xs       |
+| mobileL    | sm       |
+| tablet     | md, lg   |
+| desktopM   | xl, xxl  |
+| desktopL   | xl, xxl  |
+| desktop4k  | xl, xxl  |
 
 **Codemod**
 
@@ -413,21 +413,21 @@ import { Breakpoint } from "@lifesg/react-design-system/theme";
 import { useTheme } from "styled-components";
 
 const theme = useTheme();
-useMediaQuery({ minWidth: Breakpoint["lg-min"]({ theme }) }); // mobile-first
-useMediaQuery({ maxWidth: Breakpoint["md-max"]({ theme }) }); // desktop-first
+useMediaQuery({ minWidth: Breakpoint["sm-min"]({ theme }) }); // mobile-first
+useMediaQuery({ maxWidth: Breakpoint["sm-max"]({ theme }) }); // desktop-first
 ```
 
 Generally, you can map the breakpoints as such:
 
-| V2         | V3 max   | V3 min   |
-|------------|----------|----------|
-| mobileS    | xxs      | xs       |
-| mobileM    | xs       | sm       |
-| mobileL    | sm       | md       |
-| tablet     | lg       | xl       |
-| desktopM   | xl       | xxl      |
-| desktopL   | xl       | xxl      |
-| desktop4k  | xl       | xxl      |
+| V2        | V3 max  | V3 min  |
+| --------- | ------- | ------- |
+| mobileS   | xxs-max | xxs-min |
+| mobileM   | xs-max  | xs-min  |
+| mobileL   | sm-max  | sm-min  |
+| tablet    | lg-max  | md-min  |
+| desktopM  | xl-max  | xl-min  |
+| desktopL  | xxl-max | xxl-min |
+| desktop4k | xxl-max | xxl-min |
 
 ## Navbar
 

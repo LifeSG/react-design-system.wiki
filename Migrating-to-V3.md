@@ -377,7 +377,7 @@ Generally, you can map `MediaQuery` usage as such:
 | MaxWidth.mobileL   | MaxWidth["sm"]  |
 | MaxWidth.tablet    | MaxWidth["lg"]  |
 | MaxWidth.desktopM  | MaxWidth["xl"]  |
-| MaxWidth.desktopL  | MaxWidth["xxl"] |
+| MaxWidth.desktopL  | -               |
 | MaxWidth.desktop4k | -               |
 | MinWidth.mobileS   | MinWidth["xs"]  |
 | MinWidth.mobileM   | MinWidth["sm"]  |

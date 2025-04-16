@@ -108,6 +108,7 @@ Switch to the new design tokens and remove references to the deprecated V2 token
 * [Deprecated V2 modules](#deprecated-v2-modules)
 * [Variable fonts and `!important`](#variable-fonts-and-important)
 * [Pixels vs rem for spacing](#pixels-vs-rem-for-spacing)
+* [Border and border radius](#border-and-border-radius)
 
 **Modules**
 * [Color](#color)
@@ -201,6 +202,21 @@ const Row = styled.div`
 While it is tempting to simply specify `gap: 8px`, we recommend using the tokens for the potential use cases:
 1. Switching to `rem` units if you find that this works better for your project (not supported yet - feel feel to raise a PR!)
 2. You need to rescale the spacing
+
+## Border and border radius
+
+Use the new `Border` and `Radius` tokens to define your border styles.
+
+[Documentation](https://designsystem.life.gov.sg/react/v3/index.html?path=/docs/foundations-border-introduction--docs)
+
+```
+import { Border, Colour, Radius } from "@lifesg/react-design-system/theme";
+
+const ExampleComponent = styled.div`
+  border: ${Border["width-010"]} ${Border.solid} ${Colour["border"]};
+  border-radius: ${Radius["sm"]};
+`;
+```
 
 ## Color
 

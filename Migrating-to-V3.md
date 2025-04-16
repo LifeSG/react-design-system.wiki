@@ -123,6 +123,7 @@ Switch to the new design tokens and remove references to the deprecated V2 token
 * [TextList](#textlist)
 * [TextStyleHelper](#textstylehelper)
 * [Theme](#theme)
+* [Transition](#transition)
 
 # Changes
 
@@ -587,3 +588,29 @@ Select codemods to run:
   ```
 
 - If you use a customised theme, it has to be updated to match [`ThemeSpec`](https://github.com/LifeSG/react-design-system/blob/master/src/theme/types.ts#L71)
+
+## Transition
+
+This module is deprecated and replaced with the new Motion tokens to control the duration and easing separately.
+
+**V2 usage**
+
+```tsx
+import { Transition } from "@lifesg/react-design-system/transition";
+
+export const ExampleComponent = styled.div`
+  transition: ${Transition.Base};
+`
+```
+
+**V3 usage**
+
+[Documentation](https://designsystem.life.gov.sg/react/v3/index.html?path=/docs/foundations-motion-introduction--docs)
+
+```tsx
+import { Motion } from "@lifesg/react-design-system/theme";
+
+export const ExampleComponent = styled.div`
+  transition: all ${Motion["duration-250"]} ${Motion["ease-default"]};
+`
+```

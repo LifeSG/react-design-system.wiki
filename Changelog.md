@@ -20,6 +20,18 @@ Template. Keep at top
 
 -->
 
+## v3.0.0-alpha.7
+
+### 🖌️ Style fixes
+
+- Update PA tokens
+
+### 🐞 Bug fixes
+
+- Add `TextList` to the top-level exports
+
+---
+
 ## v3.0.0-alpha.6
 
 - Codemod enhancements

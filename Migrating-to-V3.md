@@ -491,6 +491,13 @@ import { Typography } from "@lifesg/react-design-system/typography";
 
 - Headings are no longer bolded by default. The `weight` prop must be explicitly set.
 - Numeric values are no longer supported for the `weight` prop. Only `regular`, `semibold`, `bold` and `light` are accepted.
+  | V2  | V3       |
+  | --- | -------- |
+  | 300 | light    |
+  | 400 | regular  |
+  | 600 | semibold |
+  | 700 | bold     |
+  | 900 | bold     |
 - As a general rule of thumb, V2 can be mapped to V3 as follows:
 
   | V2        | V3         | `weight` |

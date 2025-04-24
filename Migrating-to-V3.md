@@ -299,7 +299,7 @@ Select codemods to run:
   | tablet  | 8          | lg     | 12         |
   | desktop | 12         | xl-xxl | 12         |
 
-- The `Layout.ColDiv` column props have been updated to match the new breakpoints.
+- The `Layout.ColDiv` column props have been updated to match the new breakpoints. Adjust the column counts accordingly.
 
   ```diff
   import { Layout } from "@lifesg/react-design-system/layout";
@@ -326,6 +326,15 @@ Select codemods to run:
   | tabletCols  | mdCols/lgCols |
   | desktopCols | xlCols        |
 
+  The column values can be roughly mapped based on the following algorithm. Do check that the end result is visually correct.
+
+  | V3      | value                                                                                                              |
+  |---------|--------------------------------------------------------------------------------------------------------------------|
+  | xxsCols | `mobileCols * 2`                                                                                                   |
+  | mdCols  | if `tabletCols` is set, `tabletCols`                                                                               |
+  | lgCols  | if `tabletCols` is set, `tabletCols / 2 * 3`; if both `tabletCols` and `desktopCols` are not set, `mobileCols * 3` |
+  | xlCols  | `desktopCols`                                                                                                      |
+  
 **Codemod**
 
 A codemod is available to migrate to the equivalent V3 import and new column props. However, you'll need to manually update the column count.

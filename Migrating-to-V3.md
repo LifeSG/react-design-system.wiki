@@ -332,7 +332,7 @@ Select codemods to run:
   |---------|--------------------------------------------------------------------------------------------------------------------|
   | xxsCols | `mobileCols * 2`                                                                                                   |
   | mdCols  | if `tabletCols` is set, `tabletCols`                                                                               |
-  | lgCols  | if `tabletCols` is set, `tabletCols / 2 * 3`; if both `tabletCols` and `desktopCols` are not set, `mobileCols * 3` |
+  | lgCols  | if `tabletCols` is set, `tabletCols / 2 * 3`; <br/>if both `tabletCols` and `desktopCols` are not set, `mobileCols * 3` |
   | xlCols  | `desktopCols`                                                                                                      |
   
 **Codemod**

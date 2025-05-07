@@ -20,6 +20,22 @@ Template. Keep at top
 
 -->
 
+## v3.0.0-alpha.8
+
+### 🎉 New features
+
+- `TimeTable` enhancements
+  - Add `pending` row cell status
+  - Automatically block the entire row if it has no entries and `rowMinTime` and `rowMaxTime` are not set
+  - Handle slots in 15 minute intervals, automatically rounding non-standard times
+  - Update left border colour
+
+### 🐞 Bug fixes
+
+- Resolve React 18+ spread key warning in unit tests for `InputSelect`, `MultiSelect`, `NestedSelect`, and `NestedMultiSelect`
+
+---
+
 ## v3.0.0-alpha.7
 
 ### 🖌️ Style fixes

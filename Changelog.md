@@ -20,6 +20,10 @@ Template. Keep at top
 
 -->
 
+## Other links
+
+[V2 changelog](https://github.com/LifeSG/react-design-system/wiki/Changelog-v2)
+
 ## v3.0.0-alpha.8
 
 ### 🎉 New features

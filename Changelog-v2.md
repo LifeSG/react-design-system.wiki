@@ -33,3 +33,4 @@ Template. Keep at top
 ### 🐞 Bug fixes
 
 - Check nullish refs
+- Resolve React 18+ spread key warning in unit tests for `InputSelect`, `MultiSelect`, `NestedSelect`, and `NestedMultiSelect`

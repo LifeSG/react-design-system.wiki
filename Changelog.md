@@ -1,3 +1,7 @@
+## Other links
+
+[V2 changelog](https://github.com/LifeSG/react-design-system/wiki/Changelog-v2) | [V3 migration guide](https://github.com/LifeSG/react-design-system/wiki/Migrating-to-V3)
+
 <!--
 
 Template. Keep at top
@@ -20,9 +24,23 @@ Template. Keep at top
 
 -->
 
-## Other links
+## v3.0.0-alpha.9
 
-[V2 changelog](https://github.com/LifeSG/react-design-system/wiki/Changelog-v2) | [V3 migration guide](https://github.com/LifeSG/react-design-system/wiki/Migrating-to-V3)
+> [!NOTE]
+> - Node 18 reached EOL on 30 Apr 2025. You're recommended to use Node 22 as the minimum version for development
+> - The pipeline has been upgraded to use Node 22
+
+### 🎉 New features
+
+- Introduce `ThemedLoadingSpinner`. [Details](https://designsystem.life.gov.sg/react/index.html?path=/docs/feedback-indicators-animations-overview--docs#themed-loading-spinner)
+- Set up component tokens and introduce tokens for `Button`
+
+### 🖌️ Style fixes
+
+- Update `LoadingSpinner` to remove white background
+- Fix incorrectly migrated breakpoints in `Button` and `Timeline`
+
+---
 
 ## v3.0.0-alpha.8
 

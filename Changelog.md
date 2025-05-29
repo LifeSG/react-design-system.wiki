@@ -24,6 +24,20 @@ Template. Keep at top
 
 -->
 
+## v3.0.0-alpha.10
+
+### 🎉 New features
+
+- Support custom width for `Tab.Item` tab selector
+- Add `maxSelectable` prop to set a maximum number of options that can be selected in `MultiSelect`
+- Support optional description under the default "No results found" display in `InputSelect`, `MultiSelect`, `NestedSelect`, and `NestedMultiSelect`
+
+### 🖌️ Style fixes
+
+- Update PA font tokens
+
+---
+
 ## v3.0.0-alpha.9
 
 > [!NOTE]

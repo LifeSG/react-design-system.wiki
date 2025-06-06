@@ -24,6 +24,21 @@ Template. Keep at top
 
 -->
 
+## v3.0.0-alpha.11
+
+### 🎉 New features
+
+- New `A11yPlayground` theme
+- [a11y] Improve `OtpInput` aria annotations and enhance keyboard navigation
+- [a11y] Improve `Calendar` aria annotations and support keyboard navigation
+
+### 🖌️ Style fixes
+
+- Update `Masthead` to match new SGDS styling and align with current breakpoints
+- Fix missing background for the `current` variant in `Timeline`
+
+---
+
 ## v3.0.0-alpha.10
 
 ### 🎉 New features

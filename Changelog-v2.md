@@ -20,6 +20,22 @@ Template. Keep at top
 
 -->
 
+## v2.12.0
+
+> [!NOTE]
+> - Node 18 reached EOL on 30 Apr 2025. You're recommended to use Node 22 as the minimum version for development
+> - The pipeline has been upgraded to use Node 22
+
+### 🎉 New features
+
+- Support custom width for `Tab.Item` tab selector
+
+### 🖌️ Style fixes
+
+- Match new SGDS Masthead styling
+
+---
+
 ## v2.11.0
 
 ### 🎉 New features

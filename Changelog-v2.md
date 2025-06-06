@@ -32,7 +32,7 @@ Template. Keep at top
 
 ### 🖌️ Style fixes
 
-- Match new SGDS Masthead styling
+- Update `Masthead` to match new SGDS styling
 
 ---
 

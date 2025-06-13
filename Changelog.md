@@ -24,6 +24,23 @@ Template. Keep at top
 
 -->
 
+## v3.0.0-alpha.12
+
+### 🎉 New features
+
+- Expose `dropdownRootNode` for components using Floating UI-based dropdowns:
+  - `DateInput`, `DateRangeInput`
+  - `DateNavigator`
+  - `InputSelect`, `MultiSelect`, `NestedSelect`, `NestedMultiSelect`
+  - `SelectHistogram`
+
+### 🐞 Bug fixes
+
+- Ensure search is case-insensitive in `InputSelect` and `MultiSelect`
+- [a11y] Fix Chrome/Voiceover getting stuck on countdown in `OtpInput`
+
+---
+
 ## v3.0.0-alpha.11
 
 ### 🎉 New features

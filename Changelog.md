@@ -29,7 +29,7 @@ Template. Keep at top
 ### 🎉 New features
 
 - New `SingpassButton` [(details)](https://designsystem.life.gov.sg/react/index.html?path=/docs/selection-and-input-singpassbutton--docs)
-- Dark mode [(details)](https://designsystem.life.gov.sg/react/index.html?path=/docs/foundations-themes-dark-mode--docs)
+- Dark theme [(details)](https://designsystem.life.gov.sg/react/index.html?path=/docs/foundations-themes-dark-mode--docs)
   - New set of semantic colour tokens for dark mode
   - New `DSThemeProvider` to support automatic dark mode based on the user's preferences
   - Support light/dark mode-specific overrides for primitive and semantic colour tokens

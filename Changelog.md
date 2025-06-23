@@ -24,6 +24,31 @@ Template. Keep at top
 
 -->
 
+## v3.0.0-alpha.13
+
+### 🎉 New features
+
+- New `SingpassButton` [(details)](https://designsystem.life.gov.sg/react/index.html?path=/docs/selection-and-input-singpassbutton--docs)
+- Dark mode [(details)](https://designsystem.life.gov.sg/react/index.html?path=/docs/foundations-themes-dark-mode--docs)
+  - New set of semantic colour tokens for dark mode
+  - New `DSThemeProvider` to support automatic dark mode based on the user's preferences
+  - Support light/dark mode-specific overrides for primitive and semantic colour tokens
+
+### 🖌️ Style fixes
+
+- Update minor ui elements to use colour tokens in the following:
+  - `Breadcrumb` fade effect
+  - `Navbar` background
+  - `Tabs` fade effect
+  - `SelectHistogram` text
+
+### 🐞 Bug fixes
+
+- Ensure `Markup` respects the `baseTextColor` prop
+- Fix error in `SelectHistogram`
+
+---
+
 ## v3.0.0-alpha.12
 
 ### 🎉 New features

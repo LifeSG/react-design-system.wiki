@@ -109,6 +109,7 @@ Switch to the new design tokens and remove references to the deprecated V2 token
 * [Variable fonts and `!important`](#variable-fonts-and-important)
 * [Pixels vs rem for spacing](#pixels-vs-rem-for-spacing)
 * [Border and border radius](#border-and-border-radius)
+* [Dark mode](#dark-mode)
 
 **Modules**
 * [Color](#color)
@@ -217,6 +218,22 @@ const ExampleComponent = styled.div`
   border-radius: ${Radius["sm"]};
 `;
 ```
+
+## Dark mode
+
+_Available in v3.0.0-alpha.13_
+
+Use the new DSThemeProvider to get automatic light/dark mode switching based on the user's current system preference. This is a drop-in replacement to the existing `styled-components` ThemeProvider.
+
+```
+import { DSThemeProvider, LifeSGTheme } from "@lifesg/react-design-system/theme";
+
+<DSThemeProvider theme={LifeSGTheme}>
+  <Component />
+</DSThemeProvider>
+```
+
+You can still use the existing ThemeProvider if you do not need dark mode.
 
 ## Color
 
@@ -594,7 +611,9 @@ If you were using `TextStyleHelper.getDisplayStyle()`:
     overflow: hidden;
    ```
 
-**Codemod (v3.0.0-alpha.6)**
+**Codemod**
+
+_Available in v3.0.0-alpha.6_
 
 A codemod is available to migrate `TextStyleHelper.getTextStyle()` to the equivalent V3 Font token. You'll need to manually update remaining references to `TextStyleHelper`.
 

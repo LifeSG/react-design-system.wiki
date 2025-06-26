@@ -20,6 +20,14 @@ Template. Keep at top
 
 -->
 
+## v2.13.0
+
+### 🎉 New features
+
+- Add `showResourceAddon` prop to `Footer` to render additional content for MyLegacy
+
+---
+
 ## v2.12.0
 
 > [!NOTE]

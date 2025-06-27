@@ -24,6 +24,19 @@ Template. Keep at top
 
 -->
 
+## v3.0.0-alpha.14
+
+### 🎉 New features
+
+- New SupportGoWhere theme
+- Add component tokens for A11y Playground
+
+### 🐞 Bug fixes
+
+- Upgrade to fabric 6 to resolve error in `ESignature` when `unsafe-eval` is not enabled in CSP
+
+---
+
 ## v3.0.0-alpha.13
 
 ### 🎉 New features

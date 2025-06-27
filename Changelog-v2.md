@@ -22,6 +22,14 @@ Template. Keep at top
 
 ## v2.13.0
 
+### 🐞 Bug fixes
+
+- Upgrade to fabric 6 to resolve error in `ESignature` when `unsafe-eval` is not enabled in CSP
+
+---
+
+## v2.13.0
+
 ### 🎉 New features
 
 - Add `showResourceAddon` prop to `Footer` to render additional content for MyLegacy

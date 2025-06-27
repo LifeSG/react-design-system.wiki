@@ -28,7 +28,7 @@ Template. Keep at top
 
 ### 🎉 New features
 
-- New SupportGoWhere theme
+- New `SupportGoWhere` theme
 - Add component tokens for A11y Playground
 
 ### 🐞 Bug fixes

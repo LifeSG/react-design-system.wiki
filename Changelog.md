@@ -33,7 +33,7 @@ Template. Keep at top
 ### 🖌️ Style fixes
 
 - Use colour token for secondary `Button` background
-- Add missing radius tokens
+- Add missing radius token usage in components
 
 ### 🐞 Bug fixes
 

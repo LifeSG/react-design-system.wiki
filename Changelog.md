@@ -24,6 +24,23 @@ Template. Keep at top
 
 -->
 
+## v3.0.0-alpha.15
+
+### 🎉 New features
+
+- [a11y] Improve `DateInput` and `DateRangeInput` aria annotations and enhance keyboard navigation
+
+### 🖌️ Style fixes
+
+- Use colour token for secondary `Button` background
+- Add missing radius tokens
+
+### 🐞 Bug fixes
+
+- [a11y] Make collapsed accordion items inaccessible
+
+---
+
 ## v3.0.0-alpha.14
 
 ### 🎉 New features

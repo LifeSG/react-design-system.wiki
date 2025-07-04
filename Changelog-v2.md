@@ -20,6 +20,14 @@ Template. Keep at top
 
 -->
 
+## v2.13.2
+
+### 🖌️ Style fixes
+
+- Update spacing between `Footer` resource items
+
+---
+
 ## v2.13.1
 
 ### 🐞 Bug fixes

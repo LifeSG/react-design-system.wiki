@@ -373,6 +373,8 @@ Select codemods to run:
 
 ## MediaQuery
 
+- This token is now a function instead of a static string to support themed breakpoints. If you are using this in a styled component, make sure it is wrapped in the top-level `styled` or `css`
+
 **V2 usage**
 
 ```
@@ -388,6 +390,13 @@ const ExampleComponent = styled.div`
   ${MediaQuery.MaxWidth.tablet} {
     background-color: purple;
   }
+
+  ${props => props.$success && `
+    ${MediaQuery.MaxWidth.tablet} {
+      background-color: green;
+    }
+  }
+  `
 `;
 ```
 
@@ -407,6 +416,12 @@ const ExampleComponent = styled.div`
 
   ${MediaQuery.MaxWidth.lg} {
     background-color: purple;
+  }
+
+  ${props => props.$success && css`
+    ${MediaQuery.MaxWidth.tablet} {
+      background-color: green;
+    }
   }
 `;
 ```

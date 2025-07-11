@@ -24,6 +24,26 @@ Template. Keep at top
 
 -->
 
+## v3.0.0-alpha.16
+
+### 🎉 New features
+
+- [a11y] Improve `Breadcrumb` and `Button` aria annotations
+- Introduce `focusableWhenDisabled` prop to `Button`
+
+### 🖌️ Style fixes
+
+- Apply border for components with drop shadows in dark mode:
+  - `Card`
+  - `Navbar`
+  - `SmartAppBanner`
+
+### 🐞 Bug fixes
+
+- Fix `Pagination` tooltip position
+
+---
+
 ## v3.0.0-alpha.15
 
 ### 🎉 New features

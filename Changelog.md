@@ -28,7 +28,7 @@ Template. Keep at top
 
 ### 🎉 New features
 
-- [a11y] Improve `Breadcrumb`, `Button` and `Checkbox` aria annotations
+- [a11y] Enhance `Breadcrumb`, `Button`, `Checkbox` and `Tag` aria annotations
 - Introduce `focusableWhenDisabled` prop to `Button`
 
 ### 🖌️ Style fixes

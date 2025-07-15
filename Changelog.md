@@ -41,6 +41,7 @@ Template. Keep at top
 ### 🐞 Bug fixes
 
 - Fix `Pagination` tooltip position
+- Fix small hyperlink mapping in `migrate-text` codemod
 
 ---
 

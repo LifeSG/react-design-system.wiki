@@ -28,7 +28,7 @@ Template. Keep at top
 
 ### 🎉 New features
 
-- [a11y] Improve `Breadcrumb` and `Button` aria annotations
+- [a11y] Improve `Breadcrumb`, `Button` and `Checkbox` aria annotations
 - Introduce `focusableWhenDisabled` prop to `Button`
 
 ### 🖌️ Style fixes
@@ -37,6 +37,7 @@ Template. Keep at top
   - `Card`
   - `Navbar`
   - `SmartAppBanner`
+- Adjust `Pagination` spacing between elements
 
 ### 🐞 Bug fixes
 

@@ -28,8 +28,20 @@ Template. Keep at top
 
 ### 🎉 New features
 
-- [a11y] Enhance `Breadcrumb`, `Button`, `Checkbox` and `Tag` aria annotations
+- [a11y] Improve `Breadcrumb`, `Button`, `Checkbox`, `Navbar` and `Tag` aria annotations
 - Introduce `focusableWhenDisabled` prop to `Button`
+- Support Escape key press to dismiss `Navbar` drawer
+- **[BREAKING]** Pin SGDS `Masthead` to v3 and apply SGDS day and night themes
+
+> [!CAUTION]
+> Breaking changes for `Masthead` and `Navbar` users
+>
+> If your site has previously whitelisted the script url in the Content Security Policy headers, update it to match the new value
+>
+> ```diff
+> - https://cdn.jsdelivr.net/npm/@govtechsg/sgds-web-component/Masthead/index.js
+> + https://cdn.jsdelivr.net/npm/@govtechsg/sgds-web-component@3/components/Masthead/index.umd.js
+> ```
 
 ### 🖌️ Style fixes
 
@@ -37,12 +49,13 @@ Template. Keep at top
   - `Card`
   - `Navbar`
   - `SmartAppBanner`
-- Adjust `Pagination` spacing between elements
+- Adjust spacing between `Pagination` elements
 
 ### 🐞 Bug fixes
 
 - Fix `Pagination` tooltip position
-- Fix small hyperlink mapping in `migrate-text` codemod
+- Fix incorrect `V2_Text.Hyperlink.Small` mapping in `migrate-text` codemod
+- Fix missing styles for `Masthead` in dark mode, causing text to become unreadable
 
 ---
 

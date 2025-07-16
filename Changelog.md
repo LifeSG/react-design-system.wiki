@@ -28,8 +28,10 @@ Template. Keep at top
 
 ### 🎉 New features
 
-- [a11y] Improve `Breadcrumb`, `Button`, `Checkbox`, and `Tag` aria annotations
-- Introduce `focusableWhenDisabled` prop to `Button`
+- [a11y] Improve `Breadcrumb`, `Checkbox`, and `Tag` aria annotations
+- `Button` enhancements
+  - Improve aria annotations
+  - Introduce `focusableWhenDisabled` prop
 - `Navbar` enhancements
   - Improve aria annotations
   - Support Escape key press to dismiss drawer

@@ -28,19 +28,38 @@ Template. Keep at top
 
 ### 🎉 New features
 
-- [a11y] Improve `Breadcrumb`, `Button`, `Checkbox`, `Navbar` and `Tag` aria annotations
+- [a11y] Improve `Breadcrumb`, `Button`, `Checkbox`, and `Tag` aria annotations
 - Introduce `focusableWhenDisabled` prop to `Button`
-- Support Escape key press to dismiss `Navbar` drawer
+- `Navbar` enhancements
+  - Improve aria annotations
+  - Support Escape key press to dismiss drawer
+  - Support custom accessible labels for main header and mobile drawer
 - **[BREAKING]** Pin SGDS `Masthead` to v3 and apply SGDS day and night themes
 
-> [!CAUTION]
-> Breaking changes for `Masthead` and `Navbar` users
+> [!IMPORTANT]
+> Breaking changes for `Masthead` and `Navbar` users:
 >
 > If your site has previously whitelisted the script url in the Content Security Policy headers, update it to match the new value
 >
 > ```diff
 > - https://cdn.jsdelivr.net/npm/@govtechsg/sgds-web-component/Masthead/index.js
 > + https://cdn.jsdelivr.net/npm/@govtechsg/sgds-web-component@3/components/Masthead/index.umd.js
+> ```
+
+- `Accordion` enhancements
+  - Improve aria annotations
+  - **[BREAKING]** Update `Accordion.Item` title to be wrapped in a `<h3>` and `<button>`
+  - Support customisation of heading level
+
+> [!IMPORTANT]
+> Breaking changes for `Accordion` users:
+> 
+> If you are using a custom title, ensure that you are rendering it as a `<span>`
+>
+> ```
+> <Accordion.Item title={<Typography.XL inline>Item title</Typography.XL>}>
+> <Accordion.Item title={<span>Item title</span>}>
+> <Accordion.Item title={<h1 as="span">Item title</h1>}>
 > ```
 
 ### 🖌️ Style fixes

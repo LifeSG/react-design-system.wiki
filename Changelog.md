@@ -24,6 +24,29 @@ Template. Keep at top
 
 -->
 
+## v3.0.0-alpha.17
+
+### 🎉 New features
+
+- New `Badge` component (details)
+- New `Avatar` component (details)
+- Reduced toggle min width to 5rem for `Filter.Checkbox` in mobile view
+- [a11y] Make `DataTable` focusable to support scrolling for keyboard-only users
+- **[WARNING]** Increase `sm-max` breakpoint from `420px` to `480px`
+- Adjust cutover for `md` and `lg` breakpoints to be consistent with other breakpoints
+- [a11y] Improve `Sidenav` aria annotations and enhance keyboard navigation
+
+### 🖌️ Style fixes
+
+- Update `OneService` colour tokens
+- Fix `info-40` and CCube `brand-100` colour tokens
+
+### 🐞 Bug fixes
+
+- Ensure collapsed `Filter.Item` content is inaccessible
+- Fix missing toggles in `Filter.Checkbox` when there are more than 5 but less than 3 rows in mobile view
+
+---
 ## v3.0.0-alpha.16
 
 ### 🎉 New features
@@ -93,7 +116,7 @@ Template. Keep at top
 
 ### 🐞 Bug fixes
 
-- [a11y] Make collapsed accordion items inaccessible
+- Make collapsed `Accordion.Item` content inaccessible
 
 ---
 

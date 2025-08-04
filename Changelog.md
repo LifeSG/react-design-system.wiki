@@ -24,6 +24,39 @@ Template. Keep at top
 
 -->
 
+## v3.0.0-alpha.18
+
+### 🎉 New features
+
+- New `Menu` component ([details](https://designsystem.life.gov.sg/react/index.html?path=/docs/overlays-menu--docs))
+- Support custom label for Done button in `Filter`
+- Add lazy-loading mode for `LinkList`
+- **[WARNING]** Separate subtitle from label container in `Form.Label` to distinguish `aria-labelledby` and `aria-describedby`. This affects all inputs under the `Form` namespace
+- Improve labelling of `Form.DateInput` and `Form.DateRangeInput`
+- `Form.Input`
+  - Improve labelling
+  - **[WARNING]** The input now remains focusable even when disabled
+- `Footer`
+  - Add `showResourceAddon` prop to render additional content for MyLegacy
+  - Switch to fluid layout instead of grid
+- `NotificationBanner`
+  - Support option `icon`
+  - Improve aria annotations
+- `LocalNav`
+  - Improve aria annotations
+  - Support keyboard navigation
+  - **[WARNING]** The `onNavItemSelect` event now includes `React.KeyboardEvent` in addition to `React.MouseEvent`
+- `Toggle`
+  - Improve aria annotations
+  - Add keyboard focus style
+
+### 🖌️ Style fixes
+
+- Fix padding of `LocalNav` link
+- Fix misaligned fade in `Breadcrumb`
+
+---
+
 ## v3.0.0-alpha.17
 
 ### 🎉 New features

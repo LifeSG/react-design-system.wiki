@@ -40,7 +40,7 @@ Template. Keep at top
   - Add `showResourceAddon` prop to render additional content for MyLegacy
   - Switch to fluid layout instead of grid
 - `NotificationBanner`
-  - Support option `icon`
+  - Support optional `icon`
   - Improve aria annotations
 - `LocalNav`
   - Improve aria annotations

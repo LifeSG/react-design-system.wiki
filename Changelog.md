@@ -24,6 +24,19 @@ Template. Keep at top
 
 -->
 
+## v3.0.0-alpha.19
+
+### 🎉 New features
+
+- [a11y] Improve `Footer` aria annotations
+- Introduce `onExpandCollapseChange` prop, called when "Show all"/"Hide all" is toggled in `Accordion`
+
+### 🐞 Bug fixes
+
+- Fix `DateRangeInput` jumping to present month when the date is cleared due to user input or when selecting a start date after the end date
+
+---
+
 ## v3.0.0-alpha.18
 
 ### 🎉 New features
@@ -32,23 +45,23 @@ Template. Keep at top
 - Support custom label for Done button in `Filter`
 - Add lazy-loading mode for `LinkList`
 - **[WARNING]** Separate subtitle from label container in `Form.Label` to distinguish `aria-labelledby` and `aria-describedby`. This affects all inputs under the `Form` namespace
-- Improve labelling of `Form.DateInput` and `Form.DateRangeInput`
+- [a11y] Improve labelling of `Form.DateInput` and `Form.DateRangeInput`
 - `Form.Input`
-  - Improve labelling
+  - [a11y] Improve labelling
   - **[WARNING]** The input now remains focusable even when disabled
 - `Footer`
   - Add `showResourceAddon` prop to render additional content for MyLegacy
   - Switch to fluid layout instead of grid
 - `NotificationBanner`
   - Support optional `icon`
-  - Improve aria annotations
+  - [a11y] Improve aria annotations
 - `LocalNav`
-  - Improve aria annotations
-  - Support keyboard navigation
+  - [a11y] Improve aria annotations
+  - [a11y] Support keyboard navigation
   - **[WARNING]** The `onNavItemSelect` event now includes `React.KeyboardEvent` in addition to `React.MouseEvent`
 - `Toggle`
-  - Improve aria annotations
-  - Add keyboard focus style
+  - [a11y] Improve aria annotations
+  - [a11y] Add keyboard focus style
 
 ### 🖌️ Style fixes
 

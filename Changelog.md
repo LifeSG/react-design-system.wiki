@@ -29,7 +29,7 @@ Template. Keep at top
 ### 🎉 New features
 
 - Add React 19 support
-- **[BREAKING]** Upgrade Styled Components v6. Refer to the [official docs](https://styled-components.com/docs/faqs#what-do-i-need-to-do-to-migrate-to-v6) for migration steps
+- **[BREAKING]** Upgrade Styled Components to v6. Refer to the [official docs](https://styled-components.com/docs/faqs#what-do-i-need-to-do-to-migrate-to-v6) for migration steps
 - New shadow tokens
 - Add SupportGoWhere resources in `Navbar` and `Footer`
 - Support hiding of `Footer` logo
@@ -37,6 +37,7 @@ Template. Keep at top
 - Support custom dropdown labels for `InputSelect`, `MultiSelect`, `NestedSelect`, `NestedMultiSelect`
   - **[WARNING]** The props `noResultsDescription` and `searchPlaceholder` are now under `customLabels`. The original props have been deprecated
 - **[WARNING]** The `Filter` props `headerTitle`, `toggleFilterButtonLabel`, and `doneButtonLabel` are now under `customLabels`. The original props have been deprecated
+- **[BREAKING]** Rename `customLabel` to `customLabels` in `LinkList`
 - [a11y] Improve `Toast` aria annotations and enhance keyboard navigation
 - [a11y] Improve `Pill` aria annotations
 - [a11y] Improve `ProgressIndicator` aria annotations

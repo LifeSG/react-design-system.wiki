@@ -24,6 +24,29 @@ Template. Keep at top
 
 -->
 
+## v3.0.0-alpha.20
+
+### 🎉 New features
+
+- Added React 19 support
+- **[BREAKING]** Styled Components upgraded to v6. Refer to the [official docs](https://styled-components.com/docs/faqs#what-do-i-need-to-do-to-migrate-to-v6) for migration steps
+- New shadow tokens
+- Add SupportGoWhere resources in `Navbar` and `Footer`
+- Support hiding of `Footer` logo
+- Support custom `fadeColor` in `Tab`
+- Support custom dropdown labels for `InputSelect`, `MultiSelect`, `NestedSelect`, `NestedMultiSelect`
+  - **[WARNING]** The props `noResultsDescription` and `searchPlaceholder` are now under `customLabels`. The original props have been deprecated
+- **[WARNING]** The `Filter` props `headerTitle`, `toggleFilterButtonLabel`, and `doneButtonLabel` are now under `customLabels`. The original props have been deprecated
+- [a11y] Improve `Toast` aria annotations and enhance keyboard navigation
+- [a11y] Improve `Pill` aria annotations
+- [a11y] Improve `ProgressIndicator` aria annotations
+
+### 🐞 Bug fixes
+
+- Fix unresponsive `Toggle` on iOS devices
+
+---
+
 ## v3.0.0-alpha.19
 
 ### 🎉 New features

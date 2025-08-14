@@ -110,6 +110,7 @@ Switch to the new design tokens and remove references to the deprecated V2 token
 * [Pixels vs rem for spacing](#pixels-vs-rem-for-spacing)
 * [Border and border radius](#border-and-border-radius)
 * [Dark mode](#dark-mode)
+* [Styled Components v6](#styled-components-v6)
 
 **Modules**
 * [Color](#color)
@@ -234,6 +235,12 @@ import { DSThemeProvider, LifeSGTheme } from "@lifesg/react-design-system/theme"
 ```
 
 You can still use the existing ThemeProvider if you do not need dark mode.
+
+## Styled Components v6
+
+_Available in v3.0.0-alpha.20_
+
+Refer to the [official docs](https://styled-components.com/docs/faqs#what-do-i-need-to-do-to-migrate-to-v6) for the breaking changes and migration steps.
 
 ## Color
 

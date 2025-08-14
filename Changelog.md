@@ -28,8 +28,8 @@ Template. Keep at top
 
 ### 🎉 New features
 
-- Added React 19 support
-- **[BREAKING]** Styled Components upgraded to v6. Refer to the [official docs](https://styled-components.com/docs/faqs#what-do-i-need-to-do-to-migrate-to-v6) for migration steps
+- Add React 19 support
+- **[BREAKING]** Upgrade Styled Components v6. Refer to the [official docs](https://styled-components.com/docs/faqs#what-do-i-need-to-do-to-migrate-to-v6) for migration steps
 - New shadow tokens
 - Add SupportGoWhere resources in `Navbar` and `Footer`
 - Support hiding of `Footer` logo

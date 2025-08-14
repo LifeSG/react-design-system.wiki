@@ -118,6 +118,7 @@ Switch to the new design tokens and remove references to the deprecated V2 token
 * [Footer](#footer)
 * [Layout](#layout)
 * [Markup](#markup)
+* [Masthead](#masthead)
 * [MediaQuery](#mediaquery)
 * [MediaWidths](#mediawidths)
 * [Navbar](#navbar)
@@ -378,6 +379,17 @@ Select codemods to run:
   + type TypographySizeType = "heading-xxl" | "heading-xl" | "heading-lg" | "heading-md" | "heading-sm" | "heading-xs" | "body-baseline" | "body-md" | "body-sm" | "body-xs";
   ```
 
+## Masthead
+
+_Available in v3.0.0-alpha.16_
+
+- The masthead is now pinned to SGDS v3. If your site has previously whitelisted the script url in the Content Security Policy headers, update it:
+  
+  ```diff
+  -https://cdn.jsdelivr.net/npm/@govtechsg/sgds-web-component/Masthead/index.js
+  +https://cdn.jsdelivr.net/npm/@govtechsg/sgds-web-component@3/components/Masthead/index.umd.js
+  ```
+
 ## MediaQuery
 
 - This token is now a function instead of a static string to support themed breakpoints. If you are using this in a styled component, make sure it is wrapped in the top-level `styled` or `css`
@@ -504,6 +516,15 @@ Generally, you can map the breakpoints as such:
 ## Navbar
 
 - `NavItemLinkProps` now inherits `TypographyLinkProps`.
+
+_Available in v3.0.0-alpha.16_
+
+- The masthead is now pinned to SGDS v3. If your site has previously whitelisted the script url in the Content Security Policy headers (for example, in your next.config.js), update it:
+  
+  ```diff
+  -https://cdn.jsdelivr.net/npm/@govtechsg/sgds-web-component/Masthead/index.js
+  +https://cdn.jsdelivr.net/npm/@govtechsg/sgds-web-component@3/components/Masthead/index.umd.js
+  ```
 
 ## NotificationBanner
 

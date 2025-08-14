@@ -46,6 +46,19 @@ Template. Keep at top
 
 - Fix unresponsive `Toggle` on iOS devices
 
+> [!IMPORTANT]
+> Known issues with styled-components v6
+> 1) If you’re using pseudo-classes or pseudo-elements, make sure they they are prefixed with `&`. You can search by this regex `\s+:?:[a-zA-Z0-9]` in your codebase. For example:
+> ```diff
+> -:hover { }
+> -::before { }
+> +&:hover { }
+> +&::before { }
+> ```
+> 
+>
+> 2) If you’re using jest-dom `expect().toHaveStyle()`, your tests may now fail due to extra whitespace, please update your assertions accordingly
+
 ---
 
 ## v3.0.0-alpha.19

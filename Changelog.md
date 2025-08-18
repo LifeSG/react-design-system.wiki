@@ -50,10 +50,10 @@ Template. Keep at top
 > Known issues with styled-components v6
 > 1) If you’re using pseudo-classes or pseudo-elements, make sure they they are prefixed with `&`. You can search by this regex `\s+:?:[a-zA-Z0-9]` in your codebase. For example:
 > ```diff
-> -:hover { }
-> -::before { }
-> +&:hover { }
-> +&::before { }
+> - :hover { }
+> - ::before { }
+> + &:hover { }
+> + &::before { }
 > ```
 > 
 >

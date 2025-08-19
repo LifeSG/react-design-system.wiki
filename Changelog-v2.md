@@ -22,6 +22,14 @@ Template. Keep at top
 
 ## v2.13.2
 
+### 🐞 Bug fixes
+
+- Fix unresponsive `Toggle` on iOS devices
+
+---
+
+## v2.13.2
+
 ### 🖌️ Style fixes
 
 - Update spacing between `Footer` resource items

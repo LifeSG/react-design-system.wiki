@@ -20,7 +20,7 @@ Template. Keep at top
 
 -->
 
-## v2.13.2
+## v2.13.3
 
 ### 🐞 Bug fixes
 

@@ -24,6 +24,24 @@ Template. Keep at top
 
 -->
 
+## v3.0.0-alpha.21
+
+### 🎉 New features
+
+- [a11y] Improve `BoxContainer` aria annotations
+- [a11y] Improve `FileUpload` aria annotations
+- [a11y] Improve `Pagination` aria annotations
+- [a11y] Improve `Filter` aria annotations and focus trapping
+
+### 🐞 Bug fixes
+
+- Gracefully handle missing icon for `ButtonWithIcon`
+- Resolve unknown prop warnings on styled components by marking props as transient
+- Fix issue where the polymorphic `as` prop was not respected by `Typography`
+- Resolve `act()` warnings in unit tests
+
+---
+
 ## v3.0.0-alpha.20
 
 ### 🎉 New features

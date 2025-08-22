@@ -31,7 +31,7 @@ Template. Keep at top
 - [a11y] Improve `BoxContainer` aria annotations
 - [a11y] Improve `FileUpload` aria annotations
 - [a11y] Improve `Pagination` aria annotations
-- [a11y] Improve `Filter` aria annotations and focus trapping
+- [a11y] Improve `Filter` aria annotations and add focus trapping in mobile modal
 
 ### 🐞 Bug fixes
 

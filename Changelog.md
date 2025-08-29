@@ -24,6 +24,22 @@ Template. Keep at top
 
 -->
 
+## v3.0.0-alpha.22
+
+### 🎉 New features
+
+- New Schedule component
+- Support custom clear button label in `Filter`
+- Support custom/safe area insets in `FullscreenImageCarousel`
+- **[WARNING]** Replace `listStyleWidth` with `dropdownWidth` to customise the width of the dropdowns in `InputSelect`, `MultiSelect`, `NestedSelect`, and `NestedMultiSelect`
+- **[WARNING]** Increase `lg` breakpoint from `1024px` to `1200px`
+
+### 🖌️ Style fixes
+
+- Disable active/hover states for `Button`, `Checkbox`, `RadioButton` and `Toggle` on devices where the primary pointer is not `fine`
+
+---
+
 ## v3.0.0-alpha.21
 
 ### 🎉 New features

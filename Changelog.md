@@ -28,7 +28,7 @@ Template. Keep at top
 
 ### 🎉 New features
 
-- New Schedule component
+- New `Schedule` component ([details](https://designsystem.life.gov.sg/react/index.html?path=/docs/selection-and-input-schedule--schedule))
 - Support custom clear button label in `Filter`
 - Support custom/safe area insets in `FullscreenImageCarousel`
 - Introduce `onModalOpen` to `Filter`

@@ -31,6 +31,7 @@ Template. Keep at top
 - New Schedule component
 - Support custom clear button label in `Filter`
 - Support custom/safe area insets in `FullscreenImageCarousel`
+- Introduce `onModalOpen` to `Filter`
 - **[WARNING]** Replace `listStyleWidth` with `dropdownWidth` to customise the width of the dropdowns in `InputSelect`, `MultiSelect`, `NestedSelect`, and `NestedMultiSelect`
 - **[WARNING]** Increase `lg` breakpoint from `1024px` to `1200px`
 

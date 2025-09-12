@@ -41,7 +41,7 @@ Template. Keep at top
 ### 🐞 Bug fixes
 
 - Resolve "A callback ref should not return a function" warning on React 18
-- **[WARNING]** Add alternative scroll lock method on iOS for `Overlay` and `Modal`
+- **[WARNING]** Add alternative scroll lock method on iOS for `Overlay` and `Modal`. As a side effect, it hides the visible page content behind the status bar and tab bar reported in iOS 26.
 
 ---
 

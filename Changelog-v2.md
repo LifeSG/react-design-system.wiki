@@ -24,7 +24,7 @@ Template. Keep at top
 
 ### 🐞 Bug fixes
 
-- **[WARNING]** Add alternative scroll lock method on iOS for Overlay and Modal
+- **[WARNING]** Add alternative scroll lock method on iOS for `Overlay` and `Modal`
 
 ---
 

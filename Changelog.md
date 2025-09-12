@@ -24,6 +24,27 @@ Template. Keep at top
 
 -->
 
+## v3.0.0-alpha.23
+
+### 🎉 New features
+
+- [a11y] Improve `Alert` accessibility
+- [a11y] Improve `Drawer` accessibility and add focus trapping
+- [a11y] Improve `CountdownTimer` accessibility
+- Add prefix option to `OTPInput`
+- Support custom/safe area insets in `Filter` mobile mode
+
+### 🖌️ Style fixes
+
+- Fix some text styles not being applied
+
+### 🐞 Bug fixes
+
+- Resolve "A callback ref should not return a function" warning on React 18
+- **[WARNING]** Add alternative scroll lock method on iOS for `Overlay` and `Modal`
+
+---
+
 ## v3.0.0-alpha.22
 
 ### 🎉 New features
@@ -45,10 +66,10 @@ Template. Keep at top
 
 ### 🎉 New features
 
-- [a11y] Improve `BoxContainer` aria annotations
-- [a11y] Improve `FileUpload` aria annotations
-- [a11y] Improve `Pagination` aria annotations
-- [a11y] Improve `Filter` aria annotations and add focus trapping in mobile modal
+- [a11y] Improve `BoxContainer` accessibility
+- [a11y] Improve `FileUpload` accessibility
+- [a11y] Improve `Pagination` accessibility
+- [a11y] Improve `Filter` accessibility and add focus trapping in mobile modal
 
 ### 🐞 Bug fixes
 
@@ -73,9 +94,9 @@ Template. Keep at top
   - **[WARNING]** The props `noResultsDescription` and `searchPlaceholder` are now under `customLabels`. The original props have been deprecated
 - **[WARNING]** The `Filter` props `headerTitle`, `toggleFilterButtonLabel`, and `doneButtonLabel` are now under `customLabels`. The original props have been deprecated
 - **[BREAKING]** Rename `customLabel` to `customLabels` in `LinkList`
-- [a11y] Improve `Toast` aria annotations and enhance keyboard navigation
-- [a11y] Improve `Pill` aria annotations
-- [a11y] Improve `ProgressIndicator` aria annotations
+- [a11y] Improve `Toast` accessibility and enhance keyboard navigation
+- [a11y] Improve `Pill` accessibility
+- [a11y] Improve `ProgressIndicator` accessibility
 
 ### 🐞 Bug fixes
 
@@ -100,7 +121,7 @@ Template. Keep at top
 
 ### 🎉 New features
 
-- [a11y] Improve `Footer` aria annotations
+- [a11y] Improve `Footer` accessibility
 - Introduce `onExpandCollapseChange` prop, called when "Show all"/"Hide all" is toggled in `Accordion`
 
 ### 🐞 Bug fixes
@@ -126,13 +147,13 @@ Template. Keep at top
   - Switch to fluid layout instead of grid
 - `NotificationBanner`
   - Support optional `icon`
-  - [a11y] Improve aria annotations
+  - [a11y] Improve accessibility
 - `LocalNav`
-  - [a11y] Improve aria annotations
+  - [a11y] Improve accessibility
   - [a11y] Support keyboard navigation
   - **[WARNING]** The `onNavItemSelect` event now includes `React.KeyboardEvent` in addition to `React.MouseEvent`
 - `Toggle`
-  - [a11y] Improve aria annotations
+  - [a11y] Improve accessibility
   - [a11y] Add keyboard focus style
 
 ### 🖌️ Style fixes
@@ -152,7 +173,7 @@ Template. Keep at top
 - New `Avatar` component ([details](https://designsystem.life.gov.sg/react/index.html?path=/docs/navigation-avatar--docs))
 - Reduced toggle min width to 5rem for `Filter.Checkbox` in mobile view
 - [a11y] Make `DataTable` focusable to support scrolling for keyboard-only users
-- [a11y] Improve `Sidenav` aria annotations and enhance keyboard navigation
+- [a11y] Improve `Sidenav` accessibility and enhance keyboard navigation
 
 ### 🖌️ Style fixes
 
@@ -170,12 +191,12 @@ Template. Keep at top
 
 ### 🎉 New features
 
-- [a11y] Improve `Breadcrumb`, `Checkbox`, and `Tag` aria annotations
+- [a11y] Improve `Breadcrumb`, `Checkbox`, and `Tag` accessibility
 - `Button` enhancements
-  - Improve aria annotations
+  - Improve accessibility
   - Introduce `focusableWhenDisabled` prop
 - `Navbar` enhancements
-  - Improve aria annotations
+  - Improve accessibility
   - Support Escape key press to dismiss drawer
   - Support custom accessible labels for main header and mobile drawer
 - **[BREAKING]** Pin SGDS `Masthead` to v3 and apply SGDS day and night themes
@@ -226,7 +247,7 @@ Template. Keep at top
 
 ### 🎉 New features
 
-- [a11y] Improve `DateInput` and `DateRangeInput` aria annotations and enhance keyboard navigation
+- [a11y] Improve `DateInput` and `DateRangeInput` accessibility and enhance keyboard navigation
 
 ### 🖌️ Style fixes
 
@@ -299,8 +320,8 @@ Template. Keep at top
 ### 🎉 New features
 
 - New `A11yPlayground` theme
-- [a11y] Improve `OtpInput` aria annotations and enhance keyboard navigation
-- [a11y] Improve `Calendar` aria annotations and support keyboard navigation
+- [a11y] Improve `OtpInput` accessibility and enhance keyboard navigation
+- [a11y] Improve `Calendar` accessibility and support keyboard navigation
 
 ### 🖌️ Style fixes
 

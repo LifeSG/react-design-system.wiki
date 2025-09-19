@@ -24,6 +24,23 @@ Template. Keep at top
 
 -->
 
+## v3.0.0-alpha.24
+
+### 🎉 New features
+
+- Support contain-agnostic `UneditableSection`
+
+### 🖌️ Style fixes
+
+- Update styling of `OtpInput`
+- Add padding to `DataTable` action bar's floating state
+
+### 🐞 Bug fixes
+
+- Sync `Accordion` state between parent and children. "Show/Hide all" button now properly reflects the actual state of all items
+
+---
+
 ## v3.0.0-alpha.23
 
 ### 🎉 New features

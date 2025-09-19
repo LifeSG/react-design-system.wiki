@@ -28,7 +28,7 @@ Template. Keep at top
 
 ### 🎉 New features
 
-- Add `fullWidth` props to support container-agnostic `UneditableSection` without the default `Layout.Content` spacing
+- Add `fullWidth` prop to render `UneditableSection` without the default `Layout.Content` spacing
 
 ### 🖌️ Style fixes
 

@@ -28,7 +28,7 @@ Template. Keep at top
 
 ### 🎉 New features
 
-- Support contain-agnostic `UneditableSection`
+- Support container-agnostic `UneditableSection`
 
 ### 🖌️ Style fixes
 

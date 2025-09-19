@@ -34,6 +34,7 @@ Template. Keep at top
 
 - Update styling of `OtpInput`
 - Add padding to `DataTable` action bar's floating state
+- Restore scrollbar styles in `DataTable` and `Select` pickers
 
 ### 🐞 Bug fixes
 

@@ -35,6 +35,10 @@ Template. Keep at top
   - Comes with improved accessibility and focus trapping
 - **[WARNING]** `ModalAnimationDirection` import has moved from Modal to ModalV2
 - `FullscreenImageCarousel` now applies the bottom inset
+- Enhancement to `InputGroup` list addon variant
+  - Update styling to new card-based dropdown and V3 design
+  - Fix dropdown getting cut off when it exceeds the parent container bounds
+  - Support auto positioning
 
 ### 🖌️ Style fixes
 

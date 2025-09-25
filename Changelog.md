@@ -24,6 +24,26 @@ Template. Keep at top
 
 -->
 
+## v3.0.0-alpha.25
+
+### 🎉 New features
+
+- New `IMDA` theme
+- New `ModalV2` (details)
+  - Provides a new compositional API that lets you combine pre-built content slots
+  - Supports scrolling, compared to V1 where you had to manually handle content overflow
+  - Comes with improved accessibility and focus trapping
+- **[WARNING]** `ModalAnimationDirection` import has moved from Modal to ModalV2
+- `FullscreenImageCarousel` now applies the bottom inset
+- 
+
+### 🖌️ Style fixes
+
+- **[BREAKING]** Standardise all read-only inputs to align left
+- Fix `Sidenav` item hover highlight persisting even after cursor leaves the item
+
+---
+
 ## v3.0.0-alpha.24
 
 ### 🎉 New features

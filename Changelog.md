@@ -35,7 +35,6 @@ Template. Keep at top
   - Comes with improved accessibility and focus trapping
 - **[WARNING]** `ModalAnimationDirection` import has moved from Modal to ModalV2
 - `FullscreenImageCarousel` now applies the bottom inset
-- 
 
 ### 🖌️ Style fixes
 

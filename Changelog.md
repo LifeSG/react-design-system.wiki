@@ -39,6 +39,7 @@ Template. Keep at top
   - Update styling to new card-based dropdown and V3 design
   - Fix dropdown getting cut off when it exceeds the parent container bounds
   - Support auto positioning
+- `PhoneNumberInput` which is based on `InputGroup` also has the above enhancement applied
 
 ### 🖌️ Style fixes
 

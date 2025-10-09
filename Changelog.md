@@ -24,6 +24,31 @@ Template. Keep at top
 
 -->
 
+## v3.0.0-alpha.26
+
+### 🎉 New features
+
+- Add primary colour variant for `Pill` and `Tag`
+- `Filter.Checkbox` enhancements
+  - Support nested options
+  - Use `showAsCheckboxInMobile` to display checkbox list in mobile view
+  - Use `minimisableOptions` to hide the "View more" button
+- Add component token to control `LoadingDotsSpinner` colour
+- [a11y] Improve accessibility of `PhoneNumberInput` and `InputGroup` list variant
+
+
+### 🖌️ Style fixes
+
+- Fix unreadable text in dark mode for read-only `InputGroup` and `PhoneNumberInput`
+
+### 🐞 Bug fixes
+
+- [a11y] Fix label association in `FileUpload`
+- Avoid unmounting `Filter` in mobile
+- Fix persistent scroll lock on iOS when `Overlay`/`Modal` is forcefully unmounted
+
+---
+
 ## v3.0.0-alpha.25
 
 ### 🎉 New features

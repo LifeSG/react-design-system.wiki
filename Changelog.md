@@ -34,6 +34,8 @@ Template. Keep at top
   - Use `showAsCheckboxInMobile` to display checkbox list in mobile view
   - Use `minimisableOptions` to hide the "View more" button
 - Add component token to control `LoadingDotsSpinner` colour
+  - LifeSG theme defaults to `brand-50`
+  - Other themes default to `icon-primary`
 - [a11y] Improve accessibility of `PhoneNumberInput` and `InputGroup` list variant
 
 

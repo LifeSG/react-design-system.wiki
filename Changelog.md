@@ -24,6 +24,22 @@ Template. Keep at top
 
 -->
 
+## v3.0.0-alpha.27
+
+### 🎉 New features
+
+- Update `Navbar` and `Footer` to show IMDA resources for IMDA theme
+- [a11y] Improve `UneditableSection` accessibility
+- [a11y] Improve `RadioButton` accessibility
+- **[BREAKING]** [a11y] Add underline style by default to `Typography.Link` for accessibility
+- Add error icon to error messages across inputs, `FileUpload` and `FileDownload`
+
+### 🖌️ Style fixes
+
+- Extend `FileUpload` mobile layout to `md` to resolve potential overlap issues on smaller viewports
+
+---
+
 ## v3.0.0-alpha.26
 
 ### 🎉 New features

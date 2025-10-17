@@ -29,10 +29,10 @@ Template. Keep at top
 ### 🎉 New features
 
 - Update `Navbar` and `Footer` to show IMDA resources for IMDA theme
+- Add error icon to error messages across inputs, `FileUpload` and `FileDownload`
 - [a11y] Improve `UneditableSection` accessibility
 - [a11y] Improve `RadioButton` accessibility
 - **[BREAKING]** [a11y] Add underline style by default to `Typography.Link` for accessibility
-- Add error icon to error messages across inputs, `FileUpload` and `FileDownload`
 
 ### 🖌️ Style fixes
 

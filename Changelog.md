@@ -36,7 +36,7 @@ Template. Keep at top
 
 ### 🖌️ Style fixes
 
-- Extend `FileUpload` mobile layout to `md` to resolve potential overlap issues on smaller viewports
+- Extend `FileUpload` mobile layout to `md` to resolve UI issues on smaller viewports
 
 ---
 

@@ -20,6 +20,14 @@ Template. Keep at top
 
 -->
 
+## v2.13.5
+
+### 🐞 Bug fixes
+
+- Fix persistent scroll lock on iOS when `Overlay`/`Modal` is forcefully unmounted
+
+---
+
 ## v2.13.4
 
 ### 🐞 Bug fixes

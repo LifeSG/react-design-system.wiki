@@ -32,7 +32,7 @@ Template. Keep at top
 - Add error icon to error messages across inputs, `FileUpload` and `FileDownload`
 - [a11y] Improve `UneditableSection` accessibility
 - [a11y] Improve `RadioButton` accessibility
-- **[BREAKING]** [a11y] Add underline style by default to `Typography.Link` for accessibility
+- **[BREAKING]** [a11y] Add underline style by default to `Typography.Link`. This can be removed by setting `underlineStyle="none"`
 
 ### 🖌️ Style fixes
 

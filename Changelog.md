@@ -24,6 +24,24 @@ Template. Keep at top
 
 -->
 
+## v3.0.0-alpha.28
+
+### 🎉 New features
+
+- [a11y] Improve `IconButton` and `ImageButton` accessibility
+- [a11y] Improve `UnitNumberInput` accessibility
+- New `Table` component to create tables from scratch
+
+### 🖌️ Style fixes
+
+- Let `Masthead` take up the full width when `stretch` is enabled
+
+### 🐞 Bug fixes
+
+- Fix broken IMDA footer links
+
+---
+
 ## v3.0.0-alpha.27
 
 ### 🎉 New features

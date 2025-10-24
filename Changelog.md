@@ -30,7 +30,7 @@ Template. Keep at top
 
 - [a11y] Improve `IconButton` and `ImageButton` accessibility
 - [a11y] Improve `UnitNumberInput` accessibility
-- New `Table` component to create tables from scratch
+- New `Table` component to create tables from scratch ([details](https://designsystem.life.gov.sg/react/index.html?path=/docs/content-table--docs))
 
 ### 🖌️ Style fixes
 

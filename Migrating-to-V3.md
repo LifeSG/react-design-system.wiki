@@ -593,6 +593,7 @@ import { Typography } from "@lifesg/react-design-system/typography";
 ```
 
 - Headings are no longer bolded by default. The `weight` prop must be explicitly set.
+- Links are underlined by default. This can be removed by setting `underlineStyle="none"`.
 - Numeric values are no longer supported for the `weight` prop. Only `regular`, `semibold`, `bold` and `light` are accepted.
   | V2  | V3       |
   | --- | -------- |

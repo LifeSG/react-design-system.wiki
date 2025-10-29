@@ -259,9 +259,13 @@ Known issues with styled-components v6:
 
 ## Read-only inputs
 
+_Available in v3.0.0-alpha.25_
+
 All read-only `Form` inputs have been standardised to align left.
 
 ## Accordion
+
+_Available in v3.0.0-alpha.16_
 
 For improved accessibility, `Accordion.Item` title is now wrapped in a `<h3>` and `<button>`.
 

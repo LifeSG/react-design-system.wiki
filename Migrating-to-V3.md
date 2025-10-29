@@ -111,8 +111,10 @@ Switch to the new design tokens and remove references to the deprecated V2 token
 * [Border and border radius](#border-and-border-radius)
 * [Dark mode](#dark-mode)
 * [Styled Components v6](#styled-components-v6)
+* [Read-only inputs](#read-only-inputs)
 
 **Modules**
+* [Accordion](#accordion)
 * [Color](#color)
 * [ErrorDisplay](#errordisplay)
 * [Footer](#footer)
@@ -242,6 +244,34 @@ You can still use the existing ThemeProvider if you do not need dark mode.
 _Available in v3.0.0-alpha.20_
 
 Refer to the [official docs](https://styled-components.com/docs/faqs#what-do-i-need-to-do-to-migrate-to-v6) for the breaking changes and migration steps.
+
+Known issues with styled-components v6:
+
+1. If you’re using pseudo-classes or pseudo-elements, make sure they they are prefixed with &. You can search by this regex \s+:?:[a-zA-Z0-9] in your codebase. For example:
+```
+- :hover { }
+- ::before { }
++ &:hover { }
++ &::before { }
+```
+
+2. If you’re using `jest-dom` `expect().toHaveStyle()`, your tests may now fail due to extra whitespace. Update your assertions accordingly
+
+## Read-only inputs
+
+All read-only `Form` inputs have been standardised to align left.
+
+## Accordion
+
+For improved accessibility, `Accordion.Item` title is now wrapped in a `<h3>` and `<button>`.
+
+If you are using a custom title, ensure that you are rendering it as a `<span>`
+
+```
+<Accordion.Item title={<Typography.XL inline>Item title</Typography.XL>}>
+<Accordion.Item title={<span>Item title</span>}>
+<Accordion.Item title={<h1 as="span">Item title</h1>}>
+```
 
 ## Color
 

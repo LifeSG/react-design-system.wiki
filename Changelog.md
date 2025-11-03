@@ -24,6 +24,20 @@ Template. Keep at top
 
 -->
 
+## v3.0.0
+
+We have officially released a new major version! 🎉
+
+In V3, we have overhauled the design tokens and expanded theming capabilities!
+
+Refer to this [migration document](https://github.com/LifeSG/react-design-system/wiki/Migrating-to-V3) for the changes that are required to upgrade from v2 to v3.
+
+### Notable changes
+- New design tokens
+- Dark mode
+- Improved accessibility across components
+- Support for React 19 and Styled Components 16
+
 ## v3.0.0-alpha.28
 
 ### 🎉 New features

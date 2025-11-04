@@ -24,6 +24,27 @@ Template. Keep at top
 
 -->
 
+## v3.1.0-canary.1
+
+### 🎉 New features
+
+- New SPF theme
+- New slash separator variant for `Breadcrumb`
+- Enhancement to `PredictiveTextInput`
+  - Update styling to new card-based dropdown and V3 design
+  - Fix dropdown getting cut off when it exceeds the parent container bounds
+  - Support auto positioning
+- [a11y] Improve `Timeline` accessibility
+- [a11y] Improve `Tab` accessibility
+- [a11y] Improve `Popover` accessibility
+- Update `Footer` copyright to be generic by default. The product-specific copyright are unaffected.
+
+### 🖌️ Style fixes
+
+- Clear hover state after `DateInput` calendar is dismissed on mobile
+
+---
+
 ## v3.0.0
 
 We have officially released a new major version! 🎉

@@ -30,14 +30,14 @@ Template. Keep at top
 
 - New SPF theme
 - New slash separator variant for `Breadcrumb`
-- Enhancement to `PredictiveTextInput`
+- Enhancements to `PredictiveTextInput`
   - Update styling to new card-based dropdown and V3 design
   - Fix dropdown getting cut off when it exceeds the parent container bounds
   - Support auto positioning
+  - [a11y] Improve accessibility
 - [a11y] Improve `Timeline` accessibility
 - [a11y] Improve `Tab` accessibility
 - [a11y] Improve `Popover` accessibility
-- [a11y] Improve `PredictiveTextInput` accessibility
 - Update `Footer` copyright to be generic by default. The product-specific copyright are unaffected.
 - Introduce standalone `Filter.Sidebar` and `Filter.Modal`
 

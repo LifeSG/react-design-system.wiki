@@ -37,6 +37,7 @@ Template. Keep at top
 - [a11y] Improve `Timeline` accessibility
 - [a11y] Improve `Tab` accessibility
 - [a11y] Improve `Popover` accessibility
+- [a11y] Improve `PredictiveTextInput` accessibility
 - Update `Footer` copyright to be generic by default. The product-specific copyright are unaffected.
 - Introduce standalone `Filter.Sidebar` and `Filter.Modal`
 

@@ -24,6 +24,18 @@ Template. Keep at top
 
 -->
 
+## v3.1.0-canary.2
+
+### 🎉 New features
+
+- Update PA colour tokens
+
+### 🐞 Bug fixes
+
+- Hide form inputs' error icon when the error message consists of only whitespace
+
+---
+
 ## v3.1.0-canary.1
 
 ### 🎉 New features

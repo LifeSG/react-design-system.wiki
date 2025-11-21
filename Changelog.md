@@ -73,6 +73,8 @@ Refer to this [migration document](https://github.com/LifeSG/react-design-system
 - Improved accessibility across components
 - Support for React 19 and Styled Components 6
 
+---
+
 ## v3.0.0-alpha.28
 
 ### 🎉 New features

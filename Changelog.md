@@ -32,7 +32,7 @@ Template. Keep at top
 
 ### 🐞 Bug fixes
 
-- Hide form inputs' error icon when the error message consists of only whitespace
+- Hide error icon from form inputs when the error message consists of only whitespace
 
 ---
 

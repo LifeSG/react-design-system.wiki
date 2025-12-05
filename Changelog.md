@@ -24,6 +24,20 @@ Template. Keep at top
 
 -->
 
+## v3.1.0-canary.3
+
+### 🎉 New features
+
+- Introduce component tokens for `Navbar` and `Footer`
+- Show scrollbar when text overflows in `Textarea`
+
+### 🐞 Bug fixes
+
+- Resolve `DateInput` becoming uneditable due to stale hover state on Android webview
+- Fix `TimeSlotBar` missing time markers for non-hourly start and end times
+
+---
+
 ## v3.1.0-canary.2
 
 ### 🎉 New features

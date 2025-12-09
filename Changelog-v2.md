@@ -24,7 +24,7 @@ Template. Keep at top
 
 ### 🐞 Bug fixes
 
-- Resolve `DateInput` becoming uneditable due to stale hover state on Android webview
+- Fix stale hover state from `DateInput` calendar on mobile
 
 ---
 

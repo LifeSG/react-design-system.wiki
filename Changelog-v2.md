@@ -20,6 +20,14 @@ Template. Keep at top
 
 -->
 
+## v2.13.6
+
+### 🐞 Bug fixes
+
+- Resolve `DateInput` becoming uneditable due to stale hover state on Android webview
+
+---
+
 ## v2.13.5
 
 ### 🐞 Bug fixes

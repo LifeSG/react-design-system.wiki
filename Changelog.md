@@ -24,6 +24,25 @@ Template. Keep at top
 
 -->
 
+## v3.1.0-canary.4
+
+### 🎉 New features
+
+- Introduce `initialScrollTime` to set the initial scroll position in `TimeTable` and `TimeSlotBar`
+
+### 🖌️ Style fixes
+
+- **[WARNING]** Adjust indentation for `TextList` to be `em`-based to accommodate large font sizes
+
+### 🐞 Bug fixes
+
+- Restore missing props for `Filter`
+- Skip serialisation of JSX element in `FileUpload` error announcement
+- Fix hydration issue due to invalid element nesting when using visually hidden elements
+- Fix transient props warning for `ProgressIndicator`
+
+---
+
 ## v3.1.0-canary.3
 
 ### 🎉 New features

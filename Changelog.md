@@ -24,6 +24,18 @@ Template. Keep at top
 
 -->
 
+## v3.1.0-canary.5 (draft)
+
+### 🐞 Bug fixes
+
+- Set `data-testid` on the top-level container for form inputs
+- `Filter` prop handling
+  - **[WARNING]** Remove unused `insets` prop for `Filter.Sidebar`
+  - Forward `data-testid` and other selectors
+  - Fix passing of `Filter.Modal`-specific props to `Filter.Sidebar`
+
+---
+
 ## v3.1.0-canary.4
 
 ### 🎉 New features

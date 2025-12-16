@@ -28,11 +28,17 @@ Template. Keep at top
 
 ### 🐞 Bug fixes
 
-- Set `data-testid` on the top-level container for form inputs
 - `Filter` prop handling
   - **[WARNING]** Remove unused `insets` prop for `Filter.Sidebar`
-  - Forward `data-testid` and other selectors
-  - Fix passing of `Filter.Modal`-specific props to `Filter.Sidebar`
+  - Forward `className`, `style`, `id` and `data-testid` selectors to the top-level container element
+  - Fix passing of `Filter.Modal`-specific props to `Filter.Sidebar` causing a React warning
+
+### 🔧 Tests
+
+- Set `data-testid` on the top-level container element for `Form` inputs
+- Forward `data-testid` to `Filter`'s top-level container element
+- Forward `data-testid` to `Filter.Sidebar`'s top-level container element (default `filter-desktop`)
+- Forward `data-testid` to `Filter.Modal`'s top-level container element
 
 ---
 
@@ -168,7 +174,6 @@ Refer to this [migration document](https://github.com/LifeSG/react-design-system
   - Other themes default to `icon-primary`
 - [a11y] Improve accessibility of `PhoneNumberInput` and `InputGroup` list variant
 
-
 ### 🖌️ Style fixes
 
 - Fix unreadable text in dark mode for read-only `InputGroup` and `PhoneNumberInput`
@@ -178,6 +183,17 @@ Refer to this [migration document](https://github.com/LifeSG/react-design-system
 - [a11y] Fix label association in `FileUpload`
 - Avoid unmounting `Filter` in mobile
 - Fix persistent scroll lock on iOS when `Overlay`/`Modal` is forcefully unmounted
+
+### 🔧 Tests
+
+- `PhoneNumberInput`
+  - Contact number text field `data-testid`: `"<data-testid>"` → `"input"`
+  - Country code field `data-testid`: `"<data-testid>"` → `"selector"`
+  - Country code field role: `button` → `combobox`
+- `InputGroup` list variant
+  - Text field `data-testid`: `"<data-testid>"` → `"input"`
+  - List dropdown field `data-testid`: `"<data-testid>"` → `"selector"`
+  - List dropdown field role: `button` → `combobox`
 
 ---
 

@@ -24,7 +24,7 @@ Template. Keep at top
 
 -->
 
-## v3.1.0-canary.5 (draft)
+## v3.1.0-canary.5
 
 ### 🐞 Bug fixes
 

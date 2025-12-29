@@ -33,7 +33,7 @@ Template. Keep at top
 ### 🎉 New features
 
 - Add `numeric` variation to `Timeline` component
-- [a11y] Improve label association for select fields: `Form.Select`, `Form.MultiSelect`, `Form.NestedSelect`, `Form.NestedMultiSelect` and `Form.SelectHistogram`
+- [a11y] Improve label association for select-based fields: `Form.Select`, `Form.MultiSelect`, `Form.NestedSelect`, `Form.NestedMultiSelect` and `Form.SelectHistogram`
 - [a11y] Inject `aria-labelledby` into the form element in `Form.CustomField`
 
 ### 🐞 Bug fixes

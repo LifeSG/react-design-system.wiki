@@ -20,9 +20,31 @@ Template. Keep at top
 
 - Type here...
 
+### 🔧 Miscellaneous
+
+- Type here...
+
 ---
 
 -->
+
+## v3.1.0-canary.6
+
+### 🎉 New features
+
+- Add `numeric` variation to `Timeline` component
+- [a11y] Improve label association for select fields: `Form.Select`, `Form.MultiSelect`, `Form.NestedSelect`, `Form.NestedMultiSelect` and `Form.SelectHistogram`
+- [a11y] Inject `aria-labelledby` into the form element in `Form.CustomField`
+
+### 🐞 Bug fixes
+
+- [a11y] Fix incorrect list item index and list size being reported for dropdowns
+
+### 🔧 Miscellaneous
+
+- Set `data-testid` on the top-level container element for `Form.Select`, `Form.MultiSelect`, `Form.NestedSelect`, `Form.NestedMultiSelect` and `Form.SelectHistogram`
+
+---
 
 ## v3.1.0-canary.5
 
@@ -33,9 +55,9 @@ Template. Keep at top
   - Forward `className`, `style`, `id` and `data-testid` selectors to the top-level container element
   - Fix passing of `Filter.Modal`-specific props to `Filter.Sidebar` causing a React warning
 
-### 🔧 Tests
+### 🔧 Miscellaneous
 
-- Set `data-testid` on the top-level container element for `Form` inputs
+- Set `data-testid` on the top-level container element for `Form.Input`, `Form.PhoneNumberInput`, `Form.PredictiveTextInput`, and `Form.UnitNumberInput`
 - Forward `data-testid` to `Filter`'s top-level container element
 - Forward `data-testid` to `Filter.Sidebar`'s top-level container element (default `filter-desktop`)
 - Forward `data-testid` to `Filter.Modal`'s top-level container element

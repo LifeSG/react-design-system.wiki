@@ -20,6 +20,14 @@ Template. Keep at top
 
 -->
 
+## v2.13.7
+
+### 🐞 Bug fixes
+
+- Fix incorrect date displayed in `DateInput` and `DateRangeInput` field while hovering over a date in the calendar when UTC time and system time are on different days
+
+---
+
 ## v2.13.6
 
 ### 🐞 Bug fixes

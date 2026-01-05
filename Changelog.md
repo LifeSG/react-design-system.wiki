@@ -28,6 +28,15 @@ Template. Keep at top
 
 -->
 
+## v3.1.0-canary.7
+
+### 🐞 Bug fixes
+
+- Fix `onBlur` event trigger for `InputGroup` list addon variant
+- Fix incorrect date displayed in `DateInput` field while hovering over a date in the calendar when UTC time and system time are on different days
+
+---
+
 ## v3.1.0-canary.6
 
 ### 🎉 New features

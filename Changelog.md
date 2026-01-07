@@ -28,12 +28,69 @@ Template. Keep at top
 
 -->
 
+## v3.1.0
+
+### 🎉 New features
+
+- New SPF theme
+- New slash separator variant for `Breadcrumb`
+- Enhancements to `PredictiveTextInput`
+  - Update styling to new card-based dropdown and V3 design
+  - Fix dropdown getting cut off when it exceeds the parent container bounds
+  - Support auto positioning
+  - [a11y] Improve accessibility
+- Update `Footer` copyright to be generic by default. The product-specific copyright are unaffected.
+- Introduce standalone `Filter.Sidebar` and `Filter.Modal`
+- Update PA colour tokens
+- Introduce component tokens for `Navbar` and `Footer`
+- Show scrollbar when text overflows in `Textarea`
+- Introduce `initialScrollTime` to set the initial scroll position in `TimeTable` and `TimeSlotBar`
+- Add `numeric` variation to `Timeline` component
+- [a11y] Improve `Timeline` accessibility
+- [a11y] Improve `Tab` accessibility
+- [a11y] Improve `Popover` accessibility
+- [a11y] Improve label association for select-based fields: `Form.Select`, `Form.MultiSelect`, `Form.NestedSelect`, `Form.NestedMultiSelect` and `Form.SelectHistogram`
+- [a11y] Inject `aria-labelledby` into the form element in `Form.CustomField`
+
+### 🖌️ Style fixes
+
+- Clear hover state after `DateInput` calendar is dismissed on mobile
+- **[WARNING]** Adjust indentation for `TextList` to be `em`-based to accommodate large font sizes
+
+### 🐞 Bug fixes
+
+- Hide error icon from form inputs when the error message consists of only whitespace
+- Resolve `DateInput` becoming uneditable due to stale hover state on Android webview
+- Fix `TimeSlotBar` missing time markers for non-hourly start and end times
+- Restore missing props for `Filter`
+- Skip serialisation of JSX element in `FileUpload` error announcement
+- Fix hydration issue due to invalid element nesting when using visually hidden elements
+- Fix transient props warning for `ProgressIndicator`
+- [a11y] Fix incorrect list item index and list size being reported for dropdowns
+- Fix `onBlur` event trigger for `InputGroup` list addon variant
+- Fix incorrect date displayed in `DateInput` and `DateRangeInput` field while hovering over a date in the calendar when UTC time and system time have different days
+- Fix `TimeRangePicker` combobox dropdown not displaying correctly on smaller viewports
+
+### 🔧 Miscellaneous
+
+- Set `data-testid` on the top-level container element for `Form.Input`, `Form.PhoneNumberInput`, `Form.PredictiveTextInput`, `Form.UnitNumberInput`, `Form.Select`, `Form.MultiSelect`, `Form.NestedSelect`, `Form.NestedMultiSelect` and `Form.SelectHistogram`
+- Forward `data-testid` to `Filter`, `Filter.Sidebar` (default `filter-desktop`), and `Filter.Modal`'s top-level container element
+
+---
+
 ## v3.1.0-canary.7
 
 ### 🐞 Bug fixes
 
 - Fix `onBlur` event trigger for `InputGroup` list addon variant
 - Fix incorrect date displayed in `DateInput` and `DateRangeInput` field while hovering over a date in the calendar when UTC time and system time have different days
+
+### 🔧 Miscellaneous
+
+- Set `data-testid` on the top-level container element for `Form.Input`, `Form.PhoneNumberInput`, `Form.PredictiveTextInput`, and `Form.UnitNumberInput`
+- Forward `data-testid` to `Filter`'s top-level container element
+- Forward `data-testid` to `Filter.Sidebar`'s top-level container element (default `filter-desktop`)
+- Forward `data-testid` to `Filter.Modal`'s top-level container element
 
 ---
 

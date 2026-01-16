@@ -28,6 +28,20 @@ Template. Keep at top
 
 -->
 
+## v3.2.0-canary.1
+
+### 🎉 New features
+
+- Add `square-number` variant to `Badge`
+- Support addon for `Tab.Item`
+
+### 🖌️ Style fixes
+
+- Apply viewport-specific spacing for `stretch` layouts (affects `Layout`, `Navbar` and `Masthead`)
+- Fix invalid css from `Border.Util.solid`
+
+---
+
 ## v3.1.0
 
 ### 🎉 New features

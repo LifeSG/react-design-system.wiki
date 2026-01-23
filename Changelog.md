@@ -28,6 +28,19 @@ Template. Keep at top
 
 -->
 
+## v3.2.0-canary.2
+
+### 🎉 New features
+
+- Allow customisation of `TimeTable` cell colours and display style
+- Create new font specs for OneService theme
+
+### 🐞 Bug fixes
+
+- Extend clickable area to entire `Tab` item
+
+---
+
 ## v3.2.0-canary.1
 
 ### 🎉 New features

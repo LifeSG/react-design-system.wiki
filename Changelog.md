@@ -37,7 +37,7 @@ Template. Keep at top
 
 ### 🐞 Bug fixes
 
-- Extend clickable area to entire `Tab` item
+- Extend clickable area to entire width of `Tab.Item` when it is wider than actual label
 
 ---
 

@@ -28,6 +28,19 @@ Template. Keep at top
 
 -->
 
+## v3.2.0-canary.3
+
+### 🖌️ Style fixes
+
+- Apply viewport-specific spacing for `Masthead`'s stretched layout
+
+### 🐞 Bug fixes
+
+- Fix issue where `PredictiveTextInput` does not allow space input
+- Remove unnecessary `aria-labelledby` for an element in `BoxContainer`
+
+---
+
 ## v3.2.0-canary.2
 
 ### 🎉 New features

@@ -28,6 +28,24 @@ Template. Keep at top
 
 -->
 
+## v3.2.0-canary.4
+
+### 🎉 New features
+
+- Add new `OTPVerification` field for inline otp verification
+- Update MyLegacy form typography tokens
+- Support custom upload button label for `FileUpload`
+
+### 🖌️ Style fixes
+
+- Update line height and letter spacing to follow Figma documentation across themes
+
+### 🐞 Bug fixes
+
+- [a11y] Hide `Navbar` item link indicator from screen readers
+
+---
+
 ## v3.2.0-canary.3
 
 ### 🖌️ Style fixes

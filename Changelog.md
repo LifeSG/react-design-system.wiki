@@ -32,7 +32,7 @@ Template. Keep at top
 
 ### 🎉 New features
 
-- Add new `OTPVerification` field for inline otp verification
+- Add new `OTPVerification` field for inline OTP verification of email or phone number. Note that only fixed country codes are supported for phone numbers at the moment
 - Update MyLegacy form typography tokens
 - Support custom upload button label for `FileUpload`
 

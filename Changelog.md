@@ -38,7 +38,7 @@ Template. Keep at top
 
 ### 🖌️ Style fixes
 
-- Update line height and letter spacing to follow Figma documentation across themes
+- Update line height and letter spacing across themes to follow Figma documentation
 
 ### 🐞 Bug fixes
 

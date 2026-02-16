@@ -28,6 +28,19 @@ Template. Keep at top
 
 -->
 
+## v3.2.0-canary.5
+
+### 🎉 New features
+
+- [a11y] Add keyboard navigation for `Menu`
+- Migrate `Navbar` submenu to use `Menu` for desktop
+- [a11y] Improve keyboard navigation for `Navbar` submenu
+- Enhance `TextList.Ul` to accept custom bullet type
+- Add `SGWDigitalLobby` theme
+- Enhance `InputGroup` list variant to support `noBorder`
+
+---
+
 ## v3.2.0-canary.4
 
 ### 🎉 New features

@@ -28,6 +28,39 @@ Template. Keep at top
 
 -->
 
+## v3.2.0
+
+### 🎉 New features
+
+- Add `square-number` variant to `Badge`
+- Support addon for `Tab.Item`
+- Allow customisation of `TimeTable` cell colours and display style
+- Create new font specs for OneService theme
+- Add new `OTPVerification` field for inline OTP verification of email or phone number. Note that only fixed country codes are supported for phone numbers at the moment
+- Update MyLegacy form typography tokens
+- Support custom upload button label for `FileUpload`
+- [a11y] Add keyboard navigation for `Menu`
+- Migrate `Navbar` submenu to use `Menu` for desktop
+- [a11y] Improve keyboard navigation for `Navbar` submenu
+- Enhance `TextList.Ul` to accept custom bullet type
+- Add `SGWDigitalLobby` theme
+- Enhance `InputGroup` list variant to support `noBorder`
+
+### 🖌️ Style fixes
+
+- Apply viewport-specific spacing for `stretch` layouts (affects `Layout`, `Navbar` and `Masthead`)
+- Fix invalid css from `Border.Util.solid`
+- Update line height and letter spacing across themes to follow Figma documentation
+
+### 🐞 Bug fixes
+
+- Extend clickable area to entire width of `Tab.Item` when it is wider than actual label
+- Fix issue where `PredictiveTextInput` does not allow space input
+- [a11y] Remove unnecessary `aria-labelledby` for an element in `BoxContainer`
+- [a11y] Hide `Navbar` item link indicator from screen readers
+
+---
+
 ## v3.2.0-canary.5
 
 ### 🎉 New features

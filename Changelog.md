@@ -44,10 +44,11 @@ Template. Keep at top
 ### 🔧 Miscellaneous
 
 - Migrate Storybook 8 to 10
-- `tsconfig.json` `moduleResolution` updated to bundler
+- Update `tsconfig.json` `moduleResolution` to bundler
 - Bump `fabric` dependency from 6.7.0 to 7.2.0
 
 ---
+
 ## v3.2.0
 
 ### 🎉 New features

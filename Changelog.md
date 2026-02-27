@@ -28,6 +28,25 @@ Template. Keep at top
 
 -->
 
+## v3.3.0-canary.1
+
+> [!NOTE]
+> Storybook was upgraded to v10. Development now requires Node 22 minimum.
+
+### 🎉 New features
+
+- Enhancement to `RangeSelect`
+  - Update styling to new card-based dropdown and V3 design
+  - Fix dropdown getting cut off when it exceeds the parent container bounds
+  - Support auto positioning
+- [a11y] Improve `LinkList` accessibility
+
+### 🔧 Miscellaneous
+
+- Migrate Storybook 8 to 10
+- Bump `fabric` dependency from 6.7.0 to 7.2.0
+
+---
 ## v3.2.0
 
 ### 🎉 New features

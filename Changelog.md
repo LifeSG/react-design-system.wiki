@@ -28,6 +28,17 @@ Template. Keep at top
 
 -->
 
+## v3.3.0-canary.2
+
+### 🎉 New features
+
+- [a11y] Improve `ErrorDisplay` accessibility
+- Enhance `OtpInput` to support external controls
+  - New `otpOnly` prop to hide the action button
+  - New `startCooldown` and `onCountdownChange` methods to control and track the countdown state outside of the component
+
+---
+
 ## v3.3.0-canary.1
 
 > [!NOTE]

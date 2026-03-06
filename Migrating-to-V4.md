@@ -11,3 +11,8 @@ If your project uses V3, follow these steps to install V4.
 ### ErrorDisplay
 
 - Replace usage of `ErrorDisplay.ImagePathAttributes` with `ErrorDisplayImagePathAttributes`
+
+### ThemeProvider
+
+- Usage instructions
+

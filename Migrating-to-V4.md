@@ -8,6 +8,14 @@ If your project uses V3, follow these steps to install V4.
 
 ## Changes
 
+**General**
+
+\<TOC>
+
+**Components**
+
+\<TOC>
+
 ### ErrorDisplay
 
 - Replace usage of `ErrorDisplay.ImagePathAttributes` with `ErrorDisplayImagePathAttributes`
@@ -15,6 +23,21 @@ If your project uses V3, follow these steps to install V4.
 ### ThemeProvider
 
 - Usage instructions
+
+### ThemeSpec object
+
+- Removed
+- No mixing and matching of schemes
+- Use a custom stylesheet or adhoc customisation instead
+
+### Border
+
+- Removed `Border.Util`
+
+### Breakpoint
+
+- Order of media query
+- Extracting the value with useDesignToken
 
 ### Customisation
 #### What changes in V4

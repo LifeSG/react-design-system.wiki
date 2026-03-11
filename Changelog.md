@@ -32,7 +32,7 @@ Template. Keep at top
 
 ### 🎉 New features
 
-- Enhancement to `TimeRangePicker` (dial)
+- Enhancement to `TimeRangePicker` (dial) and `TimePicker`
   - Fix dropdown getting cut off when it exceeds the parent container bounds
   - Support auto positioning
 - [a11y] Improve `MaskedInput` accessibility

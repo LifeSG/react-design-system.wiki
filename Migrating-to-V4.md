@@ -16,19 +16,13 @@ If your project uses V3, follow these steps to install V4.
 
 \<TOC>
 
-### ErrorDisplay
+---
 
-- Replace usage of `ErrorDisplay.ImagePathAttributes` with `ErrorDisplayImagePathAttributes`
+### Extracting design tokens
 
-### ThemeProvider
+- Show example for Colour and useDesignToken
 
-- Usage instructions
-
-### ThemeSpec object
-
-- Removed
-- No mixing and matching of schemes
-- Use a custom stylesheet or adhoc customisation instead
+---
 
 ### Border
 
@@ -36,8 +30,33 @@ If your project uses V3, follow these steps to install V4.
 
 ### Breakpoint
 
-- Order of media query
-- Extracting the value with useDesignToken
+- Show example with useMediaQuery and useDesignToken
+
+### DSThemeProvider
+
+- Removed and replaced with ThemeProvider
+
+### ErrorDisplay
+
+- Replace usage of `ErrorDisplay.ImagePathAttributes` with `ErrorDisplayImagePathAttributes`
+
+### MediaQuery
+
+- Order of media query now matters
+
+### ThemeProvider
+
+- Replaces styled-components ThemeProvider
+- Usage instructions
+  - Wrap your application, typically in the root such as your NextJS `layout.tsx`
+  - Specify theme
+  - Import the corresponding css stylesheet
+
+### ThemeSpec object
+
+- Removed
+- No mixing and matching of schemes
+- Use a custom stylesheet or adhoc customisation instead
 
 ### Customisation
 #### What changes in V4

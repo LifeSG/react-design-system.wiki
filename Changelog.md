@@ -28,6 +28,26 @@ Template. Keep at top
 
 -->
 
+## v3.3.0-canary.3
+
+### 🎉 New features
+
+- Enhancement to `TimeRangePicker` (dial)
+  - Fix dropdown getting cut off when it exceeds the parent container bounds
+  - Support auto positioning
+- [a11y] Improve `MaskedInput` accessibility
+- Support counter offset for `Timeline` numeric variant
+
+### 🐞 Bug fixes
+
+- Fix `PopoverTrigger` dismissing when triggering nested floating content such as other popovers or dropdowns
+
+### 🔧 Miscellaneous
+
+- Set `data-testid` on the top-level container element for `Form.MaskedInput`
+
+---
+
 ## v3.3.0-canary.2
 
 ### 🎉 New features

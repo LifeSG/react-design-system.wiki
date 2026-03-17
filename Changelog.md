@@ -28,6 +28,28 @@ Template. Keep at top
 
 -->
 
+## v3.3.0-canary.4
+
+### 🎉 New features
+
+- [a11y] Improve `FeedbackRating` accessibility
+- [a11y] Improve `TimePicker` and `TimeRangePicker` accessibility
+- [a11y] Improve `RangeSelect` accessibility
+- [a11y] Improve `RangeSlider` and `Slider` accessibility
+- Add `multi` variant to the Calendar to support selection of multiple dates
+- Expose Navbar and Button component tokens
+
+### 🐞 Bug fixes
+
+- Prevent submit behaviour when a button in `OtpVerification` is clicked within a form
+- Fix issue where the page jumps to the top when a modal is forcibly unmounted
+
+### 🔧 Miscellaneous
+
+- Set `data-testid` on the top-level container element for `Form.TimePicker`, `Form.TimeRangePicker`, `Form.RangeSelect`, `Form.RangeSlider` and `Form.Slider`
+
+---
+
 ## v3.3.0-canary.3
 
 ### 🎉 New features

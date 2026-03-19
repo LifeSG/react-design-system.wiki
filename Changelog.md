@@ -47,6 +47,7 @@ Template. Keep at top
 ### 🔧 Miscellaneous
 
 - Set `data-testid` on the top-level container element for `Form.TimePicker`, `Form.TimeRangePicker`, `Form.RangeSelect`, `Form.RangeSlider` and `Form.Slider`
+- Update `data-testid` for `TimeRangePicker` (combobox) start and end fields: `timepicker-selector` split to `timepicker-selector-start` and `timepicker-selector-end`
 
 ---
 

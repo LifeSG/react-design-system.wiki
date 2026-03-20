@@ -28,6 +28,23 @@ Template. Keep at top
 
 -->
 
+## v3.3.0-canary.5
+
+### 🎉 New features
+
+- [a11y] Improve `FullscreenImageCarousel` accessibility
+- [a11y] Improve `HistogramSlider` accessibility
+
+### 🖌️ Style fixes
+
+- Fix incorrect text colour for `Tab.Item`
+
+### 🔧 Miscellaneous
+
+- Set `data-testid` on the top-level container element for `Form.HistogramSlider`
+
+---
+
 ## v3.3.0-canary.4
 
 ### 🎉 New features

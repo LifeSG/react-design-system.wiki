@@ -23,3 +23,12 @@ Template. Keep at top
 ---
 
 -->
+
+## v4.0.0-alpha.1
+
+> [!CAUTION]
+> V4 is in early alpha and is not ready for production use
+
+- Move design tokens to theme-specific CSS stylesheets
+- Introduce new ThemeProvider and various utils to handle general theming, light/dark mode, and breakpoint detection
+- Deprecate V3 design tokens

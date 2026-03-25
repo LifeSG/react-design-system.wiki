@@ -32,3 +32,4 @@ Template. Keep at top
 - Move design tokens to theme-specific CSS stylesheets
 - Introduce new `ThemeProvider` and various utils to handle general theming, light/dark mode, and breakpoint detection
 - Deprecate V3 design tokens
+- In this release, the only usable modules are `@lifesg/react-design-system/theme` and `@lifesg/react-design-system/dashed-border`

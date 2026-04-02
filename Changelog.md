@@ -28,6 +28,23 @@ Template. Keep at top
 
 -->
 
+## v3.3.0-canary.6
+
+### 🎉 New features
+
+- `FileUpload` enhancements
+  - Add default PDF icon thumbnail for PDF files
+  - Adjust file size text colour
+  - Update display of delete button for a file item with error
+- [a11y] Introduce `focusableWhenDisabled` prop for `RadioButton`, `Toggle` and `Checkbox`
+
+### 🐞 Bug fixes
+
+- Improve backdrop click detection on `Overlay`. This fixes an issue where `Drawer` would auto-close when users highlight text inside the drawer and drag their mouse outside of the drawer
+- [a11y] Fix slider interaction on Android Talkback for `InputSlider`, `InputRangeSlider` and `HistogramSlider`
+
+---
+
 ## v3.3.0-canary.5
 
 ### 🎉 New features

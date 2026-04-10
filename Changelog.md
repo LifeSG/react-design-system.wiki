@@ -46,7 +46,6 @@ Template. Keep at top
 ### 🔧 Miscellaneous
 
 - Include the label addon as part of the input's accessible name in `InputGroup` (also affects `PhoneNumberInput` with fixed country code)
-- Upgrade to Jest 30
 
 ---
 

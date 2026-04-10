@@ -39,6 +39,10 @@ Template. Keep at top
 - [a11y] Improve accessibility of `TimeSlotBar`
 - [a11y] Improve accessibility of `OTPVerification`
 
+### 🖌️ Style fixes
+
+- Improve display of larger fonts in `DateInput` and `DateRangeInput` input fields
+
 ### 🐞 Bug fixes
 
 - Make viewport resize detection in `Modal` and `ModalV2` more robust by listening to the scroll event

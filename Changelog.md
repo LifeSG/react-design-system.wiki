@@ -28,6 +28,28 @@ Template. Keep at top
 
 -->
 
+## v3.3.0-canary.7
+
+### 🎉 New features
+
+- Support initial scroll position in dropdown for `TimeRangePicker` combobox variant
+- New `SMGS` theme
+- Update semantic colour tokens for SGW Digital Lobby theme
+- Support hover colour for slot in `TimeSlotBar`
+- [a11y] Improve accessibility of `TimeSlotBar`
+- [a11y] Improve accessibility of `OTPVerification`
+
+### 🐞 Bug fixes
+
+- Make viewport resize detection in `Modal` and `ModalV2` more robust by listening to the scroll event
+
+### 🔧 Miscellaneous
+
+- Include the label addon as part of the input's accessible name in `InputGroup` (also affects `PhoneNumberInput` with fixed country code)
+- Upgrade to Jest 30
+
+---
+
 ## v3.3.0-canary.6
 
 ### 🎉 New features

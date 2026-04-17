@@ -28,6 +28,22 @@ Template. Keep at top
 
 -->
 
+## v3.4.0-canary.1
+
+### 🎉 New features
+
+- New `LanguageSwitcher` wth a dropdown variant and link variant
+- [a11y] Improve `SmartAppBanner` accessibility
+- `FullscreenImageCarousel` enhancements
+  - Add optional delete button
+  - Support custom content slots
+  - Add a file info bar to optionally display file name and size
+- Memoise `Masthead` component. This may help with edge cases where the panel collapses automatically when the parent component rerenders
+
+### 🐞 Bug fixes
+
+- [a11y] Apply accessible name for `Pagination` page size picker
+
 ## v3.3.0
 
 > [!NOTE]

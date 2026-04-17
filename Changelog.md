@@ -28,6 +28,71 @@ Template. Keep at top
 
 -->
 
+## v3.3.0
+
+> [!NOTE]
+> Storybook was upgraded to v10. Development now requires Node 22 minimum.
+
+### 🎉 New features
+
+- Enhancement to `RangeSelect`
+  - Update styling to new card-based dropdown and V3 design
+  - Fix dropdown getting cut off when it exceeds the parent container bounds
+  - Support auto positioning
+- Enhancement to `TimeRangePicker` (dial) and `TimePicker`
+  - Fix dropdown getting cut off when it exceeds the parent container bounds
+  - Support auto positioning
+- Enhance `OtpInput` to support external controls
+  - New `otpOnly` prop to hide the action button
+  - New `startCooldown` and `onCountdownChange` methods to control and track the countdown state outside of the component
+- Support counter offset for `Timeline` numeric variant
+- Add `multi` variant to the Calendar to support selection of multiple dates
+- Expose Navbar and Button component tokens
+- `FileUpload` enhancements
+  - Add default PDF icon thumbnail for PDF files
+  - Adjust file size text colour
+  - Update display of delete button for a file item with error
+- Support initial scroll position in dropdown for `TimeRangePicker` combobox variant
+- New `SMGS` theme
+- Update semantic colour tokens for SGW Digital Lobby theme
+- Support hover colour for slot in `TimeSlotBar`
+- [a11y] Improve `LinkList` accessibility
+- [a11y] Improve `ErrorDisplay` accessibility
+- [a11y] Improve `MaskedInput` accessibility
+- [a11y] Improve `FeedbackRating` accessibility
+- [a11y] Improve `TimePicker` and `TimeRangePicker` accessibility
+- [a11y] Improve `RangeSelect` accessibility
+- [a11y] Improve `RangeSlider` and `Slider` accessibility
+- [a11y] Improve `FullscreenImageCarousel` accessibility
+- [a11y] Improve `HistogramSlider` accessibility
+- [a11y] Introduce `focusableWhenDisabled` prop for `RadioButton`, `Toggle` and `Checkbox`
+- [a11y] Improve accessibility of `TimeSlotBar`
+- [a11y] Improve accessibility of `OTPVerification`
+
+### 🖌️ Style fixes
+
+- Fix incorrect text colour for `Tab.Item`
+- Improve display of larger fonts in `DateInput` and `DateRangeInput` input fields
+
+### 🐞 Bug fixes
+
+- Fix `PopoverTrigger` dismissing when triggering nested floating content such as other popovers or dropdowns
+- Prevent submit behaviour when a button in `OtpVerification` is clicked within a form
+- Fix issue where the page jumps to the top when a modal is forcibly unmounted
+- Improve backdrop click detection on `Overlay`. This fixes an issue where `Drawer` would auto-close when users highlight text inside the drawer and drag their mouse outside of the drawer
+- Make viewport resize detection in `Modal` and `ModalV2` more robust by listening to the scroll event
+
+### 🔧 Miscellaneous
+
+- Migrate Storybook 8 to 10
+- Update `tsconfig.json` `moduleResolution` to bundler
+- Bump `fabric` dependency from 6.7.0 to 7.2.0
+- Set `data-testid` on the top-level container element for `Form.MaskedInput`, `Form.TimePicker`, `Form.TimeRangePicker`, `Form.RangeSelect`, `Form.RangeSlider`, `Form.Slider`, `Form.HistogramSlider`
+- Update `data-testid` for `TimeRangePicker` (combobox) start and end fields: `timepicker-selector` split to `timepicker-selector-start` and `timepicker-selector-end`
+- Include the label addon as part of the input's accessible name in `InputGroup` (also affects `PhoneNumberInput` with fixed country code)
+
+---
+
 ## v3.3.0-canary.7
 
 ### 🎉 New features

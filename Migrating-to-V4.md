@@ -59,14 +59,14 @@ Replace the Styled Components `ThemeProvider` or `DSThemeProvider` with the new 
 
 **4. Migrate design token usages**
 
-In V3, design tokens were called as functions. In V4, they are CSS variables. Refer to the [Design tokens](#design-tokens) section for migration details.
+Refer to the [Design tokens in styling](#design-tokens-in-styling) and [Design tokens at runtime](#design-tokens-at-runtime)
 
 # Summary of changes
 
 **General**
 
--   [Design tokens](#design-tokens)
--   [Accessing design token values at runtime](#accessing-design-token-values-at-runtime)
+-   [Design tokens in styling](#design-tokens-in-styling)
+-   [Design tokens at runtime](#design-tokens-at-runtime)
 -   [Breakpoint tokens](#breakpoint-tokens)
 -   [Dark mode](#dark-mode)
 -   [ThemeProvider](#themeprovider)
@@ -120,7 +120,7 @@ In V4, design tokens are CSS variable strings. Update usages depending on the co
     <div style={{ color: Colour["text"] }} />
     ```
 
-## Accessing design token values at runtime
+## Design token at runtime
 
 If you need the resolved CSS value at runtime (e.g. to pass to a third-party library or perform calculations), use the `useDesignToken` hook:
 

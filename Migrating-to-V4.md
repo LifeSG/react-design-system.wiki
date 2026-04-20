@@ -59,7 +59,7 @@ Replace the Styled Components `ThemeProvider` or `DSThemeProvider` with the new 
 
 **4. Migrate design token usages**
 
-Refer to the [Design tokens in styling](#design-tokens-in-styling) and [Design tokens at runtime](#design-tokens-at-runtime)
+Refer to the [Design tokens in styling](#design-tokens-in-styling) and [Design tokens at runtime](#design-tokens-at-runtime) sections.
 
 # Summary of changes
 

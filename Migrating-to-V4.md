@@ -1,9 +1,10 @@
 # What's new in V4?
 
-We have moved away from Styled Components (CSS-in-JS) to Linaria (build-time CSS extraction). This improves compatibility with projects that :
-- rely on SSR
-- use strict CSP
-- prefer to use another styling framework
+We have moved away from Styled Components (CSS-in-JS) to Linaria (build-time CSS extraction). This improves compatibility with projects that:
+
+-   rely on SSR
+-   use strict CSP
+-   prefer to use another styling framework
 
 # Migrating from V3
 
@@ -283,40 +284,23 @@ For ad hoc customisation, override CSS variables directly. Choose an approach ba
 
 1. **Option 1: CSS stylesheet — override entire theme**
 
-    Override the theme globally by targeting the `data-theme` attribute set by `ThemeProvider`.
+    Override the theme globally by targeting the `data-fds-theme` attribute set by `ThemeProvider`.
 
     ```css
-    [data-theme="lifesg"] {
+    [data-fds-theme="lifesg"] {
         --fds-colour-bg-primary: #0043ce;
         --fds-colour-text-inverse: #ffffff;
     }
     ```
 
-2. **Option 2: CSS stylesheet — override for a specific context**
-
-    Suitable for static overrides scoped to a class or selector.
-
-    ```css
-    .custom-theme {
-        --fds-colour-bg-primary: #0043ce;
-        --fds-colour-text-inverse: #ffffff;
-    }
-    ```
-
-    ```tsx
-    <div className="custom-theme">
-        <Component />
-    </div>
-    ```
-
-3. **Option 3: Inline style**
+2. **Option 2: Inline style**
 
     Suitable for dynamic overrides driven by runtime values.
 
     ```tsx
     const App = ({ customTheme }) => {
         return (
-            <div
+            <ThemeProvider
                 style={
                     {
                         "--fds-colour-bg-primary": customTheme.primaryColour,
@@ -325,12 +309,12 @@ For ad hoc customisation, override CSS variables directly. Choose an approach ba
                 }
             >
                 <Component />
-            </div>
+            </ThemeProvider>
         );
     };
     ```
 
-4. **Option 4: `useApplyStyle`**
+3. **Option 3: `useApplyStyle`**
 
     Use this if your project enforces a strict Content Security Policy that disallows inline styles.
 
@@ -339,17 +323,17 @@ For ad hoc customisation, override CSS variables directly. Choose an approach ba
     import { useApplyStyle } from "@lifesg/react-design-system/theme/utils";
 
     const App = ({ customTheme }) => {
-        const rootRef = useRef<HTMLDivElement>(null);
+        const themeRef = useRef<HTMLDivElement>(null);
 
-        useApplyStyle(rootRef, {
+        useApplyStyle(themeRef, {
             "--fds-colour-bg-primary": customTheme.primaryColour,
             "--fds-colour-text-inverse": "#ffffff",
         });
 
         return (
-            <div ref={rootRef}>
+            <ThemeProvider ref={themeRef}>
                 <Component />
-            </div>
+            </ThemeProvider>
         );
     };
     ```

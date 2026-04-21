@@ -1,6 +1,9 @@
 # What's new in V4?
 
-We have moved away from Styled Components (CSS-in-JS) to Linaria (build-time CSS extraction). This improves compatibility with projects that rely on SSR or strict CSP.
+We have moved away from Styled Components (CSS-in-JS) to Linaria (build-time CSS extraction). This improves compatibility with projects that :
+- rely on SSR
+- use strict CSP
+- prefer to use another styling framework
 
 # Migrating from V3
 

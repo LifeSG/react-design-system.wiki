@@ -345,7 +345,7 @@ For ad hoc customisation, override CSS variables directly. Choose an approach ba
 
 A mapping of V3 design tokens to the corresponding CSS variable is provided in the following sections:
 
-### Colour tokens
+### Customising colour tokens
 
 **`primitiveColour`, `primitiveColourDark`**
 
@@ -570,7 +570,7 @@ A mapping of V3 design tokens to the corresponding CSS variable is provided in t
 
 </details>
 
-### Font tokens
+### Customising font tokens
 
 **`fontSpec`**
 
@@ -629,7 +629,7 @@ A mapping of V3 design tokens to the corresponding CSS variable is provided in t
 
 ⚠️ Not available in V4, derived from `fontSpec`
 
-#### Breakpoint tokens
+### Customising breakpoint tokens
 
 **`breakpoint`**
 
@@ -674,7 +674,7 @@ A mapping of V3 design tokens to the corresponding CSS variable is provided in t
 
 </details>
 
-### Other tokens
+### Customising other tokens
 
 **`motion`**
 

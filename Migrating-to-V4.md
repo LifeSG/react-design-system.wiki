@@ -570,6 +570,8 @@ A mapping of V3 design tokens to the corresponding CSS variable is provided in t
 
 </details>
 
+### Font tokens
+
 **`fontSpec`**
 
 <details>
@@ -626,6 +628,53 @@ A mapping of V3 design tokens to the corresponding CSS variable is provided in t
 **`font`**
 
 ⚠️ Not available in V4, derived from `fontSpec`
+
+#### Breakpoint tokens
+
+**`breakpoint`**
+
+<details>
+
+| V3           | V4                            |
+| ------------ | ----------------------------- |
+| `xxs-min`    | `--fds-breakpoint-xxs-min`    |
+| `xxs-max`    | `--fds-breakpoint-xxs-max`    |
+| `xs-min`     | `--fds-breakpoint-xs-min`     |
+| `xs-max`     | `--fds-breakpoint-xs-max`     |
+| `sm-min`     | `--fds-breakpoint-sm-min`     |
+| `sm-max`     | `--fds-breakpoint-sm-max`     |
+| `md-min`     | `--fds-breakpoint-md-min`     |
+| `md-max`     | `--fds-breakpoint-md-max`     |
+| `lg-min`     | `--fds-breakpoint-lg-min`     |
+| `lg-max`     | `--fds-breakpoint-lg-max`     |
+| `xl-min`     | `--fds-breakpoint-xl-min`     |
+| `xl-max`     | `--fds-breakpoint-xl-max`     |
+| `xxl-min`    | `--fds-breakpoint-xxl-min`    |
+| `xxs-column` | `--fds-breakpoint-column-xxs` |
+| `xs-column`  | `--fds-breakpoint-column-xs`  |
+| `sm-column`  | `--fds-breakpoint-column-sm`  |
+| `md-column`  | `--fds-breakpoint-column-md`  |
+| `lg-column`  | `--fds-breakpoint-column-lg`  |
+| `xl-column`  | `--fds-breakpoint-column-xl`  |
+| `xxl-column` | `--fds-breakpoint-column-xxl` |
+| `xxs-gutter` | `--fds-breakpoint-gutter-xxs` |
+| `xs-gutter`  | `--fds-breakpoint-gutter-xs`  |
+| `sm-gutter`  | `--fds-breakpoint-gutter-sm`  |
+| `md-gutter`  | `--fds-breakpoint-gutter-md`  |
+| `lg-gutter`  | `--fds-breakpoint-gutter-lg`  |
+| `xl-gutter`  | `--fds-breakpoint-gutter-xl`  |
+| `xxl-gutter` | `--fds-breakpoint-gutter-xxl` |
+| `xxs-margin` | `--fds-breakpoint-margin-xxs` |
+| `xs-margin`  | `--fds-breakpoint-margin-xs`  |
+| `sm-margin`  | `--fds-breakpoint-margin-sm`  |
+| `md-margin`  | `--fds-breakpoint-margin-md`  |
+| `lg-margin`  | `--fds-breakpoint-margin-lg`  |
+| `xl-margin`  | `--fds-breakpoint-margin-xl`  |
+| `xxl-margin` | `--fds-breakpoint-margin-xxl` |
+
+</details>
+
+### Other tokens
 
 **`motion`**
 
@@ -725,49 +774,6 @@ A mapping of V3 design tokens to the corresponding CSS variable is provided in t
 **`resourceScheme`**
 
 ⚠️ Not available in V4, based on the theme
-
-**`breakpoint`**
-
-<details>
-
-| V3           | V4                            |
-| ------------ | ----------------------------- |
-| `xxs-min`    | `--fds-breakpoint-xxs-min`    |
-| `xxs-max`    | `--fds-breakpoint-xxs-max`    |
-| `xs-min`     | `--fds-breakpoint-xs-min`     |
-| `xs-max`     | `--fds-breakpoint-xs-max`     |
-| `sm-min`     | `--fds-breakpoint-sm-min`     |
-| `sm-max`     | `--fds-breakpoint-sm-max`     |
-| `md-min`     | `--fds-breakpoint-md-min`     |
-| `md-max`     | `--fds-breakpoint-md-max`     |
-| `lg-min`     | `--fds-breakpoint-lg-min`     |
-| `lg-max`     | `--fds-breakpoint-lg-max`     |
-| `xl-min`     | `--fds-breakpoint-xl-min`     |
-| `xl-max`     | `--fds-breakpoint-xl-max`     |
-| `xxl-min`    | `--fds-breakpoint-xxl-min`    |
-| `xxs-column` | `--fds-breakpoint-column-xxs` |
-| `xs-column`  | `--fds-breakpoint-column-xs`  |
-| `sm-column`  | `--fds-breakpoint-column-sm`  |
-| `md-column`  | `--fds-breakpoint-column-md`  |
-| `lg-column`  | `--fds-breakpoint-column-lg`  |
-| `xl-column`  | `--fds-breakpoint-column-xl`  |
-| `xxl-column` | `--fds-breakpoint-column-xxl` |
-| `xxs-gutter` | `--fds-breakpoint-gutter-xxs` |
-| `xs-gutter`  | `--fds-breakpoint-gutter-xs`  |
-| `sm-gutter`  | `--fds-breakpoint-gutter-sm`  |
-| `md-gutter`  | `--fds-breakpoint-gutter-md`  |
-| `lg-gutter`  | `--fds-breakpoint-gutter-lg`  |
-| `xl-gutter`  | `--fds-breakpoint-gutter-xl`  |
-| `xxl-gutter` | `--fds-breakpoint-gutter-xxl` |
-| `xxs-margin` | `--fds-breakpoint-margin-xxs` |
-| `xs-margin`  | `--fds-breakpoint-margin-xs`  |
-| `sm-margin`  | `--fds-breakpoint-margin-sm`  |
-| `md-margin`  | `--fds-breakpoint-margin-md`  |
-| `lg-margin`  | `--fds-breakpoint-margin-lg`  |
-| `xl-margin`  | `--fds-breakpoint-margin-xl`  |
-| `xxl-margin` | `--fds-breakpoint-margin-xxl` |
-
-</details>
 
 ## Border
 

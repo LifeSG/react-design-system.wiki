@@ -24,6 +24,18 @@ Template. Keep at top
 
 -->
 
+## v4.0.0-alpha.2
+
+### 🖌️ Style fixes
+
+- Fix text colour in dark mode for dropdown's fail load state
+
+### 🐞 Bug fixes
+
+- Fix `Tab` initial scroll offset when it is rendered within an ancestor container with any padding or margin
+
+---
+
 ## v4.0.0-alpha.1
 
 > [!CAUTION]

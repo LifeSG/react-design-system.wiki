@@ -75,6 +75,7 @@ Refer to the [Design tokens in styling](#design-tokens-in-styling) and [Design t
 -   [Dark mode](#dark-mode)
 -   [ThemeProvider](#themeprovider)
 -   [ThemeSpec and customisation](#themespec-and-customisation)
+-   [Subpath imports](#subpath-imports)
 
 **Components**
 
@@ -277,6 +278,24 @@ const App = () => {
     );
 };
 ```
+
+The V3 `ThemeSpec` object can be mapped to the V4 `theme` prop as follows:
+
+| V3 `ThemeSpec`         | V4 `theme`          |
+| ---------------------- | ------------------- |
+| `LifeSGTheme`          | `lifesg`            |
+| `BookingSGTheme`       | `bookingsg`         |
+| `RBSTheme`             | `rbs`               |
+| `MyLegacyTheme`        | `mylegacy`          |
+| `CCubeTheme`           | `ccube`             |
+| `OneServiceTheme`      | `oneservice`        |
+| `PATheme`              | `pa`                |
+| `A11yPlaygroundTheme`  | `a11y-playground`   |
+| `SupportGoWhereTheme`  | `supportgowhere`    |
+| `SGWDigitalLobbyTheme` | `sgw-digital-lobby` |
+| `IMDATheme`            | `imda`              |
+| `SPFTheme`             | `spf`               |
+| `SMGSTheme`            | (not available yet) |
 
 **V4 usage**
 
@@ -838,6 +857,19 @@ A mapping of V3 design tokens to the corresponding CSS variable is provided in t
 | `footer-disclaimer-link-colour-text-hover` | `--fds-footer-disclaimer-link-colour-text-hover` |
 
 </details>
+
+## Subpath imports
+
+V4 restricts imports to the root `@lifesg/react-design-system` or pre-defined subpath entrypoints i.e. `@lifesg/react-design-system/<component>`. Internal file paths that were previously accessible (e.g. deep imports into `@lifesg/react-design-system/<component>/*`) are no longer reachable.
+
+If you were importing a type directly from an internal path, update it to use the nearest public entrypoint instead:
+
+```diff
+- import type { AlertProps } from "@lifesg/react-design-system/alert/types";
++ import type { AlertProps } from "@lifesg/react-design-system/alert";
+```
+
+If the type you need is not yet exported from any public entrypoint, raise a PR to expose it.
 
 ## Border
 

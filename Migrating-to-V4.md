@@ -775,6 +775,70 @@ A mapping of V3 design tokens to the corresponding CSS variable is provided in t
 
 ⚠️ Not available in V4, based on the theme
 
+### Customising component tokens
+
+**`Button`**
+
+<details>
+
+| V3                               | V4                                     |
+| -------------------------------- | -------------------------------------- |
+| `button-radius`                  | `--fds-button-radius`                  |
+| `button-default-colour-bg`       | `--fds-button-default-colour-bg`       |
+| `button-default-colour-bg-hover` | `--fds-button-default-colour-bg-hover` |
+| `button-default-colour-text`     | `--fds-button-default-colour-text`     |
+| `button-secondary-colour-border` | `--fds-button-secondary-colour-border` |
+| `button-secondary-colour-text`   | `--fds-button-secondary-colour-text`   |
+| `button-light-colour-text`       | `--fds-button-light-colour-text`       |
+| `button-link-colour-text`        | `--fds-button-link-colour-text`        |
+
+</details>
+
+**`Animation`**
+
+<details>
+
+| V3                            | V4                                            |
+| ----------------------------- | --------------------------------------------- |
+| `loading-dots-spinner-colour` | `--fds-animation-loading-dots-spinner-colour` |
+
+</details>
+
+**`Navbar`**
+
+<details>
+
+| V3                                       | V4                                             |
+| ---------------------------------------- | ---------------------------------------------- |
+| `navbar-full-height`                     | `--fds-navbar-full-height`                     |
+| `navbar-full-logo-height`                | `--fds-navbar-full-logo-height`                |
+| `navbar-compressed-height`               | `--fds-navbar-compressed-height`               |
+| `navbar-compressed-logo-height`          | `--fds-navbar-compressed-logo-height`          |
+| `navbar-mobile-height`                   | `--fds-navbar-mobile-height`                   |
+| `navbar-mobile-logo-height`              | `--fds-navbar-mobile-logo-height`              |
+| `navbar-colour-bg`                       | `--fds-navbar-colour-bg`                       |
+| `navbar-colour-icon`                     | `--fds-navbar-colour-icon`                     |
+| `navbar-link-colour-text`                | `--fds-navbar-link-colour-text`                |
+| `navbar-link-colour-text-hover`          | `--fds-navbar-link-colour-text-hover`          |
+| `navbar-link-colour-text-selected-hover` | `--fds-navbar-link-colour-text-selected-hover` |
+
+</details>
+
+**`Footer`**
+
+<details>
+
+| V3                                         | V4                                               |
+| ------------------------------------------ | ------------------------------------------------ |
+| `footer-colour-bg`                         | `--fds-footer-colour-bg`                         |
+| `footer-colour-text`                       | `--fds-footer-colour-text`                       |
+| `footer-link-colour-text`                  | `--fds-footer-link-colour-text`                  |
+| `footer-link-colour-text-hover`            | `--fds-footer-link-colour-text-hover`            |
+| `footer-disclaimer-link-colour-text`       | `--fds-footer-disclaimer-link-colour-text`       |
+| `footer-disclaimer-link-colour-text-hover` | `--fds-footer-disclaimer-link-colour-text-hover` |
+
+</details>
+
 ## Border
 
 `Border.Util` has been removed. For dashed border styling, use the `DashedBorder` utility component instead.

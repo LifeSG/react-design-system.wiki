@@ -1004,3 +1004,10 @@ Removed `disabled` prop
 ## Form.Label
 
 Removed `disabled` prop
+
+# Known issues
+
+- MediaQuery does not work / is overriding my styles!
+
+Upgrade to Styled Components 6
+

@@ -996,3 +996,11 @@ The accepted values are unchanged:
 "heading-xxl" | "heading-xl" | "heading-lg" | "heading-md" | "heading-sm" | "heading-xs"
 | "body-baseline" | "body-md" | "body-sm" | "body-xs"
 ```
+
+## Form.CustomField
+
+Removed `disabled` prop
+
+## Form.Label
+
+Removed `disabled` prop

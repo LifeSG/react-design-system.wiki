@@ -10,9 +10,11 @@ We have moved away from Styled Components (CSS-in-JS) to Linaria (build-time CSS
 
 If your project uses V3, follow these steps to install V4.
 
-**Recommended step:**
+**Prerequisites:**
 
-Upgrade to the latest V3 release and ensure your build and unit tests are passing first. This will help us with troubleshooting V4-specific issues.
+- Upgrade to the latest V3 release and ensure your build and unit tests are passing first. This will help us with troubleshooting V4-specific issues.
+- Upgrade to Styled Components v6
+- For NextJS projects, upgrade to v16 with Turbopack enabled
 
 ```
 npm i @lifesg/react-design-system@3
@@ -1007,7 +1009,6 @@ Removed `disabled` prop
 
 # Known issues
 
-- MediaQuery does not work / is overriding my styles!
+## MediaQuery does not work / is overriding my styles
 
 Upgrade to Styled Components 6
-

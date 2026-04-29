@@ -40,6 +40,7 @@ Template. Keep at top
 - Narrow `Modal` and `ModalV2` child typings to support only one valid JSX child
 - [a11y] Fix invalid accessibility tree for dropdowns and nested dropdowns
 - [a11y] Ensure `Form.CustomField` has a unique default id
+- Fix issue where `PopoverTrigger`'s modal would close immediately on mobile
 
 ---
 

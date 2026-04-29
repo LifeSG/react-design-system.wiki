@@ -28,6 +28,21 @@ Template. Keep at top
 
 -->
 
+## v3.4.0-canary.2
+
+### 🎉 New features
+
+- [a11y] Improve `DataTable` accessibility
+- [a11y] Improve `TimeslotBarWeek` accessibility
+
+### 🐞 Bug fixes
+
+- Narrow `Modal` and `ModalV2` child typings to support only one valid JSX child
+- [a11y] Fix invalid accessibility tree for dropdowns and nested dropdowns
+- [a11y] Ensure `Form.CustomField` has a unique default id
+
+---
+
 ## v3.4.0-canary.1
 
 ### 🎉 New features

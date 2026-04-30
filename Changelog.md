@@ -111,7 +111,7 @@ Template. Keep at top
 - Fix `PopoverTrigger` dismissing when triggering nested floating content such as other popovers or dropdowns
 - Prevent submit behaviour when a button in `OtpVerification` is clicked within a form
 - Fix issue where the page jumps to the top when a modal is forcibly unmounted
-- Improve backdrop click detection on `Overlay`. This fixes an issue where `Drawer` would auto-close when users highlight text inside the drawer and drag their mouse outside of the drawer
+- Improve backdrop click detection on `Overlay`. This fixes an issue where `Drawer` would auto-close when users highlight text inside the drawer and drag their mouse outside of the drawer. ⚠️ The children of `Modal` and `ModalV2` must be a single JSX element that forwards ref to the root HTML element
 - Make viewport resize detection in `Modal` and `ModalV2` more robust by listening to the scroll event
 
 ### 🔧 Miscellaneous

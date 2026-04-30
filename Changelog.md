@@ -38,6 +38,7 @@ Template. Keep at top
 ### 🐞 Bug fixes
 
 - Narrow `Modal` and `ModalV2` child typings to support only one valid JSX child
+  - ⚠️ The children of `Modal` and `ModalV2` must be a single JSX element. This must be a valid HTML element or a component that forwards ref to a valid HTML element. This element is used to determine the boundaries for overlay click detection. Fragments are not supported
 - [a11y] Fix invalid accessibility tree for dropdowns and nested dropdowns
 - [a11y] Ensure `Form.CustomField` has a unique default id
 - Fix issue where `PopoverTrigger`'s modal would close immediately on mobile
@@ -111,7 +112,8 @@ Template. Keep at top
 - Fix `PopoverTrigger` dismissing when triggering nested floating content such as other popovers or dropdowns
 - Prevent submit behaviour when a button in `OtpVerification` is clicked within a form
 - Fix issue where the page jumps to the top when a modal is forcibly unmounted
-- Improve backdrop click detection on `Overlay`. This fixes an issue where `Drawer` would auto-close when users highlight text inside the drawer and drag their mouse outside of the drawer. ⚠️ The children of `Modal` and `ModalV2` must be a single JSX element that forwards ref to the root HTML element
+- Improve backdrop click detection on `Overlay`. This fixes an issue where `Drawer` would auto-close when users highlight text inside the drawer and drag their mouse outside of the drawer
+  - ⚠️ The children of `Modal` and `ModalV2` must be a single JSX element. This must be a valid HTML element or a component that forwards ref to a valid HTML element. This element is used to determine the boundaries for overlay click detection. Fragments are not supported
 - Make viewport resize detection in `Modal` and `ModalV2` more robust by listening to the scroll event
 
 ### 🔧 Miscellaneous
@@ -163,6 +165,7 @@ Template. Keep at top
 ### 🐞 Bug fixes
 
 - Improve backdrop click detection on `Overlay`. This fixes an issue where `Drawer` would auto-close when users highlight text inside the drawer and drag their mouse outside of the drawer
+  - ⚠️ The children of `Modal` and `ModalV2` must be a single JSX element. This must be a valid HTML element or a component that forwards ref to a valid HTML element. This element is used to determine the boundaries for overlay click detection. Fragments are not supported
 - [a11y] Fix slider interaction on Android Talkback for `InputSlider`, `InputRangeSlider` and `HistogramSlider`
 
 ---

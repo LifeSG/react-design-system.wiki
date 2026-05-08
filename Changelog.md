@@ -28,6 +28,19 @@ Template. Keep at top
 
 -->
 
+## v3.4.0-canary.3
+
+### 🎉 New features
+
+- [a11y] Improve `TimeslotWeekView` accessibility
+- [a11y] Improve `Timetable` accessibility
+
+### 🐞 Bug fixes
+
+- Resolve hydration warnings related to unstable ids for React 18+
+
+---
+
 ## v3.4.0-canary.2
 
 ### 🎉 New features

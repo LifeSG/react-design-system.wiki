@@ -37,7 +37,7 @@ Template. Keep at top
 
 ### 🐞 Bug fixes
 
-- Resolve hydration warnings related to unstable ids for React 18+
+- Resolve hydration warnings related to unstable id, works for React 18+ only
 - Fix large popovers getting cut off in `Timetable`
 
 ---

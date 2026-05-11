@@ -28,9 +28,9 @@ Template. Keep at top
 
 ### 🎉 New features
 
-- **[BREAKING]** Merged `ButtonWithIcon` and `IconButton` with `Button`
-- **[BREAKING]** Deprecated `Button.Default`, `Button.Large` and `Button.Small` in favour of a `sizeType` prop
-- **[BREAKING]** Remove Styled Components typing from `Typography`
+- **[BREAKING]** Merge `ButtonWithIcon` and `IconButton` with `Button`
+- **[BREAKING]** Deprecate `Button.Default`, `Button.Large` and `Button.Small` in favour of a `sizeType` prop
+- **[BREAKING]** Remove Styled Components typing from `Typography`. You will now encounter an error when interpolating the component directly in a Styled Components declaration
 
 ### 🖌️ Style fixes
 

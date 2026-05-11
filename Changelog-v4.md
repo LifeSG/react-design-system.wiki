@@ -62,7 +62,7 @@ Template. Keep at top
   - Form: `Form.Label`, `Form.RangeSlider`, `Form.Slider`, `Form.Select`, `Form.MultiSelect`, `Form.Input`, `Form.Textarea`, `Form.Timepicker`
   - Navigation: `Avatar`, `Breadcrumb`, `Masthead`, `Pagination`, `Sidenav`
 - Upgrade Jest to v30
-- Resolve unit test warnings
+- Resolve unit test console errors
 - Set up GitHub action to run functional tests in pipeline
 - Resolve flakiness in functional tests
 

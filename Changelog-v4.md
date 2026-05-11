@@ -26,13 +26,37 @@ Template. Keep at top
 
 ## v4.0.0-alpha.2
 
+### 🎉 New features
+
+- **[BREAKING]** Merged `ButtonWithIcon` and `IconButton` with `Button`
+- **[BREAKING]** Deprecated `Button.Default`, `Button.Large` and `Button.Small` in favour of a `sizeType` prop
+- **[BREAKING]** Remove Styled Components typing from `Typography`
+
 ### 🖌️ Style fixes
 
 - Fix text colour in dark mode for dropdown's fail load state
+- Fix issue where colour-based component tokens were not populated
+- Fix media query specificity, allowing consumers to override styles specified in media queries
+- Fix either light mode or dark mode colours not applying for `Masthead`
 
 ### 🐞 Bug fixes
 
 - Fix `Tab` initial scroll offset when it is rendered within an ancestor container with any padding or margin
+- Fix broken CSS import paths causing consumer builds to fail
+
+### 🔧 Miscellaneous
+
+- Completed Linaria migration for the following components:
+  - Core: `Typography`, `Markup`, `TextList`, `Layout`, `Divider`, `ErrorDisplay`
+  - Selection and input:  `Button`, `ImageButton`, `SingpassButton`, `Checkbox`, `RadioButton`, `Toggle`
+  - Overlays: `Overlay`, `Modal`, `PopoverV2`, `ModalV2`, `Menu`, `Drawer`
+  - Content: `Card`, `Tab`, `BoxContainer`, `Accordion`
+  - Feedback indicators: `Animations`, `Alert`, `Pill`, `Tag`, `Badge`
+  - Form: `Form.Label`, `Form.RangeSlider`, `Form.Slider`, `Form.Select`, `Form.MultiSelect`, `Form.Input`, `Form.Textarea`, `Form.Timepicker`
+  - Navigation: `Avatar`, `Breadcrumb`, `Masthead`, `Pagination`, `Sidenav`
+- Upgrade Jest to v30
+- Set up GitHub action to run functional tests in pipeline
+- Resolve flakiness in functional tests
 
 ---
 
@@ -44,4 +68,6 @@ Template. Keep at top
 - Move design tokens to theme-specific CSS stylesheets
 - Introduce new `ThemeProvider` and various utils to handle general theming, light/dark mode, and breakpoint detection
 - Deprecate V3 design tokens
+- Configure Linaria for Storybook, Jest and Rollup
+- Set up new E2E test suite with Playwright and NextJS 16
 - In this release, the only usable modules are `@lifesg/react-design-system/theme` and `@lifesg/react-design-system/dashed-border`

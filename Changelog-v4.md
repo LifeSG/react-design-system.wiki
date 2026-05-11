@@ -31,12 +31,19 @@ Template. Keep at top
 - **[BREAKING]** Merge `ButtonWithIcon` and `IconButton` with `Button`
 - **[BREAKING]** Deprecate `Button.Default`, `Button.Large` and `Button.Small` in favour of a `sizeType` prop
 - **[BREAKING]** Remove Styled Components typing from `Typography`. You will now encounter an error when interpolating the component directly in a Styled Components declaration
+- **[WARNING]** Remove unintended `"multi"` variant from `Form.DateRangeInput`
+- **[BREAKING]** Update `ErrorDisplay` `illustrationScheme` to mirror theme types
+- Expose a list of enumerated theme types via a `THEME_TYPES` constant
+- **[BREAKING]** Remove `Accordion` internal props `TitleStyleProps` and `TitleWrapperStyleProps`
+- **[BREAKING]** Remove `Breadcrumb` `itemStyle` prop
+- **[BREAKING]** Remove function interpolation for `color` prop for the following components: `Divider`, `Form.Slider`, `Form.RangeSlider`
 
 ### 🖌️ Style fixes
 
 - Fix text colour in dark mode for dropdown's fail load state
 - Fix issue where colour-based component tokens were not populated
 - Fix media query specificity, allowing consumers to override styles specified in media queries
+  - For Styled Components users, you will need to upgrade to Styled Components v6+ for this to work
 - Fix either light mode or dark mode colours not applying for `Masthead`
 
 ### 🐞 Bug fixes

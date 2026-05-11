@@ -36,7 +36,7 @@ Template. Keep at top
 - Expose a list of enumerated theme types via a `THEME_TYPES` constant
 - **[BREAKING]** Remove `Accordion` internal props `TitleStyleProps` and `TitleWrapperStyleProps`
 - **[BREAKING]** Remove `Breadcrumb` `itemStyle` prop
-- **[BREAKING]** Remove function interpolation for `color` prop for the following components: `Divider`, `Form.Slider`, `Form.RangeSlider`
+- **[BREAKING]** Remove function interpolation support for `color` prop from the following components: `Divider`, `Form.Slider`, `Form.RangeSlider`
 
 ### 🖌️ Style fixes
 

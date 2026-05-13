@@ -55,12 +55,12 @@ Template. Keep at top
 
 - Completed Linaria migration for the following components:
   - Core: `Typography`, `Markup`, `TextList`, `Layout`, `Divider`, `ErrorDisplay`
-  - Selection and input:  `Button`, `ImageButton`, `SingpassButton`, `Checkbox`, `RadioButton`, `Toggle`
+  - Selection and input:  `Button`, `ImageButton`, `SingpassButton`, `Checkbox`, `RadioButton`, `Toggle`, `DateNavigator`
   - Overlays: `Overlay`, `Modal`, `PopoverV2`, `ModalV2`, `Menu`, `Drawer`
-  - Content: `Card`, `Tab`, `BoxContainer`, `Accordion`
+  - Content: `Card`, `Tab`, `BoxContainer`, `Accordion`, `Table`
   - Feedback indicators: `Animations`, `Alert`, `Pill`, `Tag`, `Badge`
-  - Form: `Form.Label`, `Form.RangeSlider`, `Form.Slider`, `Form.HistogramSlider`, `Form.Select`, `Form.MultiSelect`, `Form.Input`, `Form.Textarea`, `Form.Timepicker`
-  - Navigation: `Avatar`, `Breadcrumb`, `Masthead`, `Pagination`, `Sidenav`
+  - Form: `Form.Label`, `Form.RangeSlider`, `Form.Slider`, `Form.HistogramSlider`, `Form.Select`, `Form.MultiSelect`, `Form.Input`, `Form.Textarea`, `Form.Timepicker`, `Form.InputGroup`
+  - Navigation: `Avatar`, `Breadcrumb`, `Masthead`, `Pagination`, `Sidenav`, `Footer`
 - Upgrade Jest to v30
 - Resolve unit test console errors
 - Set up GitHub action to run functional tests in pipeline

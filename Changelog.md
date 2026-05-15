@@ -42,6 +42,10 @@ Template. Keep at top
     bundlePagesRouterDependencies: true
     ```
 
+### 🖌️ Style fixes
+
+- Fix incorrect font weight for `Form.Textarea` error message
+
 ### 🐞 Bug fixes
 
 - Fix click not triggering for `DataTable` header

@@ -28,6 +28,30 @@ Template. Keep at top
 
 -->
 
+## v3.4.0-canary.4
+
+### 🎉 New features
+
+- **[BREAKING]** Build optimisations
+  - Decreased time taken for the build step and reduced package size
+  - Components are no longer packaged as standalone modules, reducing duplicate code
+  - ⚠️ Imports are now restricted to the root `@lifesg/react-design-system` or pre-defined subpath entrypoints i.e. `@lifesg/react-design-system/<component>`. Internal file paths that were previously accessible (e.g. deep imports into `@lifesg/react-design-system/<component>/*`) will throw an error
+  - ⚠️ For consumers using Styled Components + NextJS 16 + Turbopack + Page Router, you may encounter a flash of unstyled content. Update your `next.config.ts` with this flag:
+
+    ```
+    bundlePagesRouterDependencies: true
+    ```
+
+### 🐞 Bug fixes
+
+- Fix click not triggering for `DataTable` header
+
+### 🔧 Miscellaneous
+
+- Bump `dompurify` dependency from 3.3.2 to 3.4.2
+
+---
+
 ## v3.4.0-canary.3
 
 ### 🎉 New features

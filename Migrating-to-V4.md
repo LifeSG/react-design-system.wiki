@@ -55,7 +55,7 @@ Replace the Styled Components `ThemeProvider` or `DSThemeProvider` with the new 
 ```
 
 > [!IMPORTANT]
-> If `DSThemeProvider` was not previously used, add `mode="light"` to avoid issues with the default dark mode in V4.
+> If `DSThemeProvider` was not previously used, add `mode="light"` to disable the default dark mode in V4.
 >
 > ```tsx
 > <ThemeProvider theme="lifesg" mode="light">

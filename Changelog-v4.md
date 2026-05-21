@@ -24,6 +24,24 @@ Template. Keep at top
 
 -->
 
+## version-number
+
+### 🎉 New features
+
+- Type here...
+
+### 🖌️ Style fixes
+
+- Type here...
+
+### 🐞 Bug fixes
+
+- Type here...
+
+### 🔧 Miscellaneous
+
+- **[BREAKING]** Remove deprecated `fadeColor` and `fadePosition` props from `ProgressIndicator`
+
 ## v4.0.0-alpha.2
 
 ### 🎉 New features

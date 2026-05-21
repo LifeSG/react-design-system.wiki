@@ -42,6 +42,8 @@ Template. Keep at top
 
 - **[BREAKING]** Remove deprecated `fadeColor` and `fadePosition` props from `ProgressIndicator`
 
+---
+
 ## v4.0.0-alpha.2
 
 ### 🎉 New features

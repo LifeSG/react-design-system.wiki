@@ -28,7 +28,10 @@ Template. Keep at top
 
 ### 🎉 New features
 
-- Type here...
+- **[BREAKING]** Remove deprecated `fadeColor` and `fadePosition` props from `ProgressIndicator`
+- **[BREAKING]** Remove function interpolation support for time slot colours:
+  - `backgroundColor`, `backgroundColor2`, `hoverBackgroundColor` and `hoverBackgroundColor2` in `TimeSlotBar`, `TimeSlotBarWeek` and `TimeSlotWeekView`
+  - `backgroundColor`, `altBackgroundColor`, `hoverBackgroundColor`, `altHoverBackgroundColor` in `Timetable`
 
 ### 🖌️ Style fixes
 
@@ -40,7 +43,7 @@ Template. Keep at top
 
 ### 🔧 Miscellaneous
 
-- **[BREAKING]** Remove deprecated `fadeColor` and `fadePosition` props from `ProgressIndicator`
+- Type here...
 
 ---
 

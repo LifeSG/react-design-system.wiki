@@ -28,6 +28,19 @@ Template. Keep at top
 
 -->
 
+## v3.4.0-canary.5
+
+### 🎉 New features
+
+- Update SMGS theme to use BookingSG `fontScheme`
+- Create SMGS `resourceScheme` and update SMGS `ErrorDisplay` illustrations
+
+### 🐞 Bug fixes
+
+- Improve entrance animation for `Modal` and `ModalV2` when keyboard is open
+
+---
+
 ## v3.4.0-canary.4
 
 ### 🎉 New features

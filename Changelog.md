@@ -39,6 +39,10 @@ Template. Keep at top
 
 - Improve entrance animation for `Modal` and `ModalV2` when keyboard is open
 
+### 🔧 Miscellaneous
+
+- Added `min-release-age` which requires NPM `v11.10.0` minimum
+
 ---
 
 ## v3.4.0-canary.4

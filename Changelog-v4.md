@@ -44,7 +44,7 @@ Template. Keep at top
 
 - Fix `Menu` width on smaller viewports
 - Update divider colour for `DateInput` and `DateRangeInput`
-- Standardise stripe styling across `TimeslotBar` and other time slot-based components
+- Standardise stripe styling across `TimeslotBar` and `TimeTable`
 - Fix loading animation for icon-only `Button`
 
 ### 🐞 Bug fixes

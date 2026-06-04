@@ -24,26 +24,41 @@ Template. Keep at top
 
 -->
 
-## version-number
+## v4.0.0-alpha.3
 
 ### 🎉 New features
 
+- **[BREAKING]** Remove V2 themes and design tokens
+- **[BREAKING]** Remove `Masonry`, `Popover` and `Tooltip`
+- **[BREAKING]** Rename `PopoverV2` and its associated typings to `Popover`
 - **[BREAKING]** Remove deprecated `fadeColor` and `fadePosition` props from `ProgressIndicator`
 - **[BREAKING]** Remove function interpolation support for time slot colour props:
   - `backgroundColor`, `backgroundColor2`, `hoverBackgroundColor`, `hoverBackgroundColor2` in `TimeSlotBar`, `TimeSlotBarWeek` and `TimeSlotWeekView`
   - `backgroundColor`, `altBackgroundColor`, `hoverBackgroundColor`, `altHoverBackgroundColor` in `Timetable`
+- Improve breakpoint utilities
+  - **[BREAKING]** Remove `useSafeMaxWidthMediaQuery`
+  - Introduce `useMediaQuery` hook to detect if the specified breakpoints or other device features are fulfilled
+  - Introduce `useMinWidthMediaQuery` and `useMaxWidthMediaQuery` convenience hooks to detect if specified breakpoint is fulfilled
 
 ### 🖌️ Style fixes
 
-- Type here...
+- Fix `Menu` width on smaller viewports
+- Update divider colour for `DateInput` and `DateRangeInput`
+- Standardise stripe styling across `TimeslotBar` and other time slot-based components
+- Fix loading animation for icon-only `Button`
 
 ### 🐞 Bug fixes
 
-- Type here...
+- Fix custom `dropdownWidth` not applying as expected in dropdown-based components
 
 ### 🔧 Miscellaneous
 
-- Type here...
+- Completed Linaria migration for the following components:
+  - Selection and input:  `Filter`, `TimeSlotBar`, `TimeTable`, `FeedbackRating`, `OtpInput`, `FileUpload`
+  - Content: `DataTable`, `UneditableSection`, `FullscreenImageCarousel`
+  - Feedback indicators: `CountdownTimer`, `Toast`, `Timeline`, `ProgressIndicator`, `SmartAppBanner`, `NotificationBanner`
+  - Form: `Form.DateInput`, `Form.DateRangeInput`, `Form.TimeRangePicker`, `Form.RangeSelect`, `Form.MaskedInput`, `Form.UnitNumberInput`, `Form.PredictiveTextInput`, `Form.SelectHistogram`
+  - Navigation: `LinkList`, `Navbar`, `LanguageSwitcher`, `LocalNav`
 
 ---
 
@@ -87,7 +102,6 @@ Template. Keep at top
 - Upgrade Jest to v30
 - Resolve unit test console errors
 - Set up GitHub action to run functional tests in pipeline
-- Resolve flakiness in functional tests
 
 ---
 

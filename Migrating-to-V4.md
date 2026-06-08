@@ -119,7 +119,7 @@ const ExampleComponent = styled.div`
 
 In V4, design tokens are CSS variable strings. Update usages depending on the context:
 
-1. In Styled Components:
+1. In Styled Components (or other CSS-in-JS libraries):
 
     ```tsx
     import { Colour } from "@lifesg/react-design-system/theme";

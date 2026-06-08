@@ -63,7 +63,15 @@ Replace the Styled Components `ThemeProvider` or `DSThemeProvider` with the new 
 > </ThemeProvider>
 > ```
 
-**4. Migrate design token usages**
+**4. Run codemod to migrate imports**
+
+```console
+$ npx lifesg-react-design-system
+Select codemods to run:
+❯◉ migrate-popover
+```
+
+**5. Migrate design token usages**
 
 Refer to the [Design tokens in styling](#design-tokens-in-styling) and [Design tokens at runtime](#design-tokens-at-runtime) sections.
 

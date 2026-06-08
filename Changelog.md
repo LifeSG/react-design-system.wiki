@@ -28,6 +28,25 @@ Template. Keep at top
 
 -->
 
+## v3.4.0-canary.6
+
+### 🎉 New features
+
+- Support badge counter in `Filter` header
+
+### 🖌️ Style fixes
+
+- Update text colours for `DateInput` field
+- Update disabled text colour for prefilled `Timepicker` field
+
+### 🐞 Bug fixes
+
+- Fix issue where date can still be hovered while calendar popup is closing in `DateInput`
+- Fix console error where aria props are assigned to Fragments in `TextArea`
+- Prevent `onFocus` and `onBlur` from being called when `Timepicker` is disabled
+
+---
+
 ## v3.4.0-canary.5
 
 ### 🎉 New features

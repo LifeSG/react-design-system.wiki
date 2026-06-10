@@ -33,6 +33,8 @@ Template. Keep at top
 ### 🎉 New features
 
 - Support badge counter in `Filter` header
+- New `CareerCompass` theme
+- Add new secondary colour semantic tokens
 
 ### 🖌️ Style fixes
 

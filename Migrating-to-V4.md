@@ -890,9 +890,17 @@ If the type you need is not yet exported from any public entrypoint, raise a PR 
 
 ## V2 modules removed
 
-The following V2 design tokens were removed:
+Modules under the following paths have been removed:
 
--
+-   `@lifesg/react-design-system/v2_color`
+-   `@lifesg/react-design-system/v2_design-token`
+-   `@lifesg/react-design-system/v2_layout`
+-   `@lifesg/react-design-system/v2_media`
+-   `@lifesg/react-design-system/v2_spec`
+-   `@lifesg/react-design-system/v2_text-list`
+-   `@lifesg/react-design-system/v2_text`
+-   `@lifesg/react-design-system/v2_theme`
+-   `@lifesg/react-design-system/v2_transition`
 
 ## Border
 

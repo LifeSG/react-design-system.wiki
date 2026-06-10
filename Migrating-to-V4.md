@@ -93,14 +93,18 @@ Refer to the [Design tokens in styling](#design-tokens-in-styling) and [Design t
 -   [Border](#border)
 -   [Button](#button)
 -   [ButtonWithIcon](#buttonwithicon)
--   [DashedBorder](#dashedborder)
+-   [Divider](#divider)
 -   [DSThemeProvider](#dsthemeprovider)
 -   [ErrorDisplay](#errordisplay)
+-   [Form.CustomField](#formcustomfield)
+-   [Form.Label](#formlabel)
 -   [IconButton](#iconbutton)
 -   [Markup](#markup)
+-   [Masonry](#masonry)
 -   [Popover](#popover-deprecated)
 -   [PopoverV2](#popoverv2)
 -   [TextList](#textlist)
+-   [Tooltip](#tooltip)
 
 # Changes
 
@@ -957,6 +961,12 @@ import { DashedBorder } from "@lifesg/react-design-system/dashed-border";
 + <Button icon={<Icon />}>Label</Button>
 ```
 
+## Divider
+
+The V2 `desktopCols`, `tabletCols` and `mobileCols` props have been removed. Switch to the V3 `xxsCols` - `xlCols`.
+
+Refer to the [Layout section](https://github.com/LifeSG/react-design-system/wiki/Migrating-to-V3#layout) in the V3 migration docs for more information.
+
 ## DSThemeProvider
 
 `DSThemeProvider` has been removed. Replace with the new `ThemeProvider`. See [ThemeProvider](#themeprovider).
@@ -971,6 +981,14 @@ import { DashedBorder } from "@lifesg/react-design-system/dashed-border";
 + import { ErrorDisplayImagePathAttributes } from "@lifesg/react-design-system/error-display";
 + type MyProps = ErrorDisplayImagePathAttributes;
 ```
+
+## Form.CustomField
+
+The `disabled` prop is unused and has been removed.
+
+## Form.Label
+
+The `disabled` prop is unused and has been removed.
 
 ## IconButton
 
@@ -999,6 +1017,10 @@ The accepted values are unchanged:
 "heading-xxl" | "heading-xl" | "heading-lg" | "heading-md" | "heading-sm" | "heading-xs"
 | "body-baseline" | "body-md" | "body-sm" | "body-xs"
 ```
+
+## Masonry
+
+This deprecated module has been removed.
 
 ## Popover (deprecated)
 
@@ -1059,13 +1081,9 @@ The accepted values are unchanged:
 | "body-baseline" | "body-md" | "body-sm" | "body-xs"
 ```
 
-## Form.CustomField
+## Tooltip
 
-Removed `disabled` prop
-
-## Form.Label
-
-Removed `disabled` prop
+This deprecated module has been removed.
 
 # Known issues
 

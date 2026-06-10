@@ -116,15 +116,20 @@ Refer to the [Design tokens in styling](#design-tokens-in-styling) and [Design t
 
 ## Design tokens in styling
 
-In V3, design tokens could be called as functions that accepted props.
-
 **V3 usage**
+
+In V3, design tokens were functions that accepted props. They could be used directly in Styled Components.
 
 ```tsx
 import { Colour } from "@lifesg/react-design-system/theme";
 
 const ExampleComponent = styled.div`
-    background: ${(props) => Colour["bg"](props)};
+    background: ${Colour["bg"]};
+    background: ${(props) => {
+        return props.disabled
+            ? Colour["bg-disabled"](props)
+            : Colour["bg"](props);
+    }};
 `;
 ```
 
@@ -146,6 +151,14 @@ In V4, design tokens are CSS variable strings. Update usages depending on the co
 
     ```tsx
     <div style={{ color: Colour["text"] }} />
+    ```
+
+3. In CSS modules:
+
+    ```css
+    .example {
+        background: var(--fds-colour-bg-disabled);
+    }
     ```
 
 ## Design tokens at runtime
@@ -1053,11 +1066,14 @@ The deprecated components have been replaced with the PopoverV2 implementation, 
 
 **V3 usage**
 
-```
+```tsx
 import { withPopover, Popover } from "@lifesg/react-design-system/popover";
 
 const Trigger = () => <div>Trigger</div>;
-const PopoverHOC = withPopover(Trigger, { content: "This is the popover content", trigger: "hover" });
+const PopoverHOC = withPopover(Trigger, {
+    content: "This is the popover content",
+    trigger: "hover",
+});
 
 const ExampleComponent = () => (
     <div>
@@ -1068,11 +1084,18 @@ const ExampleComponent = () => (
 
 **V4 usage**
 
-```
+```tsx
 import { withPopover, Popover } from "@lifesg/react-design-system/popover";
 
 const Trigger = () => <div>Trigger</div>;
-const PopoverHOC = <PopoverTrigger trigger="hover" popoverContent="This is the popover content"><Trigger /></PopoverTrigger>
+const PopoverHOC = (
+    <PopoverTrigger
+        trigger="hover"
+        popoverContent="This is the popover content"
+    >
+        <Trigger />
+    </PopoverTrigger>
+);
 
 const ExampleComponent = () => (
     <div>
@@ -1146,7 +1169,7 @@ Function interpolation support for the timeslot colour props (`backgroundColor`,
 
 **V3 usage**
 
-```
+```tsx
 <TimeSlotBar
     slots={[
         {
@@ -1154,9 +1177,13 @@ Function interpolation support for the timeslot colour props (`backgroundColor`,
             startTime: "09:00",
             endTime: "09:30",
             styleAttributes: {
-                backgroundColor: ({ theme }) => theme.colourMode === "dark" ? "black" : "white", // accessing the theme prop - no longer works
-                backgroundColor: Colour["bg"], // colour token - still works
-                backgroundColor: "#E3F2FD", // css value - still works
+                // accessing the theme prop - no longer works
+                backgroundColor: ({ theme }) =>
+                    theme.colourMode === "dark" ? "black" : "white",
+                // colour token - still works
+                backgroundColor: Colour["bg"],
+                // css value - still works
+                backgroundColor: "#E3F2FD",
             },
         },
     ]}
@@ -1165,7 +1192,7 @@ Function interpolation support for the timeslot colour props (`backgroundColor`,
 
 **V4 usage**
 
-```
+```tsx
 const { mode } = useTheme();
 
 <TimeSlotBar
@@ -1181,7 +1208,7 @@ const { mode } = useTheme();
             },
         },
     ]}
-/>
+/>;
 ```
 
 ## TimeSlotBarWeek
@@ -1198,7 +1225,7 @@ Function interpolation support for the timeslot colour props (`backgroundColor`,
 
 **V3 usage**
 
-```
+```tsx
 <TimeTable
     rowData={[
         {
@@ -1208,9 +1235,13 @@ Function interpolation support for the timeslot colour props (`backgroundColor`,
                     startTime: "08:00",
                     endTime: "09:30",
                     cellStyleAttributes: {
-                        backgroundColor: ({ theme }) => theme.colourMode === "dark" ? "black" : "white", // accessing the theme prop - no longer works
-                        backgroundColor: Colour["bg"], // colour token - still works
-                        backgroundColor: "#E3F2FD", // css value - still works
+                        // accessing the theme prop - no longer works
+                        backgroundColor: ({ theme }) =>
+                            theme.colourMode === "dark" ? "black" : "white",
+                        // colour token - still works
+                        backgroundColor: Colour["bg"],
+                        // css value - still works
+                        backgroundColor: "#E3F2FD",
                     },
                 },
             ],
@@ -1221,7 +1252,7 @@ Function interpolation support for the timeslot colour props (`backgroundColor`,
 
 **V4 usage**
 
-```
+```tsx
 const { mode } = useTheme();
 
 <TimeSlotBar
@@ -1237,7 +1268,7 @@ const { mode } = useTheme();
             },
         },
     ]}
-/>
+/>;
 ```
 
 ## Tooltip
@@ -1249,3 +1280,9 @@ This deprecated module has been removed.
 ## MediaQuery does not work / is overriding my styles
 
 If you are using Styled Components v5, upgrade to v6
+
+## The CSS styles are out of order
+
+If you are using NextJS with Turbopack, this is a reported issue and there is an open PR [here](https://github.com/vercel/next.js/pull/89615). Unfortunately there is no known workaround at this point of time.
+
+You may switch to Webpack to see if the issue is minimised.

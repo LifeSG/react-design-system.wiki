@@ -91,6 +91,7 @@ Refer to the [Design tokens in styling](#design-tokens-in-styling) and [Design t
 **Components**
 
 -   [Border](#border)
+-   [BoxContainer](#boxcontainer)
 -   [Button](#button)
 -   [ButtonWithIcon](#buttonwithicon)
 -   [Divider](#divider)
@@ -103,6 +104,7 @@ Refer to the [Design tokens in styling](#design-tokens-in-styling) and [Design t
 -   [Masonry](#masonry)
 -   [Popover](#popover-deprecated)
 -   [PopoverV2](#popoverv2)
+-   [ProgressIndicator](#progressindicator)
 -   [TextList](#textlist)
 -   [Tooltip](#tooltip)
 
@@ -178,11 +180,12 @@ In V3, you had to extract the breakpoint value at runtime by invoking the design
 ```tsx
 import { Breakpoint } from "@lifesg/react-design-system/theme";
 import { useTheme } from "styled-components";
+import { useMediaQuery } from "third-party-lib";
 
 const ExampleComponent = () => {
     const theme = useTheme();
     const tablet = Breakpoint["lg-max"]({ theme });
-    const isTablet = useMediaQuery({ maxWidth: tablet });
+    const isTablet = useMediaQuery({ maxWidth: tablet }); // custom hook
 };
 ```
 
@@ -193,11 +196,17 @@ In V4, media query hooks are provided out of the box:
 ```tsx
 import {
     Breakpoint,
-    useSafeMaxWidthMediaQuery,
+    useMaxWidthMediaQuery,
+    useMinWidthMediaQuery,
+    useMediaQuery,
 } from "@lifesg/react-design-system/theme";
 
 const ExampleComponent = () => {
-    const isTablet = useSafeMaxWidthMediaQuery(Breakpoint["lg-max"]);
+    const isTablet = useMaxWidthMediaQuery("lg");
+    const isTablet = useMinWidthMediaQuery("md");
+
+    const isTablet = useMediaQuery({ maxWidth: Breakpoint["lg-max"] });
+    const isTablet = useMediaQuery({ minWidth: Breakpoint["lg-min"] });
 };
 ```
 
@@ -381,7 +390,7 @@ For ad hoc customisation, override CSS variables directly. Choose an approach ba
 
 A mapping of V3 design tokens to the corresponding CSS variable is provided in the following sections:
 
-### Customising colour tokens
+### Colour token map
 
 **`primitiveColour`, `primitiveColourDark`**
 
@@ -606,7 +615,7 @@ A mapping of V3 design tokens to the corresponding CSS variable is provided in t
 
 </details>
 
-### Customising font tokens
+### Font token map
 
 **`fontSpec`**
 
@@ -665,7 +674,7 @@ A mapping of V3 design tokens to the corresponding CSS variable is provided in t
 
 ⚠️ Not available in V4, derived from `fontSpec`
 
-### Customising breakpoint tokens
+### Breakpoint token map
 
 **`breakpoint`**
 
@@ -710,7 +719,7 @@ A mapping of V3 design tokens to the corresponding CSS variable is provided in t
 
 </details>
 
-### Customising other tokens
+### Other token maps
 
 **`motion`**
 
@@ -811,7 +820,7 @@ A mapping of V3 design tokens to the corresponding CSS variable is provided in t
 
 ⚠️ Not available in V4, based on the theme
 
-### Customising component tokens
+### Component token map
 
 **`Button`**
 
@@ -938,6 +947,10 @@ import { DashedBorder } from "@lifesg/react-design-system/dashed-border";
 </DashedBorder>;
 ```
 
+## BoxContainer
+
+The default 32px bottom margin on the parent container has been removed.
+
 ## Button
 
 `Button.Default`, `Button.Small` and `Button.Large` have been deprecated. Use `Button` with the `sizeType` prop instead.
@@ -1034,6 +1047,36 @@ This deprecated module has been removed.
 
 The deprecated components have been replaced with the V2 implementation, which offers improved positioning and easier usage.
 
+**V3 usage**
+
+```
+import { withPopover, Popover } from "@lifesg/react-design-system/popover";
+
+const Trigger = () => <div>Trigger</div>;
+const PopoverHOC = withPopover(Trigger, { content: "This is the popover content", trigger: "hover" });
+
+const ExampleComponent = () => (
+    <div>
+        <PopoverHOC />
+    </div>
+);
+```
+
+**V4 usage**
+
+```
+import { withPopover, Popover } from "@lifesg/react-design-system/popover";
+
+const Trigger = () => <div>Trigger</div>;
+const PopoverHOC = <PopoverTrigger trigger="hover" popoverContent="This is the popover content"><Trigger /></PopoverTrigger>
+
+const ExampleComponent = () => (
+    <div>
+        <PopoverHOC />
+    </div>
+);
+```
+
 **Codemod**
 
 A codemod is available to migrate to the new `Popover`.
@@ -1073,6 +1116,10 @@ Select codemods to run:
 ❯◉ migrate-popover
 ```
 
+## ProgressIndicator
+
+The deprecated `fadeColor` and `fadePosition` props have been removed.
+
 ## TextList
 
 The underlying `size` prop type has been moved from the internal `TypographySizeType` to `TextListSize`.
@@ -1087,6 +1134,106 @@ The accepted values are unchanged:
 ```
 "heading-xxl" | "heading-xl" | "heading-lg" | "heading-md" | "heading-sm" | "heading-xs"
 | "body-baseline" | "body-md" | "body-sm" | "body-xs"
+```
+
+## TimeSlotBar
+
+Function interpolation support for the timeslot colour props (`backgroundColor`, `backgroundColor2`, `hoverBackgroundColor`, `hoverBackgroundColor2`) has been removed.
+
+**V3 usage**
+
+```
+<TimeSlotBar
+    slots={[
+        {
+            id: "1",
+            startTime: "09:00",
+            endTime: "09:30",
+            styleAttributes: {
+                backgroundColor: ({ theme }) => theme.colourMode === "dark" ? "black" : "white", // accessing the theme prop - no longer works
+                backgroundColor: Colour["bg"], // colour token - still works
+                backgroundColor: "#E3F2FD", // css value - still works
+            },
+        },
+    ]}
+/>
+```
+
+**V4 usage**
+
+```
+const { mode } = useTheme();
+
+<TimeSlotBar
+    slots={[
+        {
+            id: "1",
+            startTime: "09:00",
+            endTime: "09:30",
+            styleAttributes: {
+                backgroundColor: mode === "dark" ? "black" : "white",
+                backgroundColor: Colour["bg"],
+                backgroundColor: "#E3F2FD",
+            },
+        },
+    ]}
+/>
+```
+
+## TimeSlotBarWeek
+
+Function interpolation support for the timeslot colour props has been removed. See [TimeSlot](#timeslotbar).
+
+## TimeSlotWeekView
+
+Function interpolation support for the timeslot colour props has been removed. See [TimeSlot](#timeslotbar).
+
+## Timetable
+
+Function interpolation support for the timeslot colour props (`backgroundColor`, `altBackgroundColor`, `hoverBackgroundColor`, `altHoverBackgroundColor`) has been removed.
+
+**V3 usage**
+
+```
+<TimeTable
+    rowData={[
+        {
+            id: "1",
+            rowCells: [
+                {
+                    startTime: "08:00",
+                    endTime: "09:30",
+                    cellStyleAttributes: {
+                        backgroundColor: ({ theme }) => theme.colourMode === "dark" ? "black" : "white", // accessing the theme prop - no longer works
+                        backgroundColor: Colour["bg"], // colour token - still works
+                        backgroundColor: "#E3F2FD", // css value - still works
+                    },
+                },
+            ],
+        },
+    ]}
+/>
+```
+
+**V4 usage**
+
+```
+const { mode } = useTheme();
+
+<TimeSlotBar
+    slots={[
+        {
+            id: "1",
+            startTime: "09:00",
+            endTime: "09:30",
+            styleAttributes: {
+                backgroundColor: mode === "dark" ? "black" : "white",
+                backgroundColor: Colour["bg"],
+                backgroundColor: "#E3F2FD",
+            },
+        },
+    ]}
+/>
 ```
 
 ## Tooltip

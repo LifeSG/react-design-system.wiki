@@ -106,6 +106,10 @@ Refer to the [Design tokens in styling](#design-tokens-in-styling) and [Design t
 -   [PopoverV2](#popoverv2)
 -   [ProgressIndicator](#progressindicator)
 -   [TextList](#textlist)
+-   [TimeSlotBar](#timeslotbar)
+-   [TimeSlotBarWeek](#timeslotbarweek)
+-   [TimeSlotWeekView](#timeslotweekview)
+-   [Timetable](#timetable)
 -   [Tooltip](#tooltip)
 
 # Changes
@@ -144,7 +148,7 @@ In V4, design tokens are CSS variable strings. Update usages depending on the co
     <div style={{ color: Colour["text"] }} />
     ```
 
-## Design token at runtime
+## Design tokens at runtime
 
 If you need the resolved CSS value at runtime (e.g. to pass to a third-party library or perform calculations), use the `useDesignToken` hook:
 
@@ -949,7 +953,7 @@ import { DashedBorder } from "@lifesg/react-design-system/dashed-border";
 
 ## BoxContainer
 
-The default 32px bottom margin on the parent container has been removed.
+The default `32px` bottom margin on the parent container has been removed.
 
 ## Button
 
@@ -1045,7 +1049,7 @@ This deprecated module has been removed.
 
 ## Popover (deprecated)
 
-The deprecated components have been replaced with the V2 implementation, which offers improved positioning and easier usage.
+The deprecated components have been replaced with the PopoverV2 implementation, which offers improved positioning and easier usage.
 
 **V3 usage**
 

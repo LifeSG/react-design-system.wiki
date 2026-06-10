@@ -12,9 +12,9 @@ If your project uses V3, follow these steps to install V4.
 
 **Prerequisites:**
 
-- Upgrade to the latest V3 release and ensure your build and unit tests are passing first. This will help us with troubleshooting V4-specific issues.
-- Upgrade to Styled Components v6
-- For NextJS projects, upgrade to v16 with Turbopack enabled
+-   Upgrade to the latest V3 release and ensure your build and unit tests are passing first. This will help us with troubleshooting V4-specific issues.
+-   Upgrade to Styled Components v6
+-   For NextJS projects, upgrade to v16 with Turbopack enabled
 
 ```
 npm i @lifesg/react-design-system@3
@@ -86,6 +86,7 @@ Refer to the [Design tokens in styling](#design-tokens-in-styling) and [Design t
 -   [ThemeProvider](#themeprovider)
 -   [ThemeSpec and customisation](#themespec-and-customisation)
 -   [Subpath imports](#subpath-imports)
+-   [V2 modules removed](#v2-modules-removed)
 
 **Components**
 
@@ -97,6 +98,8 @@ Refer to the [Design tokens in styling](#design-tokens-in-styling) and [Design t
 -   [ErrorDisplay](#errordisplay)
 -   [IconButton](#iconbutton)
 -   [Markup](#markup)
+-   [Popover](#popover-deprecated)
+-   [PopoverV2](#popoverv2)
 -   [TextList](#textlist)
 
 # Changes
@@ -881,6 +884,12 @@ If you were importing a type directly from an internal path, update it to use th
 
 If the type you need is not yet exported from any public entrypoint, raise a PR to expose it.
 
+## V2 modules removed
+
+The following V2 design tokens were removed:
+
+-
+
 ## Border
 
 `Border.Util` has been removed. For dashed border styling, use the `DashedBorder` utility component instead.
@@ -991,6 +1000,49 @@ The accepted values are unchanged:
 | "body-baseline" | "body-md" | "body-sm" | "body-xs"
 ```
 
+## Popover (deprecated)
+
+The deprecated components have been replaced with the V2 implementation, which offers improved positioning and easier usage.
+
+**Codemod**
+
+A codemod is available to migrate to the new `Popover`.
+
+```console
+$ npx lifesg-react-design-system
+Select codemods to run:
+❯◉ migrate-popover
+```
+
+## PopoverV2
+
+This version is now the default implementation and the import path has been updated:
+
+```diff
+- import { PopoverTrigger } from "@lifesg/react-design-system/popover-v2";
++ import { PopoverTrigger } from "@lifesg/react-design-system/popover";
+```
+
+The following interfaces have been renamed:
+
+| Old                   | New                 |
+| --------------------- | ------------------- |
+| PopoverV2             | Popover             |
+| PopoverV2Props        | PopoverProps        |
+| PopoverV2TriggerType  | PopoverTriggerType  |
+| PopoverV2Position     | PopoverPosition     |
+| PopoverV2TriggerProps | PopoverTriggerProps |
+
+**Codemod**
+
+A codemod is available to update the imports.
+
+```console
+$ npx lifesg-react-design-system
+Select codemods to run:
+❯◉ migrate-popover
+```
+
 ## TextList
 
 The underlying `size` prop type has been moved from the internal `TypographySizeType` to `TextListSize`.
@@ -1019,4 +1071,4 @@ Removed `disabled` prop
 
 ## MediaQuery does not work / is overriding my styles
 
-Upgrade to Styled Components 6
+If you are using Styled Components v5, upgrade to v6

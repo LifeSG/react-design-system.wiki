@@ -102,6 +102,7 @@ Refer to the [Design tokens in styling](#design-tokens-in-styling) and [Design t
 -   [IconButton](#iconbutton)
 -   [Markup](#markup)
 -   [Masonry](#masonry)
+-   [Modal](#modal)
 -   [Popover](#popover-deprecated)
 -   [PopoverV2](#popoverv2)
 -   [ProgressIndicator](#progressindicator)
@@ -1059,6 +1060,15 @@ The accepted values are unchanged:
 ## Masonry
 
 This deprecated module has been removed.
+
+## Modal
+
+The variables for controlling the position of the close button have been renamed.
+
+| V3                           | V4                                            |
+| ---------------------------- | --------------------------------------------- |
+| `--close-button-top-inset`   | `--fds-internal-modal-closeButton-topInset`   |
+| `--close-button-right-inset` | `--fds-internal-modal-closeButton-rightInset` |
 
 ## Popover (deprecated)
 

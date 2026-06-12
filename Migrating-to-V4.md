@@ -34,7 +34,7 @@ In your application's JavaScript entrypoint (e.g. `pages/_app.tsx` or `app/layou
 import "@lifesg/react-design-system/theme/styles/lifesg.css";
 ```
 
-Or in an existing `.css` file:
+Or in an existing global `.css` file:
 
 ```css
 @import "@lifesg/react-design-system/theme/styles/lifesg.css";
@@ -343,15 +343,41 @@ import { ThemeProvider } from "@lifesg/react-design-system/theme";
 </ThemeProvider>;
 ```
 
-Import the corresponding theme stylesheet in your entrypoint:
+1. The `theme` prop can be mapped as follows:
 
-```ts
-import "@lifesg/react-design-system/theme/styles/lifesg.css";
-```
+    | V3 `ThemeSpec`         | V4 `theme`          |
+    | ---------------------- | ------------------- |
+    | `LifeSGTheme`          | `lifesg`            |
+    | `BookingSGTheme`       | `bookingsg`         |
+    | `RBSTheme`             | `rbs`               |
+    | `MyLegacyTheme`        | `mylegacy`          |
+    | `CCubeTheme`           | `ccube`             |
+    | `OneServiceTheme`      | `oneservice`        |
+    | `PATheme`              | `pa`                |
+    | `A11yPlaygroundTheme`  | `a11y-playground`   |
+    | `SupportGoWhereTheme`  | `supportgowhere`    |
+    | `SGWDigitalLobbyTheme` | `sgw-digital-lobby` |
+    | `IMDATheme`            | `imda`              |
+    | `SPFTheme`             | `spf`               |
+    | `SMGSTheme`            | (not available yet) |
+
+2. Make sure to import the corresponding theme stylesheet through one of these methods
+
+    1. In your Javascript entrypoint:
+
+        ```ts
+        import "@lifesg/react-design-system/theme/styles/lifesg.css";
+        ```
+
+    2. Or global CSS:
+
+        ```css
+        @import url("@lifesg/react-design-system/theme/styles/lifesg.css");
+        ```
 
 ## ThemeSpec and customisation
 
-The `ThemeSpec` object and the `overrides` and `componentOverrides` API have been removed in V4.
+The `ThemeSpec` object and the `overrides`/`componentOverrides` API have been removed in V4.
 
 **V3 usage**
 
@@ -381,24 +407,6 @@ const App = () => {
     );
 };
 ```
-
-The V3 `ThemeSpec` object can be mapped to the V4 `theme` prop as follows:
-
-| V3 `ThemeSpec`         | V4 `theme`          |
-| ---------------------- | ------------------- |
-| `LifeSGTheme`          | `lifesg`            |
-| `BookingSGTheme`       | `bookingsg`         |
-| `RBSTheme`             | `rbs`               |
-| `MyLegacyTheme`        | `mylegacy`          |
-| `CCubeTheme`           | `ccube`             |
-| `OneServiceTheme`      | `oneservice`        |
-| `PATheme`              | `pa`                |
-| `A11yPlaygroundTheme`  | `a11y-playground`   |
-| `SupportGoWhereTheme`  | `supportgowhere`    |
-| `SGWDigitalLobbyTheme` | `sgw-digital-lobby` |
-| `IMDATheme`            | `imda`              |
-| `SPFTheme`             | `spf`               |
-| `SMGSTheme`            | (not available yet) |
 
 **V4 usage**
 

@@ -81,7 +81,8 @@ Refer to the [Design tokens in styling](#design-tokens-in-styling) and [Design t
 
 -   [Design tokens in styling](#design-tokens-in-styling)
 -   [Design tokens at runtime](#design-tokens-at-runtime)
--   [Breakpoint tokens](#breakpoint-tokens)
+-   [Breakpoint tokens in media queries](#breakpoint-tokens-in-media-queries)
+-   [Breakpoint tokens at runtime](#breakpoint-tokens-at-runtime)
 -   [Dark mode](#dark-mode)
 -   [ThemeProvider](#themeprovider)
 -   [ThemeSpec and customisation](#themespec-and-customisation)
@@ -189,7 +190,65 @@ const ExampleComponent = () => {
 };
 ```
 
-## Breakpoint tokens
+## Breakpoint tokens in media queries
+
+In V3, breakpoint tokens were resolved to static CSS length values, so it was possible to embed them directly in media queries.
+
+**V3 usage**
+
+```tsx
+const Container = styled.div`
+    @media (max-width: ${Breakpoint["sm-max"]}px) {
+        /* styles */
+    }
+`;
+```
+
+**V4 usage**
+
+In V4, breakpoint tokens are CSS variables and can no longer be used in media queries.
+
+For responsive styling, you can use the provided `MediaQuery` directive:
+
+```tsx
+import { MediaQuery } from "@lifesg/react-design-system/theme";
+
+const Container = styled.div`
+    ${MediaQuery.MaxWidth.sm} {
+        /* styles */
+    }
+`;
+```
+
+For advanced breakpoint detection, you can make use of the provided hooks in this way:
+
+```tsx
+import {
+    Breakpoint,
+    useResolvedBreakpointToken,
+    useMediaQuery,
+} from "@lifesg/react-design-system/theme";
+
+const ExampleComponent = () => {
+    const mobileBreakpoint = useResolvedBreakpointToken(Breakpoint["sm-max"]);
+    const isMobileLandscape = useMediaQuery({
+        clauses: [
+            { feature: "orientation", value: "landscape" },
+            { feature: "max-height", value: mobileBreakpoint },
+        ],
+    });
+
+    return <Container data-mobile-landscape={isMobileLandscape} />;
+};
+
+const Container = styled.div`
+    &[data-mobile-landscape="true"] {
+        /* styles */
+    }
+`;
+```
+
+## Breakpoint tokens at runtime
 
 In V3, you had to extract the breakpoint value at runtime by invoking the design token.
 

@@ -45,7 +45,7 @@ Template. Keep at top
 
 ### 🐞 Bug fixes
 
-- Disable `DataTable` header checkbox when there are empty `rows`, or when `selectedIds` is not specified
+- Disable `DataTable` "Select all" header checkbox when there are empty `rows`, or when `selectedIds` is not specified
 
 ### 🔧 Miscellaneous
 

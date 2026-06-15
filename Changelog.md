@@ -28,6 +28,32 @@ Template. Keep at top
 
 -->
 
+## v3.4.0-canary.7
+
+### 🎉 New features
+
+- Add new semantic colour tokens for primary strong and brand families
+- Update SPF primitive colours and semantic colours
+
+### 🖌️ Style fixes
+
+- Fix selected value not being visible in dark mode for `InputSelect`, `MultiSelect`, `InputGroup` and other dropdowns
+- Fix `Filter` header and `Filter.Page` content not being visible in dark mode
+- Update `body-size-md` token for SGWDigitalLobby
+- Fix hover styling for today's date when unselected in `Calendar`
+- Add background for `DataTable` in empty and loading state
+
+### 🐞 Bug fixes
+
+- Disable `DataTable` header checkbox when there are empty `rows`, or when `selectedIds` is not specified
+
+### 🔧 Miscellaneous
+
+- Restore informational fields in `package.json`
+- Bump `fabric` dependency from 7.2.0 to 7.4.0
+
+---
+
 ## v3.4.0-canary.6
 
 ### 🎉 New features

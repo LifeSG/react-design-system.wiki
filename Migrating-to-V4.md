@@ -1104,7 +1104,7 @@ The `disabled` prop is unused and has been removed.
 - import { IconButton } from "@lifesg/react-design-system/icon-button";
 + import { Button } from "@lifesg/react-design-system/button";
 
-- <IconButton icon={<Icon />} />
+- <IconButton><Icon /></IconButton>} />
 + <Button icon={<Icon />} />
 ```
 

@@ -88,6 +88,7 @@ Refer to the [Design tokens in styling](#design-tokens-in-styling) and [Design t
 -   [ThemeSpec and customisation](#themespec-and-customisation)
 -   [Subpath imports](#subpath-imports)
 -   [V2 modules removed](#v2-modules-removed)
+-   [TypeScript theme declaration](#typescript-theme-declaration)
 
 **Components**
 
@@ -113,6 +114,8 @@ Refer to the [Design tokens in styling](#design-tokens-in-styling) and [Design t
 -   [TimeSlotWeekView](#timeslotweekview)
 -   [Timetable](#timetable)
 -   [Tooltip](#tooltip)
+-   [useDSTheme](#usedstheme)
+-   [useTheme](#usetheme)
 
 # Changes
 
@@ -996,6 +999,21 @@ Modules under the following paths have been removed:
 -   `@lifesg/react-design-system/v2_theme`
 -   `@lifesg/react-design-system/v2_transition`
 
+## TypeScript theme declaration
+
+If you have a `styled.d.ts` file to extend the TypeScript definitions for Styled Components, that can now be removed.
+
+```
+import "styled-components";
+
+import { ThemeSpec } from "@lifesg/react-design-system/theme/types";
+
+declare module "styled-components" {
+  export interface DefaultTheme extends ThemeSpec {
+  }
+}
+```
+
 ## Border
 
 `Border.Util` has been removed. For dashed border styling, use the `DashedBorder` utility component instead.
@@ -1351,6 +1369,54 @@ const { mode } = useTheme();
 ## Tooltip
 
 This deprecated module has been removed.
+
+## useDSTheme
+
+This has been replaced with the `useTheme` hook from `@lifesg/react-design-system/theme`. See [useTheme](#usetheme).
+
+## useTheme
+
+A hook is provided to access the new theme context.
+
+**V3 usage**
+
+```
+import { ThemeSpec } from "@lifesg/react-design-system/theme";
+import { useTheme } from "styled-components";
+
+const Example = () => {
+    const theme: ThemeSpec = useTheme();
+}
+```
+
+**V4 usage**
+
+```
+import { useTheme, ThemeContextValue } from "@lifesg/react-design-system/theme";
+
+const Example = () => {
+    const theme: ThemeContextValue = useTheme();
+}
+```
+
+| V3 value             | V4 equivalent |
+| -------------------- | ------------- |
+| `resourceScheme`     | `theme`       |
+| `colourMode`         | `mode`        |
+| `colourScheme`       | not available |
+| `colourMode`         | not available |
+| `fontScheme`         | not available |
+| `motionScheme`       | not available |
+| `borderScheme`       | not available |
+| `spacingScheme`      | not available |
+| `radiusScheme`       | not available |
+| `shadowScheme`       | not available |
+| `breakpointScheme`   | not available |
+| `resourceScheme`     | not available |
+| `componentScheme`    | not available |
+| `componentOverrides` | not available |
+| `overrides`          | not available |
+| `maxColumns`         | not available |
 
 # Known issues
 

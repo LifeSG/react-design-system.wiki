@@ -28,6 +28,30 @@ Template. Keep at top
 
 -->
 
+## v3.4.0-canary.8
+
+### 🎉 New features
+
+- Support custom alt text for `Footer` logo
+
+### 🖌️ Style fixes
+
+- Fix hover behaviour for `Navbar` item link elements
+- Fix text colour in dark mode for dropdown's fail load state
+- Update `LinkList` icon size and text/icon spacing
+
+### 🐞 Bug fixes
+
+- Fix `Tab` initial scroll offset when it is rendered within an ancestor container with any padding or margin
+- Fix `Timetable` copy for plural/singular results
+- Apply column propsfor `Form.MaskedInput`
+
+### 🔧 Miscellaneous
+
+- Bump `dompurify` dependency from 3.4.2 to 3.4.11
+
+---
+
 ## v3.4.0-canary.7
 
 ### 🎉 New features

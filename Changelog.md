@@ -44,7 +44,7 @@ Template. Keep at top
 
 - Fix `Tab` initial scroll offset when it is rendered within an ancestor container with any padding or margin
 - Fix `Timetable` copy for plural/singular results
-- Apply column propsfor `Form.MaskedInput`
+- Apply column props for `Form.MaskedInput`
 
 ### 🔧 Miscellaneous
 

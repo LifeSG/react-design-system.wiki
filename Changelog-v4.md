@@ -24,6 +24,44 @@ Template. Keep at top
 
 -->
 
+## v4.0.0-alpha.4
+
+### 🎉 New features
+
+- **[BREAKING]** Remove deprecated `Popover`. A codemod is available to migrate to `PopoverV2`
+- **[BREAKING]** Rename `PopoverV2` to `Popover`. A codemod is available to update the imports
+- **[BREAKING]** Remove default bottom margin from `BoxContainer`
+- **[BREAKING]** Remove V3 theme modules and design tokens
+- **[BREAKING]** Remove Styled Components peer dependency
+- **[BREAKING]** `useTheme` will not throw when `ThemeProvider` is not configured
+- **[WARNING]** `useResolvedBreakpointToken` now fallbacks to default breakpoint values based on the LifeSG theme
+- **[WARNING]** Remove internal theme utilities from public exports
+- **[WARNING]** Limit Markup text size to omit font-label and font-description
+- Port `CareerCompass` and `SMGS` themes
+
+### 🖌️ Style fixes
+
+- Fix selected value not being visible in dark mode for `InputSelect`, `MultiSelect`, `InputGroup` and other dropdowns
+- Fix `Filter` header and `Filter.Page` content not being visible in dark mode
+- Fix hover styling for today's date when unselected in `Calendar`
+- Add background for `DataTable` in empty and loading state
+- Fix hover behaviour for `Navbar` item link elements
+- Remove indentation from readonly `InputSelect` and `MultiSelect` fields
+- Fix `LinkList` icon size and text/icon spacing
+
+### 🐞 Bug fixes
+
+- Fix visibility of `ESignature` drawing in dark mode. The image remains exported as a dark-coloured stroke against a transparent background
+- `useMediaQuery` resolves to the default breakpoint fallbacks if the breakpoint token is not successfully evaluated
+
+### 🔧 Miscellaneous
+
+- Completed Linaria migration for the following components:
+  - Selection and input:  `FileDownload`, `TimeSlotBarWeek`, `Schedule`, `TimeSlotWeekView`
+  - Form: `Form.OtpVerification`, `Form.ESignature`
+
+---
+
 ## v4.0.0-alpha.3
 
 ### 🎉 New features

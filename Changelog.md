@@ -39,7 +39,7 @@ Template. Keep at top
 - Adjust spacing between `Form.Label` label and subtitle
 - Adjust alignment of external icon for `Typography.Link`
 - Adjust spacing between file name and error message in `FileUpload`
-- Support optional description and visual enhancements to `FileUpload`
+- Support optional description and make visual enhancements to `FileUpload`
 
 ### 🐞 Bug fixes
 

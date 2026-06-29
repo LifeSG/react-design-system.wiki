@@ -47,6 +47,79 @@ Template. Keep at top
 
 ---
 
+## v3.4.0
+### 🎉 New features
+
+- New `LanguageSwitcher` wth a dropdown variant and link variant
+- [a11y] Improve `SmartAppBanner` accessibility
+- `FullscreenImageCarousel` enhancements
+  - Add optional delete button
+  - Support custom content slots
+  - Add a file info bar to optionally display file name and size
+- Memoise `Masthead` component. This may help with edge cases where the panel collapses automatically when the parent component rerenders
+- [a11y] Improve `TimeslotWeekView` accessibility
+- [a11y] Improve `Timetable` accessibility
+- [a11y] Improve `DataTable` accessibility
+- [a11y] Improve `TimeslotBarWeek` accessibility
+- **[BREAKING]** Build optimisations
+  - Decreased time taken for the build step and reduced package size
+  - Components are no longer packaged as standalone modules, reducing duplicate code
+  - ⚠️ Imports are now restricted to the root `@lifesg/react-design-system` or pre-defined subpath entrypoints i.e. `@lifesg/react-design-system/<component>`. Internal file paths that were previously accessible (e.g. deep imports into `@lifesg/react-design-system/<component>/*`) will throw an error
+  - ⚠️ For consumers using Styled Components + NextJS 16 + Turbopack + Page Router, you may encounter a flash of unstyled content. Update your `next.config.ts` with this flag:
+
+    ```
+    bundlePagesRouterDependencies: true
+    ```
+- Update SMGS theme to use BookingSG `fontScheme`
+- Create SMGS `resourceScheme` and update SMGS `ErrorDisplay` illustrations
+- Support badge counter in `Filter` header
+- New `CareerCompass` theme
+- Add new semantic colour tokens for secondary, primary strong, and brand families
+- Update SPF primitive colours and semantic colours
+- Support custom alt text for `Footer` logo
+
+### 🖌️ Style fixes
+
+- Fix incorrect font weight for `Form.Textarea` error message
+- Update text colours for `DateInput` field
+- Update disabled text colour for prefilled `Timepicker` field
+- Fix selected value not being visible in dark mode for `InputSelect`, `MultiSelect`, `InputGroup` and other dropdowns
+- Fix `Filter` header and `Filter.Page` content not being visible in dark mode
+- Update `body-size-md` token for SGWDigitalLobby
+- Fix hover styling for today's date when unselected in `Calendar`
+- Add background for `DataTable` in empty and loading state
+- Fix hover behaviour for `Navbar` item link elements
+- Fix text colour in dark mode for dropdown's fail load state
+- Update `LinkList` icon size and text/icon spacing
+
+### 🐞 Bug fixes
+
+- [a11y] Apply accessible name for `Pagination` page size picker
+- Narrow `Modal` and `ModalV2` child typings to support only one valid JSX child
+  - ⚠️ The children of `Modal` and `ModalV2` must be a single JSX element. This must be a valid HTML element or a component that forwards ref to a valid HTML element. This element is used to determine the boundaries for overlay click detection. Fragments are not supported
+- [a11y] Fix invalid accessibility tree for dropdowns and nested dropdowns
+- [a11y] Ensure `Form.CustomField` has a unique default id
+- Fix issue where `PopoverTrigger`'s modal would close immediately on mobile
+- Resolve hydration warnings related to unstable id, works for React 18+ only
+- Fix large popovers getting cut off in `Timetable`
+- Fix click not triggering for `DataTable` header
+- Improve entrance animation for `Modal` and `ModalV2` when keyboard is open
+- Fix issue where date can still be hovered while calendar popup is closing in `DateInput`
+- Fix console error where aria props are assigned to Fragments in `TextArea`
+- Prevent `onFocus` and `onBlur` from being called when `Timepicker` is disabled
+- Disable `DataTable` "Select all" header checkbox when there are empty `rows`, or when `selectedIds` is not specified
+- Fix `Tab` initial scroll offset when it is rendered within an ancestor container with any padding or margin
+- Fix `Timetable` copy for plural/singular results
+- Apply column props for `Form.MaskedInput`
+
+### 🔧 Miscellaneous
+
+- Added `min-release-age` which requires NPM `v11.10.0` minimum
+- Bump `fabric` dependency from 7.2.0 to 7.4.0
+- Bump `dompurify` dependency from 3.3.2 to 3.4.11
+
+---
+
 ## v3.4.0-canary.8
 
 ### 🎉 New features

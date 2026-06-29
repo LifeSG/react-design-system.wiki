@@ -28,6 +28,24 @@ Template. Keep at top
 
 -->
 
+## v3.5.0-canary.1
+
+### 🎉 New features
+
+- Update fonts
+  - Reduce line heights for `default`, `bookingsg` schemes
+  - Update letter spacing for `default` scheme
+  - Fix incorrect letter spacing unit for `sgw-digital-lobby` scheme
+- Adjust spacing between `Form.Label` label and subtitle
+- Adjust alignment of external icon for `Typography.Link`
+- Adjust spacing between file name and error message in `FileUpload`
+
+### 🐞 Bug fixes
+
+- Improve visibility of drawing in dark mode for `ESignature`
+
+---
+
 ## v3.4.0-canary.8
 
 ### 🎉 New features

@@ -64,6 +64,9 @@ Template. Keep at top
 
 ## v4.0.0-alpha.3
 
+> [!CAUTION]
+> V4 is in early alpha and is not ready for production use
+
 ### 🎉 New features
 
 - **[BREAKING]** Remove V2 themes and design tokens
@@ -101,6 +104,9 @@ Template. Keep at top
 ---
 
 ## v4.0.0-alpha.2
+
+> [!CAUTION]
+> V4 is in early alpha and is not ready for production use
 
 ### 🎉 New features
 

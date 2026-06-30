@@ -30,6 +30,11 @@ Template. Keep at top
 
 - **[BREAKING]** Remove deprecated `Popover`. A codemod is available to migrate to `PopoverV2`
 - **[BREAKING]** Rename `PopoverV2` to `Popover`. A codemod is available to update the imports
+    ```console
+    $ npx lifesg-react-design-system
+    Select codemods to run:
+    ❯◉ migrate-popover
+    ```
 - **[BREAKING]** Remove default bottom margin from `BoxContainer`
 - **[BREAKING]** Remove V3 theme modules and design tokens
 - **[BREAKING]** Remove Styled Components peer dependency

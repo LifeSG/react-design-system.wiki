@@ -1056,22 +1056,24 @@ The default `32px` bottom margin on the parent container has been removed.
 
 ## Button
 
-`Button.Default`, `Button.Small` and `Button.Large` have been deprecated. Use `Button` with the `sizeType` prop instead.
+1. `Button.Default`, `Button.Small` and `Button.Large` have been deprecated. Use `Button` with the `sizeType` prop instead.
 
-```diff
-- <Button.Large>Click me</Button.Large>
-- <Button.Small>Click me</Button.Small>
-- <Button.Default>Click me</Button.Default>
-+ <Button sizeType="large">Click me</Button>
-+ <Button sizeType="small">Click me</Button>
-+ <Button>Click me</Button>
-```
+    ```diff
+    - <Button.Large>Click me</Button.Large>
+    - <Button.Small>Click me</Button.Small>
+    - <Button.Default>Click me</Button.Default>
+    + <Button sizeType="large">Click me</Button>
+    + <Button sizeType="small">Click me</Button>
+    + <Button>Click me</Button>
+    ```
 
-| Deprecated       | `sizeType` value    |
-| ---------------- | ------------------- |
-| `Button.Large`   | `large`             |
-| `Button.Small`   | `small`             |
-| `Button.Default` | `default` (or omit) |
+    | Deprecated       | `sizeType` value    |
+    | ---------------- | ------------------- |
+    | `Button.Large`   | `large`             |
+    | `Button.Small`   | `small`             |
+    | `Button.Default` | `default` (or omit) |
+
+2. The default 100% width on `<= sm` has been removed
 
 ## ButtonWithIcon
 

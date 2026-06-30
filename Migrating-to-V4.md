@@ -293,11 +293,11 @@ const ExampleComponent = () => {
 If the actual pixel value is required at runtime:
 
 ```tsx
-import { Breakpoint, useDesignToken } from "@lifesg/react-design-system/theme";
+import { Breakpoint, useResolvedBreakpointToken } from "@lifesg/react-design-system/theme";
 import { parsePxOrRemValue } from "@lifesg/react-design-system/theme";
 
 const ExampleComponent = () => {
-    const tablet = parsePxOrRemValue(useDesignToken(Breakpoint["lg-max"]));
+    const tablet = parsePxOrRemValue(useResolvedBreakpointToken(Breakpoint["lg-max"]));
 
     const handleResize = () => {
         if (window.innerWidth <= tablet) {

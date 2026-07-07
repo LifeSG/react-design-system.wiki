@@ -26,7 +26,17 @@ npm i @lifesg/react-design-system@3
 npm i @lifesg/react-design-system@4
 ```
 
-**2. Import the theme stylesheet**
+**2. Update the CSS reset**
+
+
+```diff
+- @import url("https://assets.life.gov.sg/react-design-system/v3/css/main.css");
++ @import url("https://assets.life.gov.sg/react-design-system/v4/css/main.css");
+```
+
+(no changes to fonts)
+
+**3. Import the theme stylesheet**
 
 In your application's JavaScript entrypoint (e.g. `pages/_app.tsx` or `app/layout.tsx` in a NextJS project):
 
@@ -40,7 +50,7 @@ Or in an existing global `.css` file:
 @import "@lifesg/react-design-system/theme/styles/lifesg.css";
 ```
 
-**3. Set up the new ThemeProvider**
+**4. Set up the new ThemeProvider**
 
 Replace the Styled Components `ThemeProvider` or `DSThemeProvider` with the new `ThemeProvider` from `@lifesg/react-design-system/theme`:
 
@@ -63,7 +73,7 @@ Replace the Styled Components `ThemeProvider` or `DSThemeProvider` with the new 
 > </ThemeProvider>
 > ```
 
-**4. Run codemod to migrate imports**
+**5. Run codemod to migrate imports**
 
 ```console
 $ npx lifesg-react-design-system
@@ -71,7 +81,7 @@ Select codemods to run:
 ❯◉ migrate-popover
 ```
 
-**5. Migrate design token usages**
+**6. Migrate design token usages**
 
 Refer to the [Design tokens in styling](#design-tokens-in-styling) and [Design tokens at runtime](#design-tokens-at-runtime) sections.
 

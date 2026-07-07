@@ -38,7 +38,8 @@ Template. Keep at top
 - [a11y] Trap focus in `Navbar` drawer
 - Support optional description, allow custom label/subtitle for description field, and make visual enhancements to `FileUpload`
 - Expose ref for `UneditableSection`
-- Apply cascade layer to component styles and theme stylesheets with `@layer fds`
+- **[WARNING]** Apply cascade layer to component styles and theme stylesheets with `@layer fds`
+- **[WARNING]** Create new version of normalisation stylesheet with cascade layer `@layer main` at https://assets.life.gov.sg/react-design-system/v4/css/main.css
 
 ### 🖌️ Style fixes
 

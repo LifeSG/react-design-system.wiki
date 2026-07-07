@@ -24,6 +24,36 @@ Template. Keep at top
 
 -->
 
+## v4.0.0-alpha.5
+
+### 🎉 New features
+
+- Update fonts
+  - Reduce line heights for `lifesg`, `bookingsg`-based themes
+  - Update letter spacing for `lifesg`-based themes
+  - Fix incorrect letter spacing unit for `sgw-digital-lobby` theme
+- Adjust spacing between `Form.Label` label and subtitle
+- Adjust alignment of external icon for `Typography.Link`
+- Adjust spacing between file name and error message in `FileUpload`
+- [a11y] Trap focus in `Navbar` drawer
+- Support optional description, allow custom label/subtitle for description field, and make visual enhancements to `FileUpload`
+- Expose ref for `UneditableSection`
+- Apply cascade layer to component styles and theme stylesheets with `@layer fds`
+
+### 🖌️ Style fixes
+
+- Use `Colour["text"]` for the `ESignature` drawing pen colour
+
+### 🐞 Bug fixes
+
+- Handle the case when some content of the `Calendar` is not accessible when setting the browser font size to large. The fix is to make the `Calendar` horizontally scrollable when content overflows.
+
+### 🔧 Miscellaneous
+
+- Enhance JSDocs across various components
+
+---
+
 ## v4.0.0-alpha.4
 
 ### 🎉 New features

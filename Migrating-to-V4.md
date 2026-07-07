@@ -1426,8 +1426,20 @@ const Example = () => {
 
 If you are using Styled Components v5, upgrade to v6
 
-## The CSS styles are out of order
+## Specificity
 
-If you are using NextJS with Turbopack, this is a reported issue and there is an open PR [here](https://github.com/vercel/next.js/pull/89615). Unfortunately there is no known workaround at this point of time.
+Depending on your project setup, you may encounter specificity issues where styles from `main.css` are overriding component styles.
 
-You may switch to Webpack to see if the issue is minimised.
+In your CSS entrypoint, include the following cascade layer declaration at the top. This line must be loaded **before** any CSS declarations:
+
+```css
+@layer main, fds;
+```
+
+## CSS styles are out of order
+
+If you are using NextJS with Turbopack, this is a known issue. CSS resolution order differs between `dev` and `build`, which may result in broken styles on production.
+
+Review the [recommendations](https://nextjs.org/docs/app/getting-started/css#recommendations) from Next.js for possible workarounds.
+
+Alternatively, switch to [Webpack](https://nextjs.org/docs/app/api-reference/turbopack#using-webpack-instead) instead.

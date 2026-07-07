@@ -75,6 +75,9 @@ Select codemods to run:
 
 Refer to the [Design tokens in styling](#design-tokens-in-styling) and [Design tokens at runtime](#design-tokens-at-runtime) sections.
 
+> [!TIP]
+> If you encounter errors or issues, refer to the [troubleshooting](#troubleshooting) section
+
 # Summary of changes
 
 **General**
@@ -1420,7 +1423,7 @@ const Example = () => {
 | `overrides`          | not available |
 | `maxColumns`         | not available |
 
-# Known issues
+# Troubleshooting
 
 ## MediaQuery does not work / is overriding my styles
 
@@ -1443,3 +1446,7 @@ If you are using NextJS with Turbopack, this is a known issue. CSS resolution or
 Review the [recommendations](https://nextjs.org/docs/app/getting-started/css#recommendations) from Next.js for possible workarounds.
 
 Alternatively, switch to [Webpack](https://nextjs.org/docs/app/api-reference/turbopack#using-webpack-instead) instead.
+
+## I'm encountering a different problem!
+
+Encountered other errors or problems? File a GitHub issue, or reach out to the maintainers in Slack.

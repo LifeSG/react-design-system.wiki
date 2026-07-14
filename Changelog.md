@@ -42,7 +42,7 @@ Template. Keep at top
 
 ### 🐞 Bug fixes
 
-- Fix the input fields remaining editable when `TimeRangePicker` combobox variant is disabled
+- Fix input fields remaining editable when `TimeRangePicker` combobox variant is disabled
 
 ---
 

@@ -44,10 +44,6 @@ Template. Keep at top
 
 - Fix the input fields remaining editable when `TimeRangePicker` combobox variant is disabled
 
-### 🔧 Miscellaneous
-
-- Type here...
-
 ---
 
 ## v3.5.0-canary.1

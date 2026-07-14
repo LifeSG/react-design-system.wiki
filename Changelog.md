@@ -28,6 +28,28 @@ Template. Keep at top
 
 -->
 
+## v3.5.0-canary.2
+
+### 🎉 New features
+
+- New `ToteBoard` theme
+- [a11y] Trape focus in `Navbar` drawer
+
+### 🖌️ Style fixes
+
+- Update text colour of disabled `Timepicker` and `TimeRangePicker` to match other form inputs
+- Improve calendar display with large fonts: allow calendar content to be scrolled when the date grid overflows. Affects components with calendar dropdowns such as `DateNavigator` and `DateInput`
+
+### 🐞 Bug fixes
+
+- Fix the input fields remaining editable when `TimeRangePicker` combobox variant is disabled
+
+### 🔧 Miscellaneous
+
+- Type here...
+
+---
+
 ## v3.5.0-canary.1
 
 ### 🎉 New features

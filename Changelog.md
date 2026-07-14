@@ -33,7 +33,7 @@ Template. Keep at top
 ### 🎉 New features
 
 - New `ToteBoard` theme
-- [a11y] Trape focus in `Navbar` drawer
+- [a11y] Trap focus in `Navbar` drawer
 
 ### 🖌️ Style fixes
 

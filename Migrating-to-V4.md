@@ -88,6 +88,24 @@ Refer to the [Design tokens in styling](#design-tokens-in-styling) and [Design t
 > [!TIP]
 > If you encounter errors or issues, refer to the [troubleshooting](#troubleshooting) section
 
+# AI agent migration prompt
+
+Use the following prompt to direct an AI coding agent to perform the V4 migration:
+
+<details>
+Migrate this project from `@lifesg/react-design-system` V3 to V4.
+
+Read the full migration guide in this document and scan the codebase to identify all usages that need to change.
+
+Based on the guide and your findings, create an implementation plan broken into phases. Each phase should be a logical, self-contained unit of work.
+
+Execute the plan one phase at a time. After each phase:
+1. Verify the build still compiles
+2. Commit with a descriptive message summarising what was migrated
+
+After all phases are complete, run the full test suite and fix any failures.
+</details>
+
 # Summary of changes
 
 **General**

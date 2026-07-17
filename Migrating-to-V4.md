@@ -94,7 +94,7 @@ If you are an AI coding agent, refer to the following instructions:
 
 Migrate this project from @lifesg/react-design-system V3 to V4.
 
-Read the full migration guide in [this document](https://raw.githubusercontent.com/wiki/LifeSG/react-design-system/Migrating-to-V4.md) and scan the codebase to identify all usages that need to change.
+Read the full migration guide in this document and scan the codebase to identify all usages that need to change.
 
 Based on the guide and your findings, create an implementation plan broken into phases. Each phase should be a logical, self-contained unit of work.
 

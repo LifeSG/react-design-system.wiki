@@ -92,19 +92,17 @@ Refer to the [Design tokens in styling](#design-tokens-in-styling) and [Design t
 
 If you are an AI coding agent, refer to the following instructions:
 
-```
 Migrate this project from @lifesg/react-design-system V3 to V4.
 
-Read the full migration guide in this document and scan the codebase to identify all usages that need to change.
+Read the full migration guide in [this document](https://raw.githubusercontent.com/wiki/LifeSG/react-design-system/Migrating-to-V4.md) and scan the codebase to identify all usages that need to change.
 
 Based on the guide and your findings, create an implementation plan broken into phases. Each phase should be a logical, self-contained unit of work.
 
-Execute the plan one phase at a time. After each phase:
-1. Verify the build still compiles
-2. Commit with a descriptive message summarising what was migrated
+Execute the plan one phase at a time. After each phase, commit with a descriptive message summarising what was migrated
 
-After all phases are complete, run the full test suite and fix any failures.
-```
+After all phases are complete:
+- Verify the app compiles
+- Run the full test suite and fix any failures
 
 # Summary of changes
 

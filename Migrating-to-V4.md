@@ -15,9 +15,9 @@ Migrate this project from @lifesg/react-design-system V3 to V4.
 
 Read the full migration guide in this document and scan the codebase to identify all usages that need to change.
 
-Based on the guide and your findings, create an implementation plan broken into phases. Each phase should be a logical, self-contained unit of work.
+Based on the guide and your findings, create an implementation plan broken into phases. Each phase should be a logical, self-contained unit of work. Each phase should be concluded by committing the changes with a descriptive message summarising what was migrated.
 
-Execute the plan one phase at a time. After each phase, pause to commit the changes with a descriptive message summarising what was migrated
+Execute the plan one phase at a time.
 
 After all phases are complete:
 - Verify the app compiles

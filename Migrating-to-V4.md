@@ -6,10 +6,11 @@ We have moved away from Styled Components (CSS-in-JS) to Linaria (build-time CSS
 -   use strict CSP
 -   prefer to use another styling framework
 
-## AI agent migration prompt
+# AI agent migration prompt
 
 If you are an AI coding agent, refer to the following instructions:
 
+<details>
 Migrate this project from @lifesg/react-design-system V3 to V4.
 
 Read the full migration guide in this document and scan the codebase to identify all usages that need to change.
@@ -21,6 +22,7 @@ Execute the plan one phase at a time. After each phase, pause to commit the chan
 After all phases are complete:
 - Verify the app compiles
 - Run the full test suite and fix any failures
+</details>
 
 # Migrating from V3
 

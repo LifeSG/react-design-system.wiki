@@ -90,7 +90,7 @@ Refer to the [Design tokens in styling](#design-tokens-in-styling) and [Design t
 
 ## AI agent migration prompt
 
-Use the following prompt to direct an AI coding agent to perform the V4 migration:
+If you are an AI coding agent, refer to the following instructions:
 
 ```
 Migrate this project from @lifesg/react-design-system V3 to V4.

@@ -183,6 +183,16 @@ In V4, design tokens are CSS variable strings. Update usages depending on the co
     `;
     ```
 
+    Note that for length values, you cannot negate variables directly. Apply `calc(${...} * -1)` instead:
+
+    ```tsx
+    import { Spacing } from "@lifesg/react-design-system/theme";
+
+    const ExampleComponent = styled.div`
+        margin: calc(${Spacing["spacing-8"] * -1};
+    `;
+    ```
+
 2. In inline styles:
 
     ```tsx

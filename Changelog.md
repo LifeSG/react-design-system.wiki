@@ -1,6 +1,6 @@
 ## Other links
 
-[V2 changelog](https://github.com/LifeSG/react-design-system/wiki/Changelog-v2) | [V3 migration guide](https://github.com/LifeSG/react-design-system/wiki/Migrating-to-V3)
+[V4 changelog](https://github.com/LifeSG/react-design-system/wiki/Changelog-v4) | [V2 changelog](https://github.com/LifeSG/react-design-system/wiki/Changelog-v2) | [V3 migration guide](https://github.com/LifeSG/react-design-system/wiki/Migrating-to-V3)
 
 <!--
 
@@ -27,6 +27,15 @@ Template. Keep at top
 ---
 
 -->
+
+## v3.5.0-canary.3
+
+### 🐞 Bug fixes
+
+- Improve scrolling behaviour of `DataTable` floating action bar
+- Fix flash of "No results found" in `PredictiveTextInput`
+
+---
 
 ## v3.5.0-canary.2
 

@@ -24,6 +24,26 @@ Template. Keep at top
 
 -->
 
+## v4.0.0-alpha.6
+
+### 🎉 New features
+
+- Introduce `elementRef` prop to access the underlying HTML element in `Modal.Box` and `ModalV2.Card` when used in their modal parents
+
+### 🖌️ Style fixes
+
+- Update text colour of disabled `Timepicker` and `TimeRangePicker` to match other form inputs
+
+### 🐞 Bug fixes
+
+-  Improve scrolling behaviour of `DataTable` floating action bar
+
+### 🔧 Miscellaneous
+
+- Enhance JSDocs for all components
+
+---
+
 ## v4.0.0-alpha.5
 
 ### 🎉 New features

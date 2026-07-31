@@ -6,3 +6,4 @@ Here are a bunch of useful links.
 - [Migration to V1](https://github.com/LifeSG/react-design-system/wiki/Migrating-to-v1)
 - [Migration to V2](https://github.com/LifeSG/react-design-system/wiki/Migrating-to-v2)
 - [Migration to V3](https://github.com/LifeSG/react-design-system/wiki/Migrating-to-V3)
+- [Migration to V4](https://github.com/LifeSG/react-design-system/wiki/Migrating-to-V4)

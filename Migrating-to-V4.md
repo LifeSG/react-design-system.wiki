@@ -120,6 +120,7 @@ Refer to the [Design tokens in styling](#design-tokens-in-styling) and [Design t
 -   [Subpath imports](#subpath-imports)
 -   [V2 modules removed](#v2-modules-removed)
 -   [TypeScript theme declaration](#typescript-theme-declaration)
+-   [CSS imports](#css-imports)
 -   [Cascade layers](#cascade-layers)
 
 **Components**
@@ -1053,6 +1054,28 @@ import { ThemeSpec } from "@lifesg/react-design-system/theme/types";
 declare module "styled-components" {
   export interface DefaultTheme extends ThemeSpec {
   }
+}
+```
+
+## CSS imports
+
+Each component declares its own styles and imports them automatically. This means your project will need to support loading of CSS from within `node_module` dependencies.
+
+This is typically supported out-of-the-box in modern frameworks such as NextJS 16. Otherwise, you would need to configure your bundler with a CSS loader.
+
+Note that Jest does not handle CSS transforms by default. If you have assertions that depend on the styles to be loaded, this is an example of the changes required for the config:
+
+```diff
+{
+    moduleNameMapper: {
+-       "\\.(jpg|jpeg|png|gif|css)$": "identity-obj-proxy"
++       "\\.(jpg|jpeg|png|gif)$": "identity-obj-proxy"
+    },
++   transformIgnorePatterns: ["/node_modules/(?!@lifesg/react-design-system)"],
++   transform: {
++       "\\.[jt]sx?$": ["babel-jest", { excludeJestPreset: true }],
++       "^.+\\.css$": "jest-transform-css"
++.  }
 }
 ```
 

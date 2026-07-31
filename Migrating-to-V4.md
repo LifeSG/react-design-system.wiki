@@ -1075,7 +1075,7 @@ Note that Jest does not handle CSS transforms by default. If you have assertions
 +   transform: {
 +       "\\.[jt]sx?$": ["babel-jest", { excludeJestPreset: true }],
 +       "^.+\\.css$": "jest-transform-css"
-+.  }
++   }
 }
 ```
 

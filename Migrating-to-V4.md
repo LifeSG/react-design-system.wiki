@@ -127,6 +127,7 @@ Refer to the [Design tokens in styling](#design-tokens-in-styling) and [Design t
 
 -   [Border](#border)
 -   [BoxContainer](#boxcontainer)
+-   [Breakpoint](#breakpoint)
 -   [Button](#button)
 -   [ButtonWithIcon](#buttonwithicon)
 -   [Divider](#divider)
@@ -1108,6 +1109,26 @@ import { DashedBorder } from "@lifesg/react-design-system/dashed-border";
 ## BoxContainer
 
 The default `32px` bottom margin on the parent container has been removed.
+
+## Breakpoint
+
+The viewport tokens are now CSS variables that include the length unit.
+
+**V3 usage**
+
+```css
+.container {
+  width: calc(${Breakpoint["xl-max"]}px - 48px);
+}
+```
+
+**V4 usage**
+
+```css
+.container {
+  width: calc(${Breakpoint["xl-max"]} - 48px);
+}
+```
 
 ## Button
 

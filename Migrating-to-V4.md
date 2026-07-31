@@ -120,8 +120,8 @@ Refer to the [Design tokens in styling](#design-tokens-in-styling) and [Design t
 -   [Subpath imports](#subpath-imports)
 -   [V2 modules removed](#v2-modules-removed)
 -   [TypeScript theme declaration](#typescript-theme-declaration)
--   [CSS imports](#css-imports)
 -   [Cascade layers](#cascade-layers)
+-   [CSS imports](#css-imports)
 
 **Components**
 
@@ -1057,33 +1057,17 @@ declare module "styled-components" {
 }
 ```
 
+## Cascade layers
+
+The normalisation stylesheet at `main.css` is now wrapped in `@layer main`.
+
+Theme stylesheets and component styles are wrapped in `@layer fds`.
+
 ## CSS imports
 
 Each component declares its own styles and imports them automatically. This means your project will need to support loading of CSS from within `node_module` dependencies.
 
 This is typically supported out-of-the-box in modern frameworks such as NextJS 16. Otherwise, you would need to configure your bundler with a CSS loader.
-
-Note that Jest does not handle CSS transforms by default. If you have assertions that depend on the styles to be loaded, this is an example of the changes required for the config:
-
-```diff
-{
-    moduleNameMapper: {
--       "\\.(jpg|jpeg|png|gif|css)$": "identity-obj-proxy"
-+       "\\.(jpg|jpeg|png|gif)$": "identity-obj-proxy"
-    },
-+   transformIgnorePatterns: ["/node_modules/(?!@lifesg/react-design-system)"],
-+   transform: {
-+       "\\.[jt]sx?$": ["babel-jest", { excludeJestPreset: true }],
-+       "^.+\\.css$": "jest-transform-css"
-+   }
-}
-```
-
-## Cascade layers
-
-The normalisation stylesheet at `main.css` is now wrapped in `@layer main`.
-
-Theme stylesheets are wrapped in `@layer fds`.
 
 ## Border
 
@@ -1514,6 +1498,55 @@ If you are using NextJS with Turbopack, this is a known issue. CSS resolution or
 Review the [recommendations](https://nextjs.org/docs/app/getting-started/css#recommendations) from Next.js for possible workarounds.
 
 Alternatively, switch to [Webpack](https://nextjs.org/docs/app/api-reference/turbopack#using-webpack-instead) instead.
+
+## Jest
+
+
+### My unit test style assertions are failing!
+
+Note that Jest does not handle CSS transforms by default. If you have jsdom assertions that depend on the styles to be loaded, this is an example of the changes required for the config:
+
+```diff
+{
+    moduleNameMapper: {
+-       "\\.(jpg|jpeg|png|gif|css)$": "identity-obj-proxy"
++       "\\.(jpg|jpeg|png|gif)$": "identity-obj-proxy"
+    },
++   transformIgnorePatterns: ["/node_modules/(?!@lifesg/react-design-system)"],
++   transform: {
++       "\\.[jt]sx?$": ["babel-jest", { excludeJestPreset: true }],
++       "^.+\\.css$": "jest-transform-css"
++   }
+}
+```
+
+Also note that layers do not fully work in jsdom at the moment. As a workaround, you can patch the library for rudimentary support.
+
+```diff
+diff --git a/node_modules/jsdom/lib/jsdom/living/css/helpers/computed-style.js b/node_modules/jsdom/lib/jsdom/living/css/helpers/computed-style.js
+index a8da57f..5698f96 100644
+--- a/node_modules/jsdom/lib/jsdom/living/css/helpers/computed-style.js
++++ b/node_modules/jsdom/lib/jsdom/living/css/helpers/computed-style.js
+@@ -4,6 +4,7 @@ const fs = require("node:fs");
+ const path = require("node:path");
+ const Specificity = require("@bramus/specificity").default;
+ const CSSImportRule = require("../../../../generated/idl/CSSImportRule.js");
++const CSSLayerBlockRule = require("../../../../generated/idl/CSSLayerBlockRule.js");
+ const CSSMediaRule = require("../../../../generated/idl/CSSMediaRule.js");
+ const CSSStyleProperties = require("../../../../generated/idl/CSSStyleProperties.js");
+ const CSSStyleRule = require("../../../../generated/idl/CSSStyleRule.js");
+@@ -86,6 +87,10 @@ function handleSheet(sheetImpl, elementImpl, declaration, specificities) {
+           handleRule(innerRule, elementImpl, declaration, specificities);
+         }
+       }
++    } else if (CSSLayerBlockRule.isImpl(ruleImpl)) {
++      for (const innerRule of ruleImpl.cssRules._list) {
++        handleRule(innerRule, elementImpl, declaration, specificities);
++      }
+     } else if (CSSMediaRule.isImpl(ruleImpl)) {
+       if (evaluateMediaList(ruleImpl.media._list)) {
+         for (const innerRule of ruleImpl.cssRules._list) {
+```
 
 ## I'm encountering a different problem!
 

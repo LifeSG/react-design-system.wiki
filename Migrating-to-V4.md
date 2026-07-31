@@ -120,6 +120,7 @@ Refer to the [Design tokens in styling](#design-tokens-in-styling) and [Design t
 -   [Subpath imports](#subpath-imports)
 -   [V2 modules removed](#v2-modules-removed)
 -   [TypeScript theme declaration](#typescript-theme-declaration)
+-   [Cascade layers](#cascade-layers)
 
 **Components**
 
@@ -1054,6 +1055,12 @@ declare module "styled-components" {
   }
 }
 ```
+
+## Cascade layers
+
+The normalisation stylesheet at `main.css` is now wrapped in `@layer main`.
+
+Theme stylesheets are wrapped in `@layer fds`.
 
 ## Border
 

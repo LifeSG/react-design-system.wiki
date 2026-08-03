@@ -28,6 +28,15 @@ Template. Keep at top
 
 -->
 
+## v3.5.0-canary.4
+
+### 🖌️ Style fixes
+
+- Wrap long description text in `FileUpload`
+- Update spacing between `Textarea` and its error message/character counter
+
+---
+
 ## v3.5.0-canary.3
 
 ### 🐞 Bug fixes

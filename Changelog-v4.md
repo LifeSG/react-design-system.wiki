@@ -24,6 +24,24 @@ Template. Keep at top
 
 -->
 
+## v4.0.0-alpha.8 (draft)
+
+### 🎉 New features
+
+- Allow `DataTable` action bar to appear even without selection via the `enableActionBarWithoutSelection` prop
+- Add new illustrations for CareerCompass theme in `ErrorDisplay`
+
+### 🖌️ Style fixes
+
+- Restore use of component tokens in `Button`
+
+### 🔧 Miscellaneous
+
+- Playwright Tests workflow now checks for stale E2E snapshots
+- New Component Catalog workflow to check that catalog is up-to-date
+
+---
+
 ## v4.0.0-alpha.7
 
 ### 🖌️ Style fixes

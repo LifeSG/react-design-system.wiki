@@ -28,6 +28,15 @@ Template. Keep at top
 
 -->
 
+## v3.5.0-canary.5 (draft)
+
+### 🎉 New features
+
+- Allow `DataTable` action bar to appear even without selection via the `enableActionBarWithoutSelection` prop
+- Add new illustrations for `CareerCompass` theme in `ErrorDisplay`
+
+---
+
 ## v3.5.0-canary.4
 
 ### 🖌️ Style fixes

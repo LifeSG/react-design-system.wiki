@@ -24,12 +24,13 @@ Template. Keep at top
 
 -->
 
-## v4.0.0-alpha.8 (draft)
+## v4.0.0-alpha.8
 
 ### 🎉 New features
 
 - Allow `DataTable` action bar to appear even without selection via the `enableActionBarWithoutSelection` prop
 - Add new illustrations for CareerCompass theme in `ErrorDisplay`
+- **[BREAKING]** Remove fixed height on `Button` to handle text overflow on large font sizes more gracefully
 
 ### 🖌️ Style fixes
 

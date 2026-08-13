@@ -1150,6 +1150,7 @@ The viewport tokens are now CSS variables that include the length unit.
     | `Button.Default` | `default` (or omit) |
 
 2. The default 100% width on `<= sm` has been removed
+3. The fixed height has been removed to handle text overflow more gracefully, especially with large fonts
 
 ## ButtonWithIcon
 

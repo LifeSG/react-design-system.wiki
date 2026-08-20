@@ -28,6 +28,20 @@ Template. Keep at top
 
 -->
 
+## v3.5.0-canary.6
+
+### 🎉 New features
+
+- Update `Toggle` error selected styling
+- Show chevron icon for `Navbar` desktop navitem when it has a submenu
+- Reposition `Navbar` desktop submenu for the last navitem
+
+### 🐞 Bug fixes
+
+- Keep `DataTable` select all checkbox enabled if `rows` are non-empty BUT `selectedIds` is undefined
+
+---
+
 ## v3.5.0-canary.5
 
 ### 🎉 New features

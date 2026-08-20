@@ -36,6 +36,10 @@ Template. Keep at top
 - `Textarea` now supports rendering of a error message next to the character counter. It can be configured through `errorMessage` and `data-error-testid`
 - New `"tote-board"` theme
 
+### 🐞 Bug fixes
+
+- Keep `DataTable` select all checkbox enabled if `rows` are non-empty BUT `selectedIds` is undefined
+
 ### 🔧 Miscellaneous
 
 - Simplify internal theme stylesheet declaration with mixins

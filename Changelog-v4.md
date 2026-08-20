@@ -24,6 +24,25 @@ Template. Keep at top
 
 -->
 
+## v4.0.0-alpha.9
+
+### 🎉 New features
+
+- Update `Toggle` error selected styling
+- Add deprecation notice to `Modal`; upgrade to `ModalV2` instead for improved scroll behaviour and accessibility
+- Add `ModalV2.Header` slot to support title display and icon positioning
+- Show chevron icon for `Navbar` desktop navitem when it has a submenu
+- Reposition `Navbar` desktop submenu for the last navitem
+- `Textarea` now supports rendering of a error message next to the character counter. It can be configured through `errorMessage` and `data-error-testid`
+- New `"tote-board"` theme
+
+### 🔧 Miscellaneous
+
+- Simplify internal theme stylesheet declaration with mixins
+- You can now view the results of lint, unit tests, library build, and Storybook build directly in pull requests
+
+---
+
 ## v4.0.0-alpha.8
 
 ### 🎉 New features

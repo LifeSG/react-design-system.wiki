@@ -1521,8 +1521,17 @@ Review the [recommendations](https://nextjs.org/docs/app/getting-started/css#rec
 
 Alternatively, switch to [Webpack](https://nextjs.org/docs/app/api-reference/turbopack#using-webpack-instead) instead.
 
-## Jest
+## Error in NextJS Page Router
 
+If you are using NextJS with Page Router, you may encounter a "Unexpected token" error or "Global CSS Must Be in Your Custom <App>" error. This is because NextJS does not support CSS imports from `node_modules` outside of `_app.js` ([ref](https://nextjs.org/docs/messages/css-global)).
+
+You are recommended to switch to App Router.
+
+If you need to stay on Page Router, a workaround tested in NextJS 16 is to set `bundlePagesRouterDependencies: true` to force processing of the CSS files. **Warning**: this will slow down the build and may have unintended side-effects.
+
+If this still does not work, you can try `transpilePackages: ["@lifesg/react-design-system"]`. **Warning**: this will slow down the build significantly.
+
+## Jest
 
 ### My unit test style assertions are failing!
 

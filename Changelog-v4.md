@@ -24,6 +24,31 @@ Template. Keep at top
 
 -->
 
+## v4.0.0-alpha.10
+
+### 🎉 New features
+
+- [a11y] Improve textarea error state
+- Accept JSX for `Accordion` title and `LinkList` title/description
+- Expose standalone `Tab.TabList` and `Tab.Panel` to support custom tab layouts
+- Add `isOptionDisabled` prop for `Select`, `RangeSelect` and `InputGroup` list variant
+
+### 🖌️ Style fixes
+
+- Update `Button` to use body font family across all sizes
+
+### 🐞 Bug fixes
+
+- Fix persisted hover state on `Sidenav` item
+
+### 🔧 Miscellaneous
+
+- Update component catalog with keywords
+- Replace `react-slider` with internal implementation
+- Simplify tsconfig in rollup build config
+
+---
+
 ## v4.0.0-alpha.9
 
 ### 🎉 New features

@@ -28,6 +28,21 @@ Template. Keep at top
 
 -->
 
+## v3.5.0-canary.7
+
+### 🎉 New features
+
+- Accept JSX for `Accordion` title and `LinkList` title/description
+- Expose standalone `Tab.TabList` and `Tab.Panel` to support custom tab composition
+- Add `isOptionDisabled` prop for `Select`, `RangeSelect` and `InputGroup` list variant
+
+### 🐞 Bug fixes
+
+- Fix persisted hover state on `Sidenav` item
+- Resolve React unknown attribute warning for `Navbar`
+
+---
+
 ## v3.5.0-canary.6
 
 ### 🎉 New features

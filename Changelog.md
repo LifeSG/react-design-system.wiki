@@ -34,7 +34,7 @@ Template. Keep at top
 
 - Accept JSX for `Accordion` title and `LinkList` title/description
 - Expose standalone `Tab.TabList` and `Tab.Panel` to support custom tab composition
-- Add `isOptionDisabled` prop for `Select`, `RangeSelect` and `InputGroup` list variant
+- Add `isOptionDisabled` prop to support disabling of options in `Select`, `RangeSelect` and `InputGroup` list variant
 
 ### 🐞 Bug fixes
 

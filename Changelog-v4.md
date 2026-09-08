@@ -24,6 +24,23 @@ Template. Keep at top
 
 -->
 
+## v4.0.0-alpha.11 (draft)
+
+### 🎉 New features
+
+- Expose `onExpandChange` for `Accordion` to track the accordion item state. When specified, the component becomes controlled
+- Add `fullscreen` prop for `ModalV2`
+- **[BREAKING]** Replace SGDS masthead script injection with dynamic import
+  - The CSP whitelist to `https://cdn.jsdelivr.net/npm/@govtechsg/sgds-web-component@3/components/Masthead/index.umd.js` can be removed from your application
+- Add new VICA, WebSG, WISE and WOGAA themes
+- Update `Navbar` drawer item spacing and active state for submenu item
+
+### 🐞 Bug fixes
+
+- Fix breakpoint detection on mobile viewports with content overflow
+
+---
+
 ## v4.0.0-alpha.10
 
 ### 🎉 New features

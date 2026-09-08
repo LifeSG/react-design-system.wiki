@@ -38,7 +38,7 @@ Template. Keep at top
 
 ### 🐞 Bug fixes
 
-- Fix breakpoint detection on mobile viewports with content overflow
+- Fix breakpoint detection on viewports with content overflow
 
 ---
 

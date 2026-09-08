@@ -30,6 +30,7 @@ Template. Keep at top
 
 - Expose `onExpandChange` for `Accordion` to track the accordion item state. When specified, the component becomes controlled
 - Add `fullscreen` prop for `ModalV2`
+- **[BREAKING]** Upgraded SGDS masthead v3.26.0
 - **[BREAKING]** Replace SGDS masthead script injection with dynamic import
   - The CSP whitelist to `https://cdn.jsdelivr.net/npm/@govtechsg/sgds-web-component@3/components/Masthead/index.umd.js` can be removed from your application
 - Add new VICA, WebSG, WISE and WOGAA themes

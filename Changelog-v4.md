@@ -24,7 +24,7 @@ Template. Keep at top
 
 -->
 
-## v4.0.0-alpha.11 (draft)
+## v4.0.0-alpha.11
 
 ### 🎉 New features
 

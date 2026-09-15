@@ -24,6 +24,24 @@ Template. Keep at top
 
 -->
 
+## v4.0.0-alpha.12
+
+### 🎉 New features
+
+- New SportSG theme
+- `FullscreenImageCarousel` enhancements
+  - Support custom actions in addition to the default close, zoom and delete buttons
+  - Expose the top bar element (containing the file info and buttons) via `topBarRef`
+- `FileDownload` enhancements
+  - Add default PDF icon thumbnail for PDF files
+  - Support custom click action on the card, overriding the default download behaviour
+
+### 🔧 Miscellaneous
+
+- Fix font preset display for WISE themes in Storybook
+
+---
+
 ## v4.0.0-alpha.11
 
 ### 🎉 New features

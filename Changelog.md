@@ -28,6 +28,25 @@ Template. Keep at top
 
 -->
 
+## v3.5.0-canary.8
+
+### 🎉 New features
+
+- Expose `onExpandChange` for `Accordion` to track the accordion item state. When specified, the component becomes controlled
+- Update `Navbar` drawer item spacing and active state for submenu item
+- `FullscreenImageCarousel` enhancements
+  - Support custom actions in addition to the default close, zoom and delete buttons
+  - Expose the top bar element (containing the file info and buttons) via `topBarRef`
+- `FileDownload` enhancements
+  - Add default PDF icon thumbnail for PDF files
+  - Support custom click action on the card, overriding the default download behaviour
+
+### 🖌️ Style fixes
+
+- Update `Button` to use body font family across all sizes
+
+---
+
 ## v3.5.0-canary.7
 
 ### 🎉 New features

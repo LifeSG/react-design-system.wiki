@@ -6,7 +6,7 @@ Here are a bunch of useful links.
 
 - [V1](https://github.com/LifeSG/react-design-system/wiki/Changelog-v1)
 - [V2](https://github.com/LifeSG/react-design-system/wiki/Changelog-v2)
-- [V3](https://github.com/LifeSG/react-design-system/wiki/Changelog)
+- [V3](https://github.com/LifeSG/react-design-system/wiki/Changelog-v3)
 - [V4](https://github.com/LifeSG/react-design-system/wiki/Changelog-v4)
 
 ## Migration guides

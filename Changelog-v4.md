@@ -24,6 +24,37 @@ Template. Keep at top
 
 -->
 
+## v4.0.0-alpha.13
+
+### 🎉 New features
+
+- Update `FileUpload` file size position when file item has an error message
+- New Radius tokens: `radius-xl`, `radius-xxl`, `radius-xxxl`
+- New Colour tokens: `bg-brand-subtler`, `bg-brand-subtlest`, `text-primary-stronger`
+- Update semantic colour token mapping
+- Support disabling of truncation for `InputSelect`, `MultiSelect`, `InputGroup` and other dropdowns
+- New `titleAddon` to render custom elements to the left and right of each title in `LocalNav`
+- New `customCallToAction` to render custom elements in the header of `Drawer`
+- Support specific `Pagination` layout, independent of the screen size
+- Add option to display `Menu.Section` items in a multi-column layout
+- Add option to display `Navbar` submenu items in a multi-column layout
+
+### 🐞 Bug fixes
+
+- [Security] Sanitize href in `withNotificationBanner` link attributes (#1468)
+- Resolve import error with theme stylesheet when using the library in a NextJS Tailwind setup
+- Allow `Navbar` submenu to resize so that it fits within the screen height
+
+### 🔧 Miscellaneous
+
+- Reduce `FileUpload` list rendering complexity
+- Refactor `Breadcrumb` to share fade implementation with `Tab`
+- [Security] Escape GitHub parameters before usage in workflow (#1468)
+- [Security] Prevent command injection via shell metacharacters in target path for codemod command (#1468)
+- [Security] Bind Playwright server to loopback (#1475)
+
+---
+
 ## v4.0.0-alpha.12
 
 ### 🎉 New features

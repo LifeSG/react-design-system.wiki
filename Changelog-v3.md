@@ -24,6 +24,33 @@ Template. Keep at top
 
 -->
 
+## v3.6.0-canary.1
+
+### 🎉 New features
+
+- **[BREAKING]** Upgraded SGDS masthead to v3.26.0
+- **[BREAKING]** Replace SGDS masthead script injection with dynamic import from `@govtechsg/sgds-web-component`
+  - The CSP whitelist to `https://cdn.jsdelivr.net/npm/@govtechsg/sgds-web-component@3/components/Masthead/index.umd.js` can be removed from your application
+- Support disabling of truncation for `InputSelect`, `MultiSelect`, `InputGroup` and other dropdowns
+- New `titleAddon` to render custom elements to the left and right of each title in `LocalNav`
+- New `customCallToAction` to render custom elements in the header of `Drawer`
+- Support specific `Pagination` layout, independent of the screen size
+- Add option to display `Menu.Section` items in a multi-column layout
+- Add option to display `Navbar` submenu items in a multi-column layout
+
+### 🐞 Bug fixes
+
+- [Security] Sanitize href in `withNotificationBanner` link attributes (#1472)
+- Allow `Navbar` submenu to resize so that it fits within the screen height
+
+### 🔧 Miscellaneous
+
+- Refactor `Breadcrumb` to share fade implementation with `Tab`
+- [Security] Escape GitHub parameters before usage in workflow (#1472)
+- [Security] Prevent command injection via shell metacharacters in target path for codemod command (#1472)
+
+---
+
 ## v3.5.0-canary.8
 
 ### 🎉 New features

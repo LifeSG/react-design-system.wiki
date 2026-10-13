@@ -24,6 +24,36 @@ Template. Keep at top
 
 -->
 
+## v4.0.0-alpha.14
+
+### 🎉 New features
+
+- Add agent skills
+  - If you are starting fresh — pull directly from GitHub:
+
+    ```
+    npx skills add lifesg/react-design-system
+    ```
+  - If the FDS is already installed in your project — use the bin command:
+
+    ```
+    npx lifesg-react-design-system skills
+    ```
+
+### 🖌️ Style fixes
+
+- Change `ModalV2` card shadow to use `lg-strong`
+
+### 🐞 Bug fixes
+
+- [Security] Sanitize `withNotificationBanner` content with dompurify only when DOM is available
+
+### 🔧 Miscellaneous
+
+- Bump dompurify
+
+---
+
 ## v4.0.0-alpha.13
 
 ### 🎉 New features

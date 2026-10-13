@@ -28,7 +28,7 @@ Template. Keep at top
 
 ### 🎉 New features
 
-- Add agent skills
+- Add skills following the Agent Skills standard
   - If you are starting fresh — pull directly from GitHub:
 
     ```

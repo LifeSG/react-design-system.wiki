@@ -1519,6 +1519,8 @@ If you are using NextJS with Turbopack, this is a known issue. CSS resolution or
 
 Review the [recommendations](https://nextjs.org/docs/app/getting-started/css#recommendations) from Next.js for possible workarounds.
 
+Try the `cssChunking` option to achieve more deterministic ordering.
+
 Alternatively, switch to [Webpack](https://nextjs.org/docs/app/api-reference/turbopack#using-webpack-instead) instead.
 
 ## Error in NextJS Page Router

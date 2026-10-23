@@ -24,6 +24,21 @@ Template. Keep at top
 
 -->
 
+## v4.0.0-alpha.15
+
+### 🎉 New features
+
+- Support numeric `fileSize` in `FullscreenImageCarousel`
+- Support item description for `FileDownload`
+- New LTA theme
+
+### 🖌️ Style fixes
+
+- Update mismatched font size for the secondary label in the small variant dropdown (`Select`, `PredictiveTextInput`)
+- Update file size colour and spacing in `FileDownload`
+
+---
+
 ## v4.0.0-alpha.14
 
 ### 🎉 New features

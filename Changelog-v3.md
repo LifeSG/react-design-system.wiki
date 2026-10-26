@@ -24,6 +24,29 @@ Template. Keep at top
 
 -->
 
+## v3.6.0-canary.2
+
+### 🎉 New features
+
+- Support numeric `fileSize` in `FullscreenImageCarousel`
+- Support item description for `FileDownload`
+
+### 🖌️ Style fixes
+
+- Change `ModalV2` card shadow to use `lg-strong`
+- Update mismatched font size for the secondary label in the small variant dropdown (`Select`, `PredictiveTextInput`)
+- Update file size colour and spacing in `FileDownload`
+
+### 🐞 Bug fixes
+
+- [Security] Sanitize `withNotificationBanner` content with dompurify only when DOM is available
+
+### 🔧 Miscellaneous
+
+- Bump dompurify
+
+---
+
 ## v3.6.0-canary.1
 
 ### 🎉 New features

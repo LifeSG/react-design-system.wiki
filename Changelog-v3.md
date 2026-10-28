@@ -24,6 +24,13 @@ Template. Keep at top
 
 -->
 
+## v3.6.0-canary.3
+
+### 🎉 New features
+
+- New `disableScrollRestore` prop in `Overlay`, `Modal` and `ModalV2` to prevent restoring the page scroll position on close (currently only takes effect on iOS)
+
+
 ## v3.6.0-canary.2
 
 ### 🎉 New features

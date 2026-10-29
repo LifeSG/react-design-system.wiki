@@ -31,7 +31,7 @@ Template. Keep at top
 
 ### 🔧 Miscellaneous
 
-* Bump `next`, `fast-uri` and other minor/patch dependencies
+* Bump minor/patch dependencies
 
 ## v4.0.0-alpha.15
 

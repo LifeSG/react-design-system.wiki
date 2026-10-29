@@ -23,6 +23,15 @@ Template. Keep at top
 ---
 
 -->
+## v4.0.0-alpha.16
+
+### 🎉 New features
+
+- New `disableScrollRestore` prop in `Overlay`, `Modal` and `ModalV2` to prevent restoring the page scroll position on close (currently only takes effect on iOS)
+
+### 🔧 Miscellaneous
+
+* Bump `next`, `fast-uri` and other minor/patch dependencies
 
 ## v4.0.0-alpha.15
 

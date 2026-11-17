@@ -1,6 +1,5 @@
-> [!NOTE]
+> [!WARNING]
 > This wiki page is deprecated. For V3 changelogs, refer to [this page](https://github.com/LifeSG/react-design-system/wiki/Changelog-v3). For V4 changelogs, refer to [this page](https://github.com/LifeSG/react-design-system/wiki/Changelog-v4).
-
 
 ## Other links
 

@@ -1,3 +1,7 @@
+> [!NOTE]
+> This wiki page is deprecated. For V3 changelogs, refer to [this page](https://github.com/LifeSG/react-design-system/wiki/Changelog-v3). For V4 changelogs, refer to [this page](https://github.com/LifeSG/react-design-system/wiki/Changelog-v4).
+
+
 ## Other links
 
 [V4 changelog](https://github.com/LifeSG/react-design-system/wiki/Changelog-v4) | [V2 changelog](https://github.com/LifeSG/react-design-system/wiki/Changelog-v2) | [V3 migration guide](https://github.com/LifeSG/react-design-system/wiki/Migrating-to-V3)

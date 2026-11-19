@@ -23,6 +23,31 @@ Template. Keep at top
 ---
 
 -->
+
+## v4.0.0-alpha.17 (draft)
+
+### 🎉 New features
+
+- [a11y] Migrate `ESignature` to `ModalV2` under the hood; the edit modal now applies focus trapping.
+- Add new tag display variant for `InputMultiSelect`
+- For `FileUpload` with `editableFileItems={true}`, control whether an image without description opens in display or edit mode
+- Accept optional `nonce` in `ThemeProvider`
+- **[BREAKING]** Reduce layout shift after hydration caused by late `Layout.ColDiv` and breakpoint calculation
+
+> [!CAUTION]
+> For projects with strict CSP for scripts, provide a `ThemeProvider` nonce
+
+### 🖌️ Style fixes
+
+- Fix `RadioButton` shrinking in a flex layout
+- Apply pointer cursor in drawer item's hover state for `Sidenav`
+
+### 🐞 Bug fixes
+
+- [Security] Fix `href` validation bypass via differently-cased keys in `withNotificationBanner`
+
+---
+
 ## v4.0.0-alpha.16
 
 ### 🎉 New features

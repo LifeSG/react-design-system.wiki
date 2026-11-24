@@ -24,7 +24,7 @@ Template. Keep at top
 
 -->
 
-## v3.6.0-canary.4 (draft)
+## v3.6.0-canary.4
 
 > [!NOTE]
 > The pipeline has been upgraded to use Node 26 (LTS). You're recommended to use Node 26, npm 11 for development.
@@ -32,6 +32,7 @@ Template. Keep at top
 ### 🎉 New features
 
 - For `FileUpload` with `editableFileItems={true}`, control whether an image without description initially opens in display or edit mode
+- Support `headerBrandAddon` and `drawerBrandAddon` for `Navbar`
 
 ### 🖌️ Style fixes
 
@@ -41,6 +42,7 @@ Template. Keep at top
 ### 🐞 Bug fixes
 
 - [Security] Fix `href` validation bypass via differently-cased keys in `withNotificationBanner`
+- `Pagination`: for the mobile variant with page input, also trigger page change when the input is blurred (e.g. when clicked outside or on tab navigation)
 
 ---
 

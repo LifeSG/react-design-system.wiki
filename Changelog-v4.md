@@ -33,7 +33,8 @@ Template. Keep at top
 
 - Accept optional `nonce` in `ThemeProvider`
 - Expose a `FDS_INLINE_SCRIPT_CSP_HASH` that is a computed SHA-256 value of the inline script in `ThemeProvider`
-- **[BREAKING]** Reduce layout shift after hydration caused by late breakpoint and `Layout.ColDiv` column calculation
+- Reduce layout shift after hydration caused by late `Layout.ColDiv` column calculation
+- **[BREAKING]** Reduce layout shift after hydration caused by late breakpoint calculation
     - To avoid hydration warnings, add `suppressHydrationWarning` to the `<body>` element
     - For projects with a strict `script-src` Content-Security-Policy:
       - Provide a `ThemeProvider` nonce, or

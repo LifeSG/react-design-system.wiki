@@ -51,6 +51,7 @@ Template. Keep at top
 ### 🐞 Bug fixes
 
 - [Security] Fix `href` validation bypass via differently-cased keys in `withNotificationBanner`
+- `Pagination`: for the mobile variant with page input, also trigger page change when the input is blurred (e.g. when clicked outside or on tab navigation)
 
 ---
 

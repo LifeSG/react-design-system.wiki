@@ -26,6 +26,9 @@ Template. Keep at top
 
 ## v3.6.0-canary.4 (draft)
 
+> [!NOTE]
+> The pipeline has been upgraded to use Node 26 (LTS). You're recommended to use Node 26, npm 11 for development.
+
 ### 🎉 New features
 
 - For `FileUpload` with `editableFileItems={true}`, control whether an image without description initially opens in display or edit mode

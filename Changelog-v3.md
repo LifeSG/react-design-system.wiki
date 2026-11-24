@@ -24,6 +24,23 @@ Template. Keep at top
 
 -->
 
+## v3.6.0-canary.4 (draft)
+
+### 🎉 New features
+
+- For `FileUpload` with `editableFileItems={true}`, control whether an image without description initially opens in display or edit mode
+
+### 🖌️ Style fixes
+
+- Fix `RadioButton` shrinking in a flex layout
+- Apply pointer cursor in drawer item's hover state for `Sidenav`
+
+### 🐞 Bug fixes
+
+- [Security] Fix `href` validation bypass via differently-cased keys in `withNotificationBanner`
+
+---
+
 ## v3.6.0-canary.3
 
 ### 🎉 New features

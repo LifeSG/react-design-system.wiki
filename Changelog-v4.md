@@ -26,16 +26,22 @@ Template. Keep at top
 
 ## v4.0.0-alpha.17 (draft)
 
+> [!NOTE]
+> The pipeline has been upgraded to use Node 26 (LTS). You're recommended to use Node 26, npm 11 for development.
+
 ### 🎉 New features
 
+- Accept optional `nonce` in `ThemeProvider`
+- Expose a `FDS_INLINE_SCRIPT_CSP_HASH` that is a computed SHA-256 value of the inline script in `ThemeProvider`
+- **[BREAKING]** Reduce layout shift after hydration caused by late breakpoint and `Layout.ColDiv` column calculation
+    - To avoid hydration warnings, add `suppressHydrationWarning` to the `<body>` element
+    - For projects with a strict `script-src` Content-Security-Policy:
+      - Provide a `ThemeProvider` nonce, or
+      - Use the `FDS_INLINE_SCRIPT_CSP_HASH` in your CSP header
 - [a11y] Migrate `ESignature` to `ModalV2` under the hood; the edit modal now applies focus trapping.
 - Add new tag display variant for `InputMultiSelect`
 - For `FileUpload` with `editableFileItems={true}`, control whether an image without description opens in display or edit mode
-- Accept optional `nonce` in `ThemeProvider`
-- **[BREAKING]** Reduce layout shift after hydration caused by late `Layout.ColDiv` and breakpoint calculation
-
-> [!CAUTION]
-> For projects with strict CSP for scripts, provide a `ThemeProvider` nonce
+- Support `headerBrandAddon` and `drawerBrandAddon` for `Navbar`
 
 ### 🖌️ Style fixes
 

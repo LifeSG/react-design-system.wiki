@@ -24,7 +24,7 @@ Template. Keep at top
 
 -->
 
-## v4.0.0-alpha.17 (draft)
+## v4.0.0-alpha.17
 
 > [!NOTE]
 > The pipeline has been upgraded to use Node 26 (LTS). You're recommended to use Node 26, npm 11 for development.

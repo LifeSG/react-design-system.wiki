@@ -39,6 +39,7 @@ Template. Keep at top
     - For projects with a strict `script-src` Content-Security-Policy:
       - Provide a `ThemeProvider` nonce, or
       - Use the `FDS_INLINE_SCRIPT_CSP_HASH` in your CSP header
+    - For more information, refer to [the docs](https://designsystem.life.gov.sg/react/index.html?path=/docs/getting-started-troubleshooting--docs#content-security-policy-csp)
 - [a11y] Migrate `ESignature` to `ModalV2` under the hood; the edit modal now applies focus trapping.
 - Add new tag display variant for `InputMultiSelect`
 - For `FileUpload` with `editableFileItems={true}`, control whether an image without description opens in display or edit mode

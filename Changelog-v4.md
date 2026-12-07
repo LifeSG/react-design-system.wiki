@@ -28,7 +28,7 @@ Template. Keep at top
 
 ### 🎉 New features
 
-- Add 5 new semantic colour tokens: icon-subtlest, icon-disabled-subtlest, icon-success-subtle, icon-error-subtle, icon-info-subtle
+- Add 5 new semantic colour tokens: `icon-subtlest`, `icon-disabled-subtlest`, `icon-success-subtle`, `icon-error-subtle`, `icon-info-subtle`
 - Adjust `Timeline` line indicator colours
 
 ### 🖌️ Style fixes

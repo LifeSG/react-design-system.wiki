@@ -24,6 +24,28 @@ Template. Keep at top
 
 -->
 
+## v4.0.0-alpha.18
+
+### 🎉 New features
+
+- Add 5 new semantic colour tokens: icon-subtlest, icon-disabled-subtlest, icon-success-subtle, icon-error-subtle, icon-info-subtle
+- Adjust `Timeline` line indicator colours
+
+### 🖌️ Style fixes
+
+- Update error icon spacing in dropdown's "No results found" and "Failed to load" displays for `Select` et al.
+- Remove focus outline triggered by click on `Tab` item
+- Make `Tab` item cursor consistent across active and inactive state
+- Remove redundant spacing around loading spinner in `Button`
+- Remove redundant spacing around elements in `UnitNumberInput`
+- The `UnitNumberInput` inputs now grow with their content via `field-sizing: content`, so values like MMM-MMMMM are no longer truncated when using large fonts
+
+### 🐞 Bug fixes
+
+- [a11y] Expose only the formatted value `Hash 1 2 Dash 3 4 5` to assistive tech for `UnitNumberInput`'s read-only display
+
+---
+
 ## v4.0.0-alpha.17
 
 > [!NOTE]

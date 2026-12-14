@@ -24,6 +24,30 @@ Template. Keep at top
 
 -->
 
+## v4.0.0-alpha.19
+
+### 🎉 New features
+
+- Add contact and feedback links to the disclaimer section in `Footer`. The following urls are used for these themes: 
+
+| Link                                          | Theme                                                                                                                                                                                              |
+| --------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| https://ask.gov.sg/lifesg/questions/new       | `"bookingsg"`                                                                                                                                                                                      |
+| https://go.gov.sg/bsgcontactus                | `"a11y-playground"`, `"careercompass"`, `"ccube"`, `"lifesg"`, `"lta"`, `"oneservice"`, `"pa"`, `"rbs"`, `"sgw-digital-lobby"`, `"smgs"`, `"tote-board"`, `"vica"`, `"websg"`, `"wise"`, `"wogaa"` |
+| https://supportgowhere.life.gov.sg/contact-us | `"supportgowhere"`                                                                                                                                                                                 |
+| -                                             | `"imda"`,`"mylegacy"`,`"spf"`,`"sportsg-orange"`                                                                                                                                                   |
+
+### 🐞 Bug fixes
+
+- Sweep codebase to apply default `type="button"` to buttons, preventing accidental parent form submission
+
+### 🔧 Miscellaneous
+
+- Update `fds-build` skill guidance for typography and card padding
+- Document version compatibility table for design library and react package to minimise confusion
+
+---
+
 ## v4.0.0-alpha.18
 
 ### 🎉 New features

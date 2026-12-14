@@ -24,6 +24,24 @@ Template. Keep at top
 
 -->
 
+## v3.6.0-canary.5
+
+### 🎉 New features
+
+- Add new tag display variant for `InputMultiSelect`
+- Add missing semantic tokens from v4 and align semantic token mapping with v4
+
+### 🖌️ Style fixes
+
+- Remove redundant spacing around elements in `UnitNumberInput`
+- The `UnitNumberInput` inputs now grow with their content via `field-sizing: content`, so values like MMM-MMMMM are no longer truncated when using large fonts
+
+### 🐞 Bug fixes
+
+- Sweep codebase to apply default `type="button"` to buttons, preventing accidental parent form submission
+
+---
+
 ## v3.6.0-canary.4
 
 > [!NOTE]

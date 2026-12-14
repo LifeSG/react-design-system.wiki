@@ -32,7 +32,7 @@ Template. Keep at top
 
 | Link                                          | Theme                                                                                                                                                                                              |
 | --------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| https://go.gov.sg/bsgcontactus.               | `"bookingsg"`                                                                                                                                                                                      |
+| https://go.gov.sg/bsgcontactus                | `"bookingsg"`                                                                                                                                                                                      |
 | https://ask.gov.sg/lifesg/questions/new       | `"a11y-playground"`, `"careercompass"`, `"ccube"`, `"lifesg"`, `"lta"`, `"oneservice"`, `"pa"`, `"rbs"`, `"sgw-digital-lobby"`, `"smgs"`, `"tote-board"`, `"vica"`, `"websg"`, `"wise"`, `"wogaa"` |
 | https://supportgowhere.life.gov.sg/contact-us | `"supportgowhere"`                                                                                                                                                                                 |
 | -                                             | `"imda"`,`"mylegacy"`,`"spf"`,`"sportsg-orange"`                                                                                                                                                   |

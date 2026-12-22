@@ -24,6 +24,20 @@ Template. Keep at top
 
 -->
 
+## v4.0.0-alpha.20
+
+### 🐞 Bug fixes
+
+- Apply default `type="button"` to interactive `Tag`, preventing accidental parent form submission
+- Fix CSP violations in `FullscreenImageCarousel` and `LocalNav`
+
+### 🔧 Miscellaneous
+
+- Upgrade Playwright to v1.66.0 to resolve issues after Node 26 upgrade
+- Resolve some eslint warnings
+
+---
+
 ## v4.0.0-alpha.19
 
 ### 🎉 New features

@@ -29,7 +29,7 @@ Template. Keep at top
 ### 🐞 Bug fixes
 
 - Apply default `type="button"` to interactive `Tag`, preventing accidental parent form submission
-- Fix CSP violations in `FullscreenImageCarousel` and `LocalNav`
+- Fix CSP style violations in `FullscreenImageCarousel` and `LocalNav`
 
 ### 🔧 Miscellaneous
 
